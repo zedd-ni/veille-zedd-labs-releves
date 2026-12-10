@@ -1,0 +1,42 @@
+name: Mesure visuelle des jeux
+
+on:
+  workflow_dispatch:        # lancé par les veilles du mercredi et du dimanche (gh workflow run visuels.yml)
+  schedule:
+    - cron: "5 5 * * 0,3"   # secours : mercredi et dimanche vers 6 h (Paris)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: releve
+  cancel-in-progress: false
+
+jobs:
+  visuels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer Pillow
+        run: pip install --quiet pillow
+      - name: Mesurer icônes et images
+        run: python visuels.py
+      - name: Enregistrer
+        run: |
+          git config user.name "releve-zedd-labs"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+            exit 0
+          fi
+          git commit -m "Visuels $(date -u +%Y-%m-%dT%H:%MZ)"
+          for essai in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
