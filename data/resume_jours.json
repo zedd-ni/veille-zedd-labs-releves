@@ -1,4 +1,69 @@
 {
+ "10035204815": {
+  "jours": {
+   "2026-12-10": {
+    "favoris": 435467,
+    "jaime": 475859,
+    "jaime_pas": 19645,
+    "joueurs_max": 751,
+    "joueurs_moyens": 751.0,
+    "releves": 1
+   }
+  },
+  "nom": "[♻️] Ride A Pet"
+ },
+ "10764627709": {
+  "jours": {
+   "2026-12-10": {
+    "favoris": 498347,
+    "jaime": 286486,
+    "jaime_pas": 45179,
+    "joueurs_max": 17065,
+    "joueurs_moyens": 17065.0,
+    "releves": 1
+   }
+  },
+  "nom": "Huss Valley"
+ },
+ "10765288803": {
+  "jours": {
+   "2026-12-10": {
+    "favoris": 869961,
+    "jaime": 520653,
+    "jaime_pas": 19112,
+    "joueurs_max": 6652,
+    "joueurs_moyens": 6652.0,
+    "releves": 1
+   }
+  },
+  "nom": "Break and Steal an Egg"
+ },
+ "10766972131": {
+  "jours": {
+   "2026-12-10": {
+    "favoris": 560650,
+    "jaime": 309571,
+    "jaime_pas": 20124,
+    "joueurs_max": 43986,
+    "joueurs_moyens": 43986.0,
+    "releves": 1
+   }
+  },
+  "nom": "Throw Food For Animals"
+ },
+ "10774764208": {
+  "jours": {
+   "2026-12-10": {
+    "favoris": 51023,
+    "jaime": 60682,
+    "jaime_pas": 3052,
+    "joueurs_max": 920948,
+    "joueurs_moyens": 920948.0,
+    "releves": 1
+   }
+  },
+  "nom": "[UPD3] Anime Pixel Legends"
+ },
  "1686885941": {
   "jours": {
    "2026-12-09": {
@@ -7,6 +72,15 @@
     "jaime_pas": 1450014,
     "joueurs_max": 405169,
     "joueurs_moyens": 405169.0,
+    "releves": 1,
+    "visites_jour": 15070814
+   },
+   "2026-12-10": {
+    "favoris": 31411258,
+    "jaime": 8851202,
+    "jaime_pas": 1450208,
+    "joueurs_max": 214834,
+    "joueurs_moyens": 214834.0,
     "releves": 1
    }
   },
@@ -20,9 +94,31 @@
     "jaime_pas": 1519043,
     "joueurs_max": 424515,
     "joueurs_moyens": 424515.0,
+    "releves": 1,
+    "visites_jour": 10113979
+   },
+   "2026-12-10": {
+    "favoris": 29983898,
+    "jaime": 9700215,
+    "jaime_pas": 1519067,
+    "joueurs_max": 239841,
+    "joueurs_moyens": 239841.0,
     "releves": 1
    }
   },
   "nom": "[DAY 9 🎁] Adopt Me!"
+ },
+ "994732206": {
+  "jours": {
+   "2026-12-10": {
+    "favoris": 20410321,
+    "jaime": 12974769,
+    "jaime_pas": 1076296,
+    "joueurs_max": 285964,
+    "joueurs_moyens": 285964.0,
+    "releves": 1
+   }
+  },
+  "nom": "Blox Fruits"
  }
 }
