@@ -1,7 +1,10 @@
 {
- "dernier_releve_reussi_utc": "2026-12-11T07:17:19Z",
- "dernier_releve_utc": "2026-12-11T07:17:19Z",
- "erreurs": [],
- "jeux_demandes": 8,
- "jeux_releves": 8
+ "dernier_releve_reussi_utc": "2026-12-11T08:17:18Z",
+ "dernier_releve_utc": "2026-12-11T08:17:18Z",
+ "erreurs": [
+  "place 134649509355224 : HTTP Error 429: Too Many Requests",
+  "place 135188440743933 : HTTP Error 429: Too Many Requests"
+ ],
+ "jeux_demandes": 72,
+ "jeux_releves": 70
 }
