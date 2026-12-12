@@ -7,7 +7,16 @@
     "jaime_pas": null,
     "joueurs_max": 0,
     "joueurs_moyens": 0.0,
-    "releves": 34
+    "releves": 34,
+    "visites_jour": 0
+   },
+   "2026-12-12": {
+    "favoris": 0,
+    "jaime": null,
+    "jaime_pas": null,
+    "joueurs_max": 0,
+    "joueurs_moyens": 0.0,
+    "releves": 2
    }
   },
   "nom": "[TITLE UNAVAILABLE]"
@@ -29,7 +38,17 @@
     "jaime_pas": 19662,
     "joueurs_max": 1084,
     "joueurs_moyens": 707.7,
-    "releves": 26
+    "releves": 26,
+    "session_estimee_min": 10.7,
+    "visites_jour": 95047
+   },
+   "2026-12-12": {
+    "favoris": 435537,
+    "jaime": 475905,
+    "jaime_pas": 19662,
+    "joueurs_max": 688,
+    "joueurs_moyens": 688.0,
+    "releves": 1
    }
   },
   "nom": "[♻️] Ride A Pet"
@@ -42,7 +61,16 @@
     "jaime_pas": 109568,
     "joueurs_max": 17150,
     "joueurs_moyens": 13731.3,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1126655
+   },
+   "2026-12-12": {
+    "favoris": 3331013,
+    "jaime": 1364798,
+    "jaime_pas": 109570,
+    "joueurs_max": 14795,
+    "joueurs_moyens": 14795.0,
+    "releves": 1
    }
   },
   "nom": "Animal Hospital (Anomaly) 🧪"
@@ -55,7 +83,16 @@
     "jaime_pas": 5544,
     "joueurs_max": 61738,
     "joueurs_moyens": 47672.3,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 2067797
+   },
+   "2026-12-12": {
+    "favoris": 404257,
+    "jaime": 50671,
+    "jaime_pas": 5557,
+    "joueurs_max": 52921,
+    "joueurs_moyens": 52921.0,
+    "releves": 1
    }
   },
   "nom": "[🍵] Roburbia [WELL-BEING UPDATE]"
@@ -68,7 +105,16 @@
     "jaime_pas": 435424,
     "joueurs_max": 830048,
     "joueurs_moyens": 621650.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 42993086
+   },
+   "2026-12-12": {
+    "favoris": 10956346,
+    "jaime": 4498322,
+    "jaime_pas": 435446,
+    "joueurs_max": 557422,
+    "joueurs_moyens": 557422.0,
+    "releves": 1
    }
   },
   "nom": "Steal An Egg"
@@ -81,7 +127,16 @@
     "jaime_pas": 4799,
     "joueurs_max": 304,
     "joueurs_moyens": 242.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 15208
+   },
+   "2026-12-12": {
+    "favoris": 65279,
+    "jaime": 44268,
+    "jaime_pas": 4799,
+    "joueurs_max": 266,
+    "joueurs_moyens": 266.0,
+    "releves": 1
    }
   },
   "nom": "[🤖] Build Base to Survive VERITY"
@@ -94,7 +149,16 @@
     "jaime_pas": 4373,
     "joueurs_max": 3727,
     "joueurs_moyens": 2049.7,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 88275
+   },
+   "2026-12-12": {
+    "favoris": 2009944,
+    "jaime": 159827,
+    "jaime_pas": 4373,
+    "joueurs_max": 1300,
+    "joueurs_moyens": 1300.0,
+    "releves": 1
    }
   },
   "nom": "[🍲] Karinderya!"
@@ -107,7 +171,16 @@
     "jaime_pas": 5502,
     "joueurs_max": 2891,
     "joueurs_moyens": 2437.6,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 234859
+   },
+   "2026-12-12": {
+    "favoris": 1144373,
+    "jaime": 227011,
+    "jaime_pas": 5502,
+    "joueurs_max": 3246,
+    "joueurs_moyens": 3246.0,
+    "releves": 1
    }
   },
   "nom": "Survive a Million Monkeys"
@@ -120,7 +193,16 @@
     "jaime_pas": 6502,
     "joueurs_max": 1292,
     "joueurs_moyens": 974.8,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 53633
+   },
+   "2026-12-12": {
+    "favoris": 3846908,
+    "jaime": 180469,
+    "jaime_pas": 6502,
+    "joueurs_max": 925,
+    "joueurs_moyens": 925.0,
+    "releves": 1
    }
   },
   "nom": "[🦃]+1 Loot To Forge"
@@ -133,7 +215,16 @@
     "jaime_pas": 51737,
     "joueurs_max": 6515,
     "joueurs_moyens": 4379.3,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 380554
+   },
+   "2026-12-12": {
+    "favoris": 274733,
+    "jaime": 386704,
+    "jaime_pas": 51737,
+    "joueurs_max": 3611,
+    "joueurs_moyens": 3611.0,
+    "releves": 1
    }
   },
   "nom": "Ball VS Ball [Fusion Mode]"
@@ -146,7 +237,16 @@
     "jaime_pas": 2899,
     "joueurs_max": 35254,
     "joueurs_moyens": 33779.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 653477
+   },
+   "2026-12-12": {
+    "favoris": 1026610,
+    "jaime": 73550,
+    "jaime_pas": 2900,
+    "joueurs_max": 32783,
+    "joueurs_moyens": 32783.0,
+    "releves": 1
    }
   },
   "nom": "[❄️] Steal an Anime Pack"
@@ -159,7 +259,16 @@
     "jaime_pas": 8909,
     "joueurs_max": 2271,
     "joueurs_moyens": 2041.0,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 87795
+   },
+   "2026-12-12": {
+    "favoris": 216494,
+    "jaime": 793589,
+    "jaime_pas": 8909,
+    "joueurs_max": 1847,
+    "joueurs_moyens": 1847.0,
+    "releves": 1
    }
   },
   "nom": "[🎉UPD] Anime Dice"
@@ -172,7 +281,16 @@
     "jaime_pas": 6270,
     "joueurs_max": 477,
     "joueurs_moyens": 373.5,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 21704
+   },
+   "2026-12-12": {
+    "favoris": 1346284,
+    "jaime": 297701,
+    "jaime_pas": 6270,
+    "joueurs_max": 321,
+    "joueurs_moyens": 321.0,
+    "releves": 1
    }
   },
   "nom": "Build and Kill Zombies"
@@ -185,7 +303,16 @@
     "jaime_pas": 7371,
     "joueurs_max": 2472,
     "joueurs_moyens": 1840.5,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 138816
+   },
+   "2026-12-12": {
+    "favoris": 1271507,
+    "jaime": 21860,
+    "jaime_pas": 7371,
+    "joueurs_max": 1011,
+    "joueurs_moyens": 1011.0,
+    "releves": 1
    }
   },
   "nom": "Paint to Get Rich 🎨"
@@ -198,7 +325,16 @@
     "jaime_pas": 1129,
     "joueurs_max": 49,
     "joueurs_moyens": 31.6,
-    "releves": 16
+    "releves": 16,
+    "visites_jour": 5453
+   },
+   "2026-12-12": {
+    "favoris": 1173171,
+    "jaime": 3992,
+    "jaime_pas": 1129,
+    "joueurs_max": 23,
+    "joueurs_moyens": 23.0,
+    "releves": 1
    }
   },
   "nom": "[UPD] Would You Rather: Halloween Outfit Tower 🎃"
@@ -211,7 +347,16 @@
     "jaime_pas": 21360,
     "joueurs_max": 943,
     "joueurs_moyens": 720.6,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 47660
+   },
+   "2026-12-12": {
+    "favoris": 272472,
+    "jaime": 439075,
+    "jaime_pas": 21360,
+    "joueurs_max": 587,
+    "joueurs_moyens": 587.0,
+    "releves": 1
    }
   },
   "nom": "[❄] Search For The Needle"
@@ -224,7 +369,16 @@
     "jaime_pas": 3683,
     "joueurs_max": 615,
     "joueurs_moyens": 494.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 34094
+   },
+   "2026-12-12": {
+    "favoris": 1076550,
+    "jaime": 130604,
+    "jaime_pas": 3683,
+    "joueurs_max": 599,
+    "joueurs_moyens": 599.0,
+    "releves": 1
    }
   },
   "nom": "[🎄] Ride a Dino"
@@ -237,7 +391,16 @@
     "jaime_pas": 3720,
     "joueurs_max": 33,
     "joueurs_moyens": 21.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1808
+   },
+   "2026-12-12": {
+    "favoris": 41183,
+    "jaime": 28539,
+    "jaime_pas": 3720,
+    "joueurs_max": 24,
+    "joueurs_moyens": 24.0,
+    "releves": 1
    }
   },
   "nom": "Lift a Cube"
@@ -250,7 +413,16 @@
     "jaime_pas": 8603,
     "joueurs_max": 11476,
     "joueurs_moyens": 9158.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 816627
+   },
+   "2026-12-12": {
+    "favoris": 343426,
+    "jaime": 342177,
+    "jaime_pas": 8606,
+    "joueurs_max": 8454,
+    "joueurs_moyens": 8454.0,
+    "releves": 1
    }
   },
   "nom": "[🏆UPD+💰X2] Cameraman Tower Defense"
@@ -263,7 +435,16 @@
     "jaime_pas": 4376,
     "joueurs_max": 689,
     "joueurs_moyens": 369.5,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 33208
+   },
+   "2026-12-12": {
+    "favoris": 1506761,
+    "jaime": 22756,
+    "jaime_pas": 4376,
+    "joueurs_max": 413,
+    "joueurs_moyens": 413.0,
+    "releves": 1
    }
   },
   "nom": "[🕸️] Swing For Eggs"
@@ -276,7 +457,16 @@
     "jaime_pas": 7211,
     "joueurs_max": 505,
     "joueurs_moyens": 379.9,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 30291
+   },
+   "2026-12-12": {
+    "favoris": 464332,
+    "jaime": 354408,
+    "jaime_pas": 7211,
+    "joueurs_max": 246,
+    "joueurs_moyens": 246.0,
+    "releves": 1
    }
   },
   "nom": "+1 Mog Evolution"
@@ -298,7 +488,17 @@
     "jaime_pas": 45663,
     "joueurs_max": 27944,
     "joueurs_moyens": 23283.3,
-    "releves": 26
+    "releves": 26,
+    "session_estimee_min": 9.8,
+    "visites_jour": 3406410
+   },
+   "2026-12-12": {
+    "favoris": 504144,
+    "jaime": 288877,
+    "jaime_pas": 45686,
+    "joueurs_max": 29625,
+    "joueurs_moyens": 29625.0,
+    "releves": 1
    }
   },
   "nom": "Huss Valley"
@@ -320,7 +520,17 @@
     "jaime_pas": 19245,
     "joueurs_max": 6838,
     "joueurs_moyens": 5260.8,
-    "releves": 26
+    "releves": 26,
+    "session_estimee_min": 13.3,
+    "visites_jour": 571300
+   },
+   "2026-12-12": {
+    "favoris": 870969,
+    "jaime": 521066,
+    "jaime_pas": 19248,
+    "joueurs_max": 4651,
+    "joueurs_moyens": 4651.0,
+    "releves": 1
    }
   },
   "nom": "Break and Steal an Egg"
@@ -333,7 +543,16 @@
     "jaime_pas": 3585,
     "joueurs_max": 874,
     "joueurs_moyens": 645.8,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 34404
+   },
+   "2026-12-12": {
+    "favoris": 2419182,
+    "jaime": 103377,
+    "jaime_pas": 3585,
+    "joueurs_max": 628,
+    "joueurs_moyens": 628.0,
+    "releves": 1
    }
   },
   "nom": "+1 Stone Skipping"
@@ -346,7 +565,16 @@
     "jaime_pas": 4038,
     "joueurs_max": 6166,
     "joueurs_moyens": 4035.6,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 272910
+   },
+   "2026-12-12": {
+    "favoris": 217423,
+    "jaime": 266335,
+    "jaime_pas": 4039,
+    "joueurs_max": 3395,
+    "joueurs_moyens": 3395.0,
+    "releves": 1
    }
   },
   "nom": "Climb For Animals Eggs🥚"
@@ -359,7 +587,16 @@
     "jaime_pas": 14970,
     "joueurs_max": 3495,
     "joueurs_moyens": 2391.8,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 285348
+   },
+   "2026-12-12": {
+    "favoris": 321515,
+    "jaime": 44310,
+    "jaime_pas": 14973,
+    "joueurs_max": 2499,
+    "joueurs_moyens": 2499.0,
+    "releves": 1
    }
   },
   "nom": "7 Days Cat-Sitting"
@@ -372,7 +609,16 @@
     "jaime_pas": 2380,
     "joueurs_max": 6805,
     "joueurs_moyens": 4171.6,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 353659
+   },
+   "2026-12-12": {
+    "favoris": 1608994,
+    "jaime": 37432,
+    "jaime_pas": 2380,
+    "joueurs_max": 4341,
+    "joueurs_moyens": 4341.0,
+    "releves": 1
    }
   },
   "nom": "Bike For Egg!"
@@ -394,7 +640,17 @@
     "jaime_pas": 20425,
     "joueurs_max": 67943,
     "joueurs_moyens": 47500.9,
-    "releves": 26
+    "releves": 26,
+    "session_estimee_min": 13.7,
+    "visites_jour": 4977996
+   },
+   "2026-12-12": {
+    "favoris": 567136,
+    "jaime": 313013,
+    "jaime_pas": 20435,
+    "joueurs_max": 42944,
+    "joueurs_moyens": 42944.0,
+    "releves": 1
    }
   },
   "nom": "Throw Food For Animals"
@@ -407,7 +663,16 @@
     "jaime_pas": 16455,
     "joueurs_max": 26925,
     "joueurs_moyens": 17523.7,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 3229202
+   },
+   "2026-12-12": {
+    "favoris": 349946,
+    "jaime": 220744,
+    "jaime_pas": 16461,
+    "joueurs_max": 20652,
+    "joueurs_moyens": 20652.0,
+    "releves": 1
    }
   },
   "nom": "Turbo Soccer ⚽ [Season 1]"
@@ -420,7 +685,16 @@
     "jaime_pas": 9237,
     "joueurs_max": 6546,
     "joueurs_moyens": 5154.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 300653
+   },
+   "2026-12-12": {
+    "favoris": 291937,
+    "jaime": 55583,
+    "jaime_pas": 9238,
+    "joueurs_max": 3942,
+    "joueurs_moyens": 3942.0,
+    "releves": 1
    }
   },
   "nom": "[🎄] Sell Fries! [Anomaly] 🍟"
@@ -433,7 +707,16 @@
     "jaime_pas": 4045,
     "joueurs_max": 4270,
     "joueurs_moyens": 3425.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 186009
+   },
+   "2026-12-12": {
+    "favoris": 282161,
+    "jaime": 46693,
+    "jaime_pas": 4045,
+    "joueurs_max": 3318,
+    "joueurs_moyens": 3318.0,
+    "releves": 1
    }
   },
   "nom": "Evermore High 🦢"
@@ -446,7 +729,16 @@
     "jaime_pas": 1736,
     "joueurs_max": 722,
     "joueurs_moyens": 437.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 39592
+   },
+   "2026-12-12": {
+    "favoris": 1446294,
+    "jaime": 23195,
+    "jaime_pas": 1736,
+    "joueurs_max": 736,
+    "joueurs_moyens": 736.0,
+    "releves": 1
    }
   },
   "nom": "[⚠️] Robar un huevo de payaso"
@@ -459,7 +751,16 @@
     "jaime_pas": 10298,
     "joueurs_max": 2407,
     "joueurs_moyens": 1853.7,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 165281
+   },
+   "2026-12-12": {
+    "favoris": 322704,
+    "jaime": 77553,
+    "jaime_pas": 10299,
+    "joueurs_max": 662,
+    "joueurs_moyens": 662.0,
+    "releves": 1
    }
   },
   "nom": "Sarab"
@@ -472,7 +773,16 @@
     "jaime_pas": 4703,
     "joueurs_max": 76,
     "joueurs_moyens": 53.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 13789
+   },
+   "2026-12-12": {
+    "favoris": 176830,
+    "jaime": 36440,
+    "jaime_pas": 4704,
+    "joueurs_max": 51,
+    "joueurs_moyens": 51.0,
+    "releves": 1
    }
   },
   "nom": "Makeup Mania! [ORIGINAL]"
@@ -485,10 +795,19 @@
     "jaime_pas": 14081,
     "joueurs_max": 1734,
     "joueurs_moyens": 1397.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 149143
+   },
+   "2026-12-12": {
+    "favoris": 194924,
+    "jaime": 102835,
+    "jaime_pas": 14083,
+    "joueurs_max": 1697,
+    "joueurs_moyens": 1697.0,
+    "releves": 1
    }
   },
-  "nom": "🦃 [UPD] Bike Universe"
+  "nom": "⏳[24H] Bike Universe"
  },
  "10768449395": {
   "jours": {
@@ -498,7 +817,16 @@
     "jaime_pas": 400,
     "joueurs_max": 1468,
     "joueurs_moyens": 913.9,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 56638
+   },
+   "2026-12-12": {
+    "favoris": 714626,
+    "jaime": 5773,
+    "jaime_pas": 400,
+    "joueurs_max": 981,
+    "joueurs_moyens": 981.0,
+    "releves": 1
    }
   },
   "nom": "Train Pets for Eggs"
@@ -511,7 +839,16 @@
     "jaime_pas": 731,
     "joueurs_max": 4,
     "joueurs_moyens": 0.8,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 92
+   },
+   "2026-12-12": {
+    "favoris": 56192,
+    "jaime": 5945,
+    "jaime_pas": 731,
+    "joueurs_max": 1,
+    "joueurs_moyens": 1.0,
+    "releves": 1
    }
   },
   "nom": "[🎃] Call A Pet"
@@ -524,7 +861,16 @@
     "jaime_pas": 3685,
     "joueurs_max": 11172,
     "joueurs_moyens": 7990.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 433712
+   },
+   "2026-12-12": {
+    "favoris": 124183,
+    "jaime": 68228,
+    "jaime_pas": 3688,
+    "joueurs_max": 3854,
+    "joueurs_moyens": 3854.0,
+    "releves": 1
    }
   },
   "nom": "صيد الضبّان"
@@ -537,7 +883,16 @@
     "jaime_pas": 2904,
     "joueurs_max": 2972,
     "joueurs_moyens": 2205.8,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 115454
+   },
+   "2026-12-12": {
+    "favoris": 398500,
+    "jaime": 46034,
+    "jaime_pas": 2904,
+    "joueurs_max": 2055,
+    "joueurs_moyens": 2055.0,
+    "releves": 1
    }
   },
   "nom": "[👑⚔️] Steal A Pet And Ride It!"
@@ -550,7 +905,16 @@
     "jaime_pas": 13779,
     "joueurs_max": 4105,
     "joueurs_moyens": 3113.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 263662
+   },
+   "2026-12-12": {
+    "favoris": 129661,
+    "jaime": 101246,
+    "jaime_pas": 13780,
+    "joueurs_max": 2959,
+    "joueurs_moyens": 2959.0,
+    "releves": 1
    }
   },
   "nom": "[NIGHT] Fake an Egg"
@@ -563,7 +927,16 @@
     "jaime_pas": 7709,
     "joueurs_max": 17536,
     "joueurs_moyens": 11765.5,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1111863
+   },
+   "2026-12-12": {
+    "favoris": 264448,
+    "jaime": 42620,
+    "jaime_pas": 7710,
+    "joueurs_max": 14903,
+    "joueurs_moyens": 14903.0,
+    "releves": 1
    }
   },
   "nom": "MOUSE 🎄"
@@ -576,7 +949,16 @@
     "jaime_pas": 9972,
     "joueurs_max": 11657,
     "joueurs_moyens": 4841.5,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 297110
+   },
+   "2026-12-12": {
+    "favoris": 350277,
+    "jaime": 281009,
+    "jaime_pas": 9974,
+    "joueurs_max": 4524,
+    "joueurs_moyens": 4524.0,
+    "releves": 1
    }
   },
   "nom": "[🎄] +1 Venom Evolution"
@@ -589,7 +971,16 @@
     "jaime_pas": 20781,
     "joueurs_max": 2095,
     "joueurs_moyens": 1638.6,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 219072
+   },
+   "2026-12-12": {
+    "favoris": 260790,
+    "jaime": 56782,
+    "jaime_pas": 20782,
+    "joueurs_max": 2791,
+    "joueurs_moyens": 2791.0,
+    "releves": 1
    }
   },
   "nom": "Cat Battles 🐾"
@@ -602,7 +993,16 @@
     "jaime_pas": 10679,
     "joueurs_max": 7879,
     "joueurs_moyens": 6197.5,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 481236
+   },
+   "2026-12-12": {
+    "favoris": 550235,
+    "jaime": 128078,
+    "jaime_pas": 10685,
+    "joueurs_max": 7665,
+    "joueurs_moyens": 7665.0,
+    "releves": 1
    }
   },
   "nom": "PINKIE PROMISE [CH 2]"
@@ -615,7 +1015,16 @@
     "jaime_pas": 17562,
     "joueurs_max": 11116,
     "joueurs_moyens": 8934.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1055539
+   },
+   "2026-12-12": {
+    "favoris": 328071,
+    "jaime": 131775,
+    "jaime_pas": 17564,
+    "joueurs_max": 8734,
+    "joueurs_moyens": 8734.0,
+    "releves": 1
    }
   },
   "nom": "🎄 Survive Your Ideas"
@@ -628,7 +1037,16 @@
     "jaime_pas": 3745,
     "joueurs_max": 5915,
     "joueurs_moyens": 4999.5,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 152010
+   },
+   "2026-12-12": {
+    "favoris": 263335,
+    "jaime": 104989,
+    "jaime_pas": 3746,
+    "joueurs_max": 4897,
+    "joueurs_moyens": 4897.0,
+    "releves": 1
    }
   },
   "nom": "[QOL🎉] Depth Incremental"
@@ -641,7 +1059,16 @@
     "jaime_pas": 9989,
     "joueurs_max": 31717,
     "joueurs_moyens": 25692.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1182157
+   },
+   "2026-12-12": {
+    "favoris": 782159,
+    "jaime": 145105,
+    "jaime_pas": 9998,
+    "joueurs_max": 22810,
+    "joueurs_moyens": 22810.0,
+    "releves": 1
    }
   },
   "nom": "[❄️LABS] Criminal Simulator 💰"
@@ -654,7 +1081,16 @@
     "jaime_pas": 9721,
     "joueurs_max": 18155,
     "joueurs_moyens": 13460.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1032988
+   },
+   "2026-12-12": {
+    "favoris": 201910,
+    "jaime": 52038,
+    "jaime_pas": 9736,
+    "joueurs_max": 14088,
+    "joueurs_moyens": 14088.0,
+    "releves": 1
    }
   },
   "nom": "13 Days to Escape [ALPHA]"
@@ -667,7 +1103,16 @@
     "jaime_pas": 6270,
     "joueurs_max": 40995,
     "joueurs_moyens": 30631.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1697288
+   },
+   "2026-12-12": {
+    "favoris": 1484733,
+    "jaime": 129844,
+    "jaime_pas": 6275,
+    "joueurs_max": 25524,
+    "joueurs_moyens": 25524.0,
+    "releves": 1
    }
   },
   "nom": "[🎄] 100 Miles Down the River"
@@ -680,7 +1125,16 @@
     "jaime_pas": 19741,
     "joueurs_max": 52753,
     "joueurs_moyens": 37485.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 4083357
+   },
+   "2026-12-12": {
+    "favoris": 155259,
+    "jaime": 72015,
+    "jaime_pas": 19767,
+    "joueurs_max": 47160,
+    "joueurs_moyens": 47160.0,
+    "releves": 1
    }
   },
   "nom": "Ragdoll Soccer"
@@ -693,7 +1147,16 @@
     "jaime_pas": 2212,
     "joueurs_max": 2835,
     "joueurs_moyens": 2485.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 120415
+   },
+   "2026-12-12": {
+    "favoris": 593659,
+    "jaime": 25355,
+    "jaime_pas": 2212,
+    "joueurs_max": 2216,
+    "joueurs_moyens": 2216.0,
+    "releves": 1
    }
   },
   "nom": "[🐟] Net a Fish!"
@@ -706,7 +1169,16 @@
     "jaime_pas": 32750,
     "joueurs_max": 13070,
     "joueurs_moyens": 10170.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1304165
+   },
+   "2026-12-12": {
+    "favoris": 845318,
+    "jaime": 178755,
+    "jaime_pas": 32751,
+    "joueurs_max": 8257,
+    "joueurs_moyens": 8257.0,
+    "releves": 1
    }
   },
   "nom": "DONT SPLASH"
@@ -719,7 +1191,16 @@
     "jaime_pas": 5885,
     "joueurs_max": 16856,
     "joueurs_moyens": 12701.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 924357
+   },
+   "2026-12-12": {
+    "favoris": 127532,
+    "jaime": 41729,
+    "jaime_pas": 5888,
+    "joueurs_max": 10838,
+    "joueurs_moyens": 10838.0,
+    "releves": 1
    }
   },
   "nom": "Can You Pass A Driving Test?"
@@ -732,7 +1213,16 @@
     "jaime_pas": 8479,
     "joueurs_max": 26286,
     "joueurs_moyens": 17726.9,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1124650
+   },
+   "2026-12-12": {
+    "favoris": 549374,
+    "jaime": 45653,
+    "jaime_pas": 8484,
+    "joueurs_max": 20785,
+    "joueurs_moyens": 20785.0,
+    "releves": 1
    }
   },
   "nom": "[CHEETAH🐆] FERAL 🐺 Animal Survival"
@@ -745,7 +1235,16 @@
     "jaime_pas": 2301,
     "joueurs_max": 19425,
     "joueurs_moyens": 8086.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1180686
+   },
+   "2026-12-12": {
+    "favoris": 3098521,
+    "jaime": 12800,
+    "jaime_pas": 2301,
+    "joueurs_max": 8560,
+    "joueurs_moyens": 8560.0,
+    "releves": 1
    }
   },
   "nom": "[SURVIVAL] NIGHT WITH OPAH"
@@ -758,7 +1257,16 @@
     "jaime_pas": 6137,
     "joueurs_max": 7536,
     "joueurs_moyens": 5642.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 234895
+   },
+   "2026-12-12": {
+    "favoris": 176013,
+    "jaime": 274030,
+    "jaime_pas": 6138,
+    "joueurs_max": 4860,
+    "joueurs_moyens": 4860.0,
+    "releves": 1
    }
   },
   "nom": "Sweep The Moon 🌕"
@@ -771,7 +1279,16 @@
     "jaime_pas": 13291,
     "joueurs_max": 28500,
     "joueurs_moyens": 23661.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1461762
+   },
+   "2026-12-12": {
+    "favoris": 226714,
+    "jaime": 61295,
+    "jaime_pas": 13302,
+    "joueurs_max": 20325,
+    "joueurs_moyens": 20325.0,
+    "releves": 1
    }
   },
   "nom": "Voxel Wars"
@@ -784,7 +1301,16 @@
     "jaime_pas": 15158,
     "joueurs_max": 130207,
     "joueurs_moyens": 107439.7,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 6382483
+   },
+   "2026-12-12": {
+    "favoris": 527752,
+    "jaime": 167625,
+    "jaime_pas": 15180,
+    "joueurs_max": 106487,
+    "joueurs_moyens": 106487.0,
+    "releves": 1
    }
   },
   "nom": "Hyper Realistic Ragdoll"
@@ -797,7 +1323,16 @@
     "jaime_pas": 9951,
     "joueurs_max": 9475,
     "joueurs_moyens": 7314.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 941320
+   },
+   "2026-12-12": {
+    "favoris": 70712,
+    "jaime": 82276,
+    "jaime_pas": 9964,
+    "joueurs_max": 8599,
+    "joueurs_moyens": 8599.0,
+    "releves": 1
    }
   },
   "nom": "Volley Bomb"
@@ -810,7 +1345,16 @@
     "jaime_pas": 2489,
     "joueurs_max": 2082,
     "joueurs_moyens": 1791.4,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 198603
+   },
+   "2026-12-12": {
+    "favoris": 77402,
+    "jaime": 15426,
+    "jaime_pas": 2491,
+    "joueurs_max": 2116,
+    "joueurs_moyens": 2116.0,
+    "releves": 1
    }
   },
   "nom": "Sandworm Playground"
@@ -823,7 +1367,16 @@
     "jaime_pas": 653,
     "joueurs_max": 36094,
     "joueurs_moyens": 24075.7,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1896000
+   },
+   "2026-12-12": {
+    "favoris": 181053,
+    "jaime": 3427,
+    "jaime_pas": 665,
+    "joueurs_max": 25670,
+    "joueurs_moyens": 25670.0,
+    "releves": 1
    }
   },
   "nom": "Clean a Pool!💦"
@@ -845,7 +1398,17 @@
     "jaime_pas": 6429,
     "joueurs_max": 1522491,
     "joueurs_moyens": 1303800.4,
-    "releves": 26
+    "releves": 26,
+    "session_estimee_min": 80.8,
+    "visites_jour": 23231110
+   },
+   "2026-12-12": {
+    "favoris": 73565,
+    "jaime": 91550,
+    "jaime_pas": 6506,
+    "joueurs_max": 798124,
+    "joueurs_moyens": 798124.0,
+    "releves": 1
    }
   },
   "nom": "Anime Pixel Legends"
@@ -858,7 +1421,16 @@
     "jaime_pas": 2125,
     "joueurs_max": 12421,
     "joueurs_moyens": 10126.2,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 1226740
+   },
+   "2026-12-12": {
+    "favoris": 347820,
+    "jaime": 56161,
+    "jaime_pas": 2131,
+    "joueurs_max": 9888,
+    "joueurs_moyens": 9888.0,
+    "releves": 1
    }
   },
   "nom": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll"
@@ -871,7 +1443,16 @@
     "jaime_pas": 1668,
     "joueurs_max": 83026,
     "joueurs_moyens": 65073.6,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 4155504
+   },
+   "2026-12-12": {
+    "favoris": 1365365,
+    "jaime": 31676,
+    "jaime_pas": 1678,
+    "joueurs_max": 61338,
+    "joueurs_moyens": 61338.0,
+    "releves": 1
    }
   },
   "nom": "Throw An Egg Into Space"
@@ -884,7 +1465,16 @@
     "jaime_pas": 5279,
     "joueurs_max": 232742,
     "joueurs_moyens": 194702.8,
-    "releves": 16
+    "releves": 16,
+    "visites_jour": 9031755
+   },
+   "2026-12-12": {
+    "favoris": 2169663,
+    "jaime": 131930,
+    "jaime_pas": 5300,
+    "joueurs_max": 187949,
+    "joueurs_moyens": 187949.0,
+    "releves": 1
    }
   },
   "nom": "Snipe For Animals"
@@ -897,7 +1487,16 @@
     "jaime_pas": 6,
     "joueurs_max": 68,
     "joueurs_moyens": 45.5,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 4542
+   },
+   "2026-12-12": {
+    "favoris": 857,
+    "jaime": 12,
+    "jaime_pas": 6,
+    "joueurs_max": 50,
+    "joueurs_moyens": 50.0,
+    "releves": 1
    }
   },
   "nom": "💦 Build a Waterpark 🌴"
@@ -910,7 +1509,16 @@
     "jaime_pas": 114,
     "joueurs_max": 5671,
     "joueurs_moyens": 4561.8,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 294240
+   },
+   "2026-12-12": {
+    "favoris": 43366,
+    "jaime": 1951,
+    "jaime_pas": 114,
+    "joueurs_max": 3849,
+    "joueurs_moyens": 3849.0,
+    "releves": 1
    }
   },
   "nom": "cutie game"
@@ -941,7 +1549,17 @@
     "jaime_pas": 1451017,
     "joueurs_max": 613192,
     "joueurs_moyens": 383496.8,
-    "releves": 26
+    "releves": 26,
+    "session_estimee_min": 16.6,
+    "visites_jour": 33209057
+   },
+   "2026-12-12": {
+    "favoris": 31439965,
+    "jaime": 8857961,
+    "jaime_pas": 1451066,
+    "joueurs_max": 482340,
+    "joueurs_moyens": 482340.0,
+    "releves": 1
    }
   },
   "nom": "Brookhaven 🏡RP"
@@ -972,7 +1590,17 @@
     "jaime_pas": 1519260,
     "joueurs_max": 799813,
     "joueurs_moyens": 487241.2,
-    "releves": 26
+    "releves": 26,
+    "session_estimee_min": 33.7,
+    "visites_jour": 20802499
+   },
+   "2026-12-12": {
+    "favoris": 29993557,
+    "jaime": 9705139,
+    "jaime_pas": 1519266,
+    "joueurs_max": 590204,
+    "joueurs_moyens": 590204.0,
+    "releves": 1
    }
   },
   "nom": "[DAY 11 🎁] Adopt Me!"
@@ -985,10 +1613,19 @@
     "jaime_pas": 352703,
     "joueurs_max": 23008,
     "joueurs_moyens": 16698.1,
-    "releves": 17
+    "releves": 17,
+    "visites_jour": 2025060
+   },
+   "2026-12-12": {
+    "favoris": 7396720,
+    "jaime": 10156391,
+    "jaime_pas": 352713,
+    "joueurs_max": 18207,
+    "joueurs_moyens": 18207.0,
+    "releves": 1
    }
   },
-  "nom": "+1 Speed Keyboard Escape | Candy & Chocolate"
+  "nom": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate"
  },
  "994732206": {
   "jours": {
@@ -1007,7 +1644,17 @@
     "jaime_pas": 1076525,
     "joueurs_max": 445046,
     "joueurs_moyens": 293991.2,
-    "releves": 26
+    "releves": 26,
+    "session_estimee_min": 19.2,
+    "visites_jour": 22044309
+   },
+   "2026-12-12": {
+    "favoris": 20423239,
+    "jaime": 12983086,
+    "jaime_pas": 1076543,
+    "joueurs_max": 289303,
+    "joueurs_moyens": 289303.0,
+    "releves": 1
    }
   },
   "nom": "Blox Fruits"
