@@ -130,10 +130,20 @@
   "updated": "2026-12-05T16:32:14.98Z"
  },
  "10764627709": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T20:17:20Z",
+    "nom_apres": "Huss Valley",
+    "nom_avant": "Huss Valley",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T19:52:48.583Z"
+   }
+  ],
   "nom": "Huss Valley",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-14T19:34:50.388Z"
+  "updated": "2026-12-15T19:52:48.583Z"
  },
  "10765288803": {
   "historique": [],
@@ -346,10 +356,20 @@
   "updated": "2026-12-15T17:50:11.388Z"
  },
  "10773618503": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T20:17:20Z",
+    "nom_apres": "Hyper Realistic Ragdoll",
+    "nom_avant": "Hyper Realistic Ragdoll",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T20:05:48.129Z"
+   }
+  ],
   "nom": "Hyper Realistic Ragdoll",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-14T21:49:59.713Z"
+  "updated": "2026-12-15T20:05:48.129Z"
  },
  "10774204862": {
   "historique": [],
@@ -384,18 +404,27 @@
  "10775691788": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T19:15:41.303Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-15T20:17:20Z",
+    "nom_apres": "Throw An Egg Into Space",
+    "nom_avant": "Throw An Egg Into Space",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T20:16:23.835Z"
    }
   ],
   "nom": "Throw An Egg Into Space",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T19:15:41.303Z"
+  "updated": "2026-12-15T20:16:23.835Z"
  },
  "10776692342": {
   "historique": [
