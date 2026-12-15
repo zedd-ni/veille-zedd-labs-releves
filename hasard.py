@@ -35,7 +35,7 @@ ETAT = os.path.join(DATA, "hasard_etat.json")
 RESUME = os.path.join(DATA, "hasard_resume.json")
 SUIVI = os.path.join(DATA, "hasard_suivi.json")
 
-TIRAGES = 3000          # numéros piochés par jour
+TIRAGES = 10000         # numéros piochés par jour (15/12 : 3 000 donnaient 7 vraies sorties sur 2 400 jeux existants)
 SEUIL_VISITES = 100     # une « vraie sortie » : au moins 100 visites
 FENETRE_JOURS = 30      # jeux créés ces 30 derniers jours
 SUIVI_MAX = 1500        # jeux tirés suivis chaque heure (les plus récents)

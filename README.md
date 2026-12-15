@@ -18,7 +18,7 @@ joueurs connectés, visites, favoris, « j'aime » et « j'aime pas ». Aucun co
 
 ## Tirage au hasard de jeux neufs (ajouté le 15/12/2026)
 Pourquoi : la Veille voyait surtout des jeux qui ont réussi. Pour savoir ce qui marche, il faut comparer ce qui réussit à **tout ce qui sort**, échecs compris.
-- `hasard.py` (workflow « Tirage au hasard de jeux neufs », toutes les 6 heures) : une fois par jour, il repère la plage des numéros de jeux créés ces 30 derniers jours (les numéros se suivent), en pioche 3 000 au hasard, et garde les **vraies sorties** (au moins 100 visites, pas un nom par défaut). Puis, toutes les 6 heures, il relève les jeux tirés (1 500 au plus, les plus récents ; suivis 75 jours).
+- `hasard.py` (workflow « Tirage au hasard de jeux neufs », toutes les 6 heures) : une fois par jour, il repère la plage des numéros de jeux créés ces 30 derniers jours (les numéros se suivent), en pioche 10 000 au hasard, et garde les **vraies sorties** (au moins 100 visites, pas un nom par défaut). Puis, toutes les 6 heures, il relève les jeux tirés (1 500 au plus, les plus récents ; suivis 75 jours).
 - `data/hasard.json` : les jeux tirés (nom, date de création, genre officiel, créateur, visites et joueurs au tirage).
 - `data/hasard_suivi.json` : par jeu et par jour, le plus haut nombre de joueurs vu (pic **approché** : 4 relevés par jour), les visites et les favoris.
 - `data/hasard_resume.json` : par genre, combien de jeux tirés et combien ont dépassé 100 et 1 000 joueurs ; les débuts de titre qui reviennent par semaine (les vagues de copies : « grow a », « steal a »).
