@@ -1,0 +1,41 @@
+name: Tirage au hasard de jeux neufs
+
+on:
+  schedule:
+    - cron: "41 */6 * * *"   # toutes les 6 heures (UTC) : relevé des jeux tirés ; le tirage se fait une fois par jour
+  workflow_dispatch:        # lancement à la main pour tester
+
+permissions:
+  contents: write
+
+concurrency:
+  group: releve
+  cancel-in-progress: false
+
+jobs:
+  hasard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tirer et relever les jeux neufs
+        run: python hasard.py
+      - name: Enregistrer les chiffres
+        if: always()
+        run: |
+          git config user.name "releve-zedd-labs"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+            exit 0
+          fi
+          git commit -m "Tirage au hasard $(date -u +%Y-%m-%dT%H:%MZ)"
+          for essai in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
