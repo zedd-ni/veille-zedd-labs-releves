@@ -1,7 +1,8 @@
 {
- "dernier_releve_reussi_utc": "2026-12-15T18:17:20Z",
- "dernier_releve_utc": "2026-12-15T18:17:20Z",
+ "dernier_releve_reussi_utc": "2026-12-15T18:27:47Z",
+ "dernier_releve_utc": "2026-12-15T18:27:47Z",
  "erreurs": [],
  "jeux_demandes": 80,
- "jeux_releves": 80
+ "jeux_releves": 80,
+ "maj_detectees_cette_heure": 0
 }
