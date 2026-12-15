@@ -21,6 +21,7 @@ import urllib.request
 ICI = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ICI, "data")
 RELEVES = os.path.join(DATA, "releves")
+MAJ = os.path.join(DATA, "maj.json")
 ENTETE = ["horodatage_utc", "univers", "place", "joueurs", "visites", "favoris", "jaime", "jaime_pas", "nom"]
 UA = {"User-Agent": "veille-zedd-labs/1.0 (releve horaire de compteurs publics)", "Accept": "application/json"}
 
@@ -77,6 +78,7 @@ def releve(maintenant, demander=demander):
 
     ids = sorted({univers[str(j.get("place"))] for j in jeux if str(j.get("place")) in univers})
     lignes = []
+    toutes = []
     horo = maintenant.strftime("%Y-%m-%dT%H:%M:%SZ")
     for lot in paquets(ids, 50):
         liste = ",".join(map(str, lot))
@@ -90,6 +92,7 @@ def releve(maintenant, demander=demander):
         except Exception as e:  # noqa: BLE001
             erreurs.append(f"votes {liste} : {e}")
             votes = {}
+        toutes.extend(infos)
         for g in infos:
             v = votes.get(g.get("id"), {})
             lignes.append([horo, g.get("id"), g.get("rootPlaceId"), g.get("playing"), g.get("visits"),
@@ -105,13 +108,81 @@ def releve(maintenant, demander=demander):
                 w.writerow(ENTETE)
             w.writerows(lignes)
 
+    nouvelles_maj = suivre_maj(toutes, horo) if toutes else 0
+
     etat = lire_json(os.path.join(DATA, "etat.json"), {})
     etat.update({"dernier_releve_utc": horo, "jeux_demandes": len(jeux), "jeux_releves": len(lignes),
-                 "erreurs": erreurs[-20:]})
+                 "erreurs": erreurs[-20:], "maj_detectees_cette_heure": nouvelles_maj})
     if lignes:
         etat["dernier_releve_reussi_utc"] = horo
     ecrire_json(os.path.join(DATA, "etat.json"), etat)
     return lignes, erreurs
+
+
+def suivre_maj(infos, horo):
+    """Mises à jour des jeux (ajouté le 15/12/2026, demande de Samuel).
+
+    Roblox donne pour chaque jeu la date de sa dernière publication (« updated ») et son nom.
+    À chaque relevé, si l'une ou l'autre a changé depuis l'heure précédente, on l'ajoute à
+    l'historique du jeu dans data/maj.json (le nom change souvent avec une grosse mise à jour :
+    « [🎄 UPDATE] … »). Rien n'est noté pour la première heure de suivi d'un jeu.
+    """
+    maj = lire_json(MAJ, {})
+    nouvelles = 0
+    for g in infos:
+        u, upd, nom = str(g.get("id", "")), g.get("updated"), g.get("name", "")
+        if not u or not upd:
+            continue
+        d = maj.get(u)
+        if d is None:
+            maj[u] = {"nom": nom, "updated": upd, "suivi_depuis_utc": horo, "historique": []}
+            continue
+        publie, renomme = upd != d.get("updated"), nom != d.get("nom")
+        if publie or renomme:
+            d.setdefault("historique", []).append({"detecte_utc": horo, "updated": upd, "publie": publie,
+                                                   "nom_change": renomme, "nom_avant": d.get("nom"), "nom_apres": nom})
+            d["historique"] = d["historique"][-80:]
+            d["updated"], d["nom"] = upd, nom
+            nouvelles += 1
+    ecrire_json(MAJ, maj)
+    return nouvelles
+
+
+def effets_maj(resume_jours):
+    """Pour chaque mise à jour publiée : joueurs moyens des 3 jours complets avant et des 3 jours après.
+
+    Il faut au moins 2 jours de chaque côté. « autres_maj_3j » compte les autres publications à moins de
+    3 jours : quand il y en a, l'effet mesuré est mélangé (à lire avec prudence). C'est une mesure
+    simple, pas une preuve : un week-end, Noël ou une pub peuvent aussi faire bouger les joueurs.
+    """
+    maj = lire_json(MAJ, {})
+    for u, d in maj.items():
+        jours = resume_jours.get(u, {}).get("jours", {})
+        publies = [h for h in d.get("historique", []) if h.get("publie")]
+        for h in publies:
+            try:
+                j0 = dt.date.fromisoformat(str(h["updated"])[:10])
+            except ValueError:
+                continue
+            def moyennes(sens):
+                vals = [jours.get((j0 + dt.timedelta(days=sens * k)).isoformat(), {}).get("joueurs_moyens") for k in (1, 2, 3)]
+                return [v for v in vals if v is not None]
+            avant, apres = moyennes(-1), moyennes(1)
+            if len(avant) >= 2 and len(apres) >= 2:
+                a, b = sum(avant) / len(avant), sum(apres) / len(apres)
+                h["joueurs_avant_3j"], h["joueurs_apres_3j"] = round(a, 1), round(b, 1)
+                h["effet_pct"] = round((b - a) * 100 / a, 1) if a > 0 else None
+            autres = 0
+            for o in publies:
+                if o is h:
+                    continue
+                try:
+                    if abs((dt.date.fromisoformat(str(o["updated"])[:10]) - j0).days) <= 3:
+                        autres += 1
+                except ValueError:
+                    pass
+            h["autres_maj_3j"] = autres
+    ecrire_json(MAJ, maj)
 
 
 def nombre(x):
@@ -163,7 +234,7 @@ def resume():
 
 if __name__ == "__main__":
     lignes, erreurs = releve(dt.datetime.now(dt.timezone.utc).replace(microsecond=0))
-    resume()
+    effets_maj(resume())
     print(f"{len(lignes)} jeux relevés, {len(erreurs)} erreur(s)")
     for e in erreurs:
         print(" -", e)
