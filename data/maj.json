@@ -22,10 +22,20 @@
   "updated": "2026-12-15T19:15:17.513Z"
  },
  "10323282681": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:36:32.864Z"
+   }
+  ],
   "nom": "[🍵] Roburbia [WELL-BEING UPDATE]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T17:28:29.131Z"
+  "updated": "2026-12-15T21:36:32.864Z"
  },
  "10563114921": {
   "historique": [],
@@ -180,10 +190,20 @@
   "updated": "2026-12-02T20:14:00.179Z"
  },
  "10766620257": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "Bike For Egg!",
+    "nom_avant": "Bike For Egg!",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:42:01.618Z"
+   }
+  ],
   "nom": "Bike For Egg!",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-11T22:28:14.553Z"
+  "updated": "2026-12-15T21:42:01.618Z"
  },
  "10766972131": {
   "historique": [],
@@ -320,18 +340,27 @@
  "10770730129": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T21:14:10.454Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:26:31.758Z"
    }
   ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T21:14:10.454Z"
+  "updated": "2026-12-15T21:26:31.758Z"
  },
  "10771053183": {
   "historique": [],
@@ -370,26 +399,45 @@
   "updated": "2026-12-15T16:54:29.818Z"
  },
  "10773416193": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "Voxel Wars",
+    "nom_avant": "Voxel Wars",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T22:09:38.647Z"
+   }
+  ],
   "nom": "Voxel Wars",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T17:50:11.388Z"
+  "updated": "2026-12-15T22:09:38.647Z"
  },
  "10773618503": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Hyper Realistic Ragdoll",
     "nom_avant": "Hyper Realistic Ragdoll",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T20:05:48.129Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "Hyper Realistic Ragdoll",
+    "nom_avant": "Hyper Realistic Ragdoll",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:45:40.058Z"
    }
   ],
   "nom": "Hyper Realistic Ragdoll",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T20:05:48.129Z"
+  "updated": "2026-12-15T21:45:40.058Z"
  },
  "10774204862": {
   "historique": [],
@@ -404,37 +452,66 @@
   "updated": "2026-12-15T14:21:46.074Z"
  },
  "10774538332": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "Clean a Pool!💦",
+    "nom_avant": "Clean a Pool!💦",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:28:08.495Z"
+   }
+  ],
   "nom": "Clean a Pool!💦",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-13T17:42:15.855Z"
+  "updated": "2026-12-15T21:28:08.495Z"
  },
  "10774764208": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T21:13:39.997Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "Anime Pixel Legends",
+    "nom_avant": "Anime Pixel Legends",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:45:46.902Z"
    }
   ],
   "nom": "Anime Pixel Legends",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T21:13:39.997Z"
+  "updated": "2026-12-15T21:45:46.902Z"
  },
  "10775016983": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
+    "nom_avant": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T22:00:40.42Z"
+   }
+  ],
   "nom": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T00:52:01.891Z"
+  "updated": "2026-12-15T22:00:40.42Z"
  },
  "10775691788": {
   "historique": [
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -443,7 +520,7 @@
     "updated": "2026-12-15T19:15:41.303Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -452,18 +529,27 @@
     "updated": "2026-12-15T20:16:23.835Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T21:13:40.763Z"
+   },
+   {
+    "autres_maj_3j": 3,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "Throw An Egg Into Space",
+    "nom_avant": "Throw An Egg Into Space",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T22:14:48.531Z"
    }
   ],
   "nom": "Throw An Egg Into Space",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T21:13:40.763Z"
+  "updated": "2026-12-15T22:14:48.531Z"
  },
  "10776692342": {
   "historique": [
@@ -491,10 +577,20 @@
   "updated": "2026-12-15T21:08:13.086Z"
  },
  "10776816185": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T22:17:20Z",
+    "nom_apres": "Road to Area 51",
+    "nom_avant": "Road to Area 51",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:43:09.773Z"
+   }
+  ],
   "nom": "Road to Area 51",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-14T05:10:19.051Z"
+  "updated": "2026-12-15T21:43:09.773Z"
  },
  "10777356903": {
   "historique": [],
