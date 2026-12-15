@@ -1,0 +1,65 @@
+{
+ "debuts_de_titre_par_semaine": {
+  "2026-S49": [
+   [
+    "spend money",
+    1
+   ],
+   [
+    "herd sheeps",
+    1
+   ]
+  ],
+  "2026-S50": [
+   [
+    "upd mining",
+    1
+   ],
+   [
+    "release steal",
+    1
+   ],
+   [
+    "snow day",
+    1
+   ],
+   [
+    "anime pixel",
+    1
+   ],
+   [
+    "talladega vs",
+    1
+   ]
+  ]
+ },
+ "jeux_tires": 7,
+ "mis_a_jour_utc": "2026-12-15T18:37:36Z",
+ "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
+ "par_genre": {
+  "Entertainment": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Party & Casual / Minigame": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Simulation": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 4
+  },
+  "Strategy / Tower Defense": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  }
+ }
+}
