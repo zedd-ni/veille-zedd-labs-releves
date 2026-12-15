@@ -118,10 +118,20 @@
   "updated": "2026-12-15T18:00:26.079Z"
  },
  "10763764817": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T21:17:20Z",
+    "nom_apres": "[🕸️] Swing For Eggs",
+    "nom_avant": "[🕸️] Swing For Eggs",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:04:28.326Z"
+   }
+  ],
   "nom": "[🕸️] Swing For Eggs",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-13T02:31:05.23Z"
+  "updated": "2026-12-15T21:04:28.326Z"
  },
  "10764479526": {
   "historique": [],
@@ -308,10 +318,20 @@
   "updated": "2026-12-12T16:05:12.644Z"
  },
  "10770730129": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T21:17:20Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:14:10.454Z"
+   }
+  ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T17:31:42.243Z"
+  "updated": "2026-12-15T21:14:10.454Z"
  },
  "10771053183": {
   "historique": [],
@@ -390,10 +410,20 @@
   "updated": "2026-12-13T17:42:15.855Z"
  },
  "10774764208": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T21:17:20Z",
+    "nom_apres": "Anime Pixel Legends",
+    "nom_avant": "Anime Pixel Legends",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:13:39.997Z"
+   }
+  ],
   "nom": "Anime Pixel Legends",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-13T05:50:48.517Z"
+  "updated": "2026-12-15T21:13:39.997Z"
  },
  "10775016983": {
   "historique": [],
@@ -404,7 +434,7 @@
  "10775691788": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -413,34 +443,52 @@
     "updated": "2026-12-15T19:15:41.303Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T20:16:23.835Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-15T21:17:20Z",
+    "nom_apres": "Throw An Egg Into Space",
+    "nom_avant": "Throw An Egg Into Space",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:13:40.763Z"
    }
   ],
   "nom": "Throw An Egg Into Space",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T20:16:23.835Z"
+  "updated": "2026-12-15T21:13:40.763Z"
  },
  "10776692342": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Snipe For Animals",
     "nom_avant": "Snipe For Animals",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T18:50:01.412Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-15T21:17:20Z",
+    "nom_apres": "Snipe For Animals",
+    "nom_avant": "Snipe For Animals",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T21:08:13.086Z"
    }
   ],
   "nom": "Snipe For Animals",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T18:50:01.412Z"
+  "updated": "2026-12-15T21:08:13.086Z"
  },
  "10776816185": {
   "historique": [],
