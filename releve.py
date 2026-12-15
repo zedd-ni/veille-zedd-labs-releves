@@ -131,8 +131,8 @@ def suivre_maj(infos, horo):
     nouvelles = 0
     for g in infos:
         u, upd, nom = str(g.get("id", "")), g.get("updated"), g.get("name", "")
-        if not u or not upd:
-            continue
+        if not u or u == "0" or not upd or str(upd).startswith("0001"):
+            continue  # jeu supprimé ou indisponible : Roblox renvoie un numéro 0 et une date vide
         d = maj.get(u)
         if d is None:
             maj[u] = {"nom": nom, "updated": upd, "suivi_depuis_utc": horo, "historique": []}
