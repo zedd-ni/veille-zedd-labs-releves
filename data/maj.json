@@ -326,21 +326,41 @@
   "updated": "2026-12-15T07:27:58.595Z"
  },
  "10769941703": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T23:17:20Z",
+    "nom_apres": "13 Days to Escape [ALPHA]",
+    "nom_avant": "13 Days to Escape [ALPHA]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T22:26:36.984Z"
+   }
+  ],
   "nom": "13 Days to Escape [ALPHA]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T13:29:43.71Z"
+  "updated": "2026-12-15T22:26:36.984Z"
  },
  "10770526777": {
-  "historique": [],
-  "nom": "[UPD] 100 Miles Down the River",
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T23:17:20Z",
+    "nom_apres": "100 Miles Down the River",
+    "nom_avant": "[UPD] 100 Miles Down the River",
+    "nom_change": true,
+    "publie": true,
+    "updated": "2026-12-15T22:19:03.394Z"
+   }
+  ],
+  "nom": "100 Miles Down the River",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-12T16:05:12.644Z"
+  "updated": "2026-12-15T22:19:03.394Z"
  },
  "10770730129": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -349,18 +369,27 @@
     "updated": "2026-12-15T21:14:10.454Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T21:26:31.758Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-15T23:17:20Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T23:16:04.51Z"
    }
   ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T21:26:31.758Z"
+  "updated": "2026-12-15T23:16:04.51Z"
  },
  "10771053183": {
   "historique": [],
@@ -454,23 +483,32 @@
  "10774538332": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Clean a Pool!💦",
     "nom_avant": "Clean a Pool!💦",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T21:28:08.495Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-15T23:17:20Z",
+    "nom_apres": "Clean a Pool!💦",
+    "nom_avant": "Clean a Pool!💦",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T22:58:53.224Z"
    }
   ],
   "nom": "Clean a Pool!💦",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T21:28:08.495Z"
+  "updated": "2026-12-15T22:58:53.224Z"
  },
  "10774764208": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -479,39 +517,57 @@
     "updated": "2026-12-15T21:13:39.997Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T21:45:46.902Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-15T23:17:20Z",
+    "nom_apres": "Anime Pixel Legends",
+    "nom_avant": "Anime Pixel Legends",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T23:13:54.85Z"
    }
   ],
   "nom": "Anime Pixel Legends",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T21:45:46.902Z"
+  "updated": "2026-12-15T23:13:54.85Z"
  },
  "10775016983": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
     "nom_avant": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T22:00:40.42Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-15T23:17:20Z",
+    "nom_apres": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
+    "nom_avant": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T22:32:55.257Z"
    }
   ],
   "nom": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T22:00:40.42Z"
+  "updated": "2026-12-15T22:32:55.257Z"
  },
  "10775691788": {
   "historique": [
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -520,7 +576,7 @@
     "updated": "2026-12-15T19:15:41.303Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -529,7 +585,7 @@
     "updated": "2026-12-15T20:16:23.835Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -538,18 +594,27 @@
     "updated": "2026-12-15T21:13:40.763Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T22:14:48.531Z"
+   },
+   {
+    "autres_maj_3j": 4,
+    "detecte_utc": "2026-12-15T23:17:20Z",
+    "nom_apres": "Throw An Egg Into Space",
+    "nom_avant": "Throw An Egg Into Space",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T23:12:03.05Z"
    }
   ],
   "nom": "Throw An Egg Into Space",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T22:14:48.531Z"
+  "updated": "2026-12-15T23:12:03.05Z"
  },
  "10776692342": {
   "historique": [
@@ -635,10 +700,20 @@
   "updated": "2026-12-15T17:10:15.875Z"
  },
  "383310974": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-15T23:17:20Z",
+    "nom_apres": "[DAY 15 🎁] Adopt Me!",
+    "nom_avant": "[DAY 15 🎁] Adopt Me!",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-15T22:59:06.15Z"
+   }
+  ],
   "nom": "[DAY 15 🎁] Adopt Me!",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T17:00:14.614Z"
+  "updated": "2026-12-15T22:59:06.15Z"
  },
  "5569032992": {
   "historique": [],
