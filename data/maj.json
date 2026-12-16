@@ -30,7 +30,7 @@
  "10323282681": {
   "historique": [
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -39,7 +39,7 @@
     "updated": "2026-12-15T21:36:32.864Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -48,7 +48,7 @@
     "updated": "2026-12-16T00:58:02.665Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T03:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -57,18 +57,27 @@
     "updated": "2026-12-16T02:17:30.14Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T10:20:09.366Z"
+   },
+   {
+    "autres_maj_3j": 4,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:47:43.067Z"
    }
   ],
   "nom": "[🍵] Roburbia [WELL-BEING UPDATE]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T10:20:09.366Z"
+  "updated": "2026-12-16T11:47:43.067Z"
  },
  "10563114921": {
   "historique": [],
@@ -95,10 +104,20 @@
   "updated": "2026-12-15T03:44:14.333Z"
  },
  "10673920146": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "[🎄] Survive a Million Monkeys",
+    "nom_avant": "[🎄] Survive a Million Monkeys",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T12:06:58.557Z"
+   }
+  ],
   "nom": "[🎄] Survive a Million Monkeys",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-14T03:37:38.378Z"
+  "updated": "2026-12-16T12:06:58.557Z"
  },
  "10684750879": {
   "historique": [],
@@ -115,7 +134,7 @@
  "10701622575": {
   "historique": [
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T08:17:19Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -124,7 +143,7 @@
     "updated": "2026-12-16T08:08:56.975Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -133,18 +152,27 @@
     "updated": "2026-12-16T09:12:06.368Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T10:46:11.75Z"
+   },
+   {
+    "autres_maj_3j": 3,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
+    "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:57:11.657Z"
    }
   ],
   "nom": "[🌟X2 EVENT] Steal an Anime Pack",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T10:46:11.75Z"
+  "updated": "2026-12-16T11:57:11.657Z"
  },
  "10708913337": {
   "historique": [],
@@ -398,10 +426,20 @@
   "updated": "2026-12-16T09:37:04.831Z"
  },
  "10768449395": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "Train Pets for Eggs",
+    "nom_avant": "Train Pets for Eggs",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:23:30.372Z"
+   }
+  ],
   "nom": "Train Pets for Eggs",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T15:48:59.278Z"
+  "updated": "2026-12-16T11:23:30.372Z"
  },
  "10768625767": {
   "historique": [],
@@ -497,18 +535,27 @@
  "10769941703": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "13 Days to Escape [ALPHA]",
     "nom_avant": "13 Days to Escape [ALPHA]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T22:26:36.984Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "13 Days to Escape [ALPHA]",
+    "nom_avant": "13 Days to Escape [ALPHA]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:18:26.098Z"
    }
   ],
   "nom": "13 Days to Escape [ALPHA]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T22:26:36.984Z"
+  "updated": "2026-12-16T11:18:26.098Z"
  },
  "10770306793": {
   "historique": [],
@@ -660,10 +707,20 @@
   "updated": "2026-12-15T17:32:19.499Z"
  },
  "10771421858": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "DONT SPLASH",
+    "nom_avant": "DONT SPLASH",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:16:28.571Z"
+   }
+  ],
   "nom": "DONT SPLASH",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-14T19:36:57.476Z"
+  "updated": "2026-12-16T11:16:28.571Z"
  },
  "10771680162": {
   "historique": [],
@@ -1144,7 +1201,7 @@
  "10780320827": {
   "historique": [
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1153,7 +1210,7 @@
     "updated": "2026-12-16T09:15:25.07Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1162,18 +1219,27 @@
     "updated": "2026-12-16T10:16:44.816Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T11:14:02.4Z"
+   },
+   {
+    "autres_maj_3j": 3,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "Ragdoll Prison",
+    "nom_avant": "Ragdoll Prison",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T12:15:02.537Z"
    }
   ],
   "nom": "Ragdoll Prison",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T11:14:02.4Z"
+  "updated": "2026-12-16T12:15:02.537Z"
  },
  "10780708770": {
   "historique": [
@@ -1210,10 +1276,20 @@
   "updated": "2026-12-15T11:11:46.58Z"
  },
  "10785629983": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "ARABSPIN",
+    "nom_avant": "ARABSPIN",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:50:37.682Z"
+   }
+  ],
   "nom": "ARABSPIN",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-15T22:16:05.59Z"
+  "updated": "2026-12-16T11:50:37.682Z"
  },
  "10787081581": {
   "historique": [],
@@ -1222,10 +1298,20 @@
   "updated": "2026-12-15T15:32:19.105Z"
  },
  "1686885941": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "Brookhaven 🏡RP",
+    "nom_avant": "Brookhaven 🏡RP",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:39:03.71Z"
+   }
+  ],
   "nom": "Brookhaven 🏡RP",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T17:10:15.875Z"
+  "updated": "2026-12-16T11:39:03.71Z"
  },
  "2729513759": {
   "historique": [],
@@ -1310,7 +1396,7 @@
  "7444995913": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Guess What I'm Thinking! 🐸",
     "nom_avant": "Guess What I'm Thinking! 🐸",
@@ -1319,18 +1405,27 @@
     "updated": "2026-12-16T09:13:59.699Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "Guess What I'm Thinking! 🐸",
     "nom_avant": "Guess What I'm Thinking! 🐸",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T10:07:59.463Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-16T12:17:24Z",
+    "nom_apres": "Guess What I'm Thinking! 🐸",
+    "nom_avant": "Guess What I'm Thinking! 🐸",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:45:50.715Z"
    }
   ],
   "nom": "Guess What I'm Thinking! 🐸",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T10:07:59.463Z"
+  "updated": "2026-12-16T11:45:50.715Z"
  },
  "8539298853": {
   "historique": [],
