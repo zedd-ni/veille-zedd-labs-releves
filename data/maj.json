@@ -170,7 +170,7 @@
  "10764627709": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Huss Valley",
     "nom_avant": "Huss Valley",
@@ -179,18 +179,27 @@
     "updated": "2026-12-15T19:52:48.583Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T03:17:20Z",
     "nom_apres": "Huss Valley",
     "nom_avant": "Huss Valley",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T02:37:34.06Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-16T04:17:19Z",
+    "nom_apres": "Huss Valley",
+    "nom_avant": "Huss Valley",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T04:10:53.831Z"
    }
   ],
   "nom": "Huss Valley",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T02:37:34.06Z"
+  "updated": "2026-12-16T04:10:53.831Z"
  },
  "10765288803": {
   "historique": [],
@@ -406,7 +415,7 @@
  "10770730129": {
   "historique": [
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -415,7 +424,7 @@
     "updated": "2026-12-15T21:14:10.454Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -424,7 +433,7 @@
     "updated": "2026-12-15T21:26:31.758Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -433,7 +442,7 @@
     "updated": "2026-12-15T23:16:04.51Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -442,7 +451,7 @@
     "updated": "2026-12-16T00:12:57.58Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -451,7 +460,7 @@
     "updated": "2026-12-16T01:14:23.908Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T01:21:51Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -460,7 +469,7 @@
     "updated": "2026-12-16T01:18:31.048Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T02:17:21Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -469,18 +478,27 @@
     "updated": "2026-12-16T02:15:28.711Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T03:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T03:16:35.551Z"
+   },
+   {
+    "autres_maj_3j": 8,
+    "detecte_utc": "2026-12-16T04:17:19Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T04:13:42.938Z"
    }
   ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T03:16:35.551Z"
+  "updated": "2026-12-16T04:13:42.938Z"
  },
  "10771053183": {
   "historique": [],
