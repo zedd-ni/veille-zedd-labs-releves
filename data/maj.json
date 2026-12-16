@@ -30,7 +30,7 @@
  "10323282681": {
   "historique": [
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -39,7 +39,7 @@
     "updated": "2026-12-15T21:36:32.864Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -48,18 +48,27 @@
     "updated": "2026-12-16T00:58:02.665Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T03:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T02:17:30.14Z"
+   },
+   {
+    "autres_maj_3j": 3,
+    "detecte_utc": "2026-12-16T11:17:19Z",
+    "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:20:09.366Z"
    }
   ],
   "nom": "[🍵] Roburbia [WELL-BEING UPDATE]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T02:17:30.14Z"
+  "updated": "2026-12-16T10:20:09.366Z"
  },
  "10563114921": {
   "historique": [],
@@ -106,7 +115,7 @@
  "10701622575": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T08:17:19Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -115,18 +124,27 @@
     "updated": "2026-12-16T08:08:56.975Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
     "nom_change": true,
     "publie": true,
     "updated": "2026-12-16T09:12:06.368Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-16T11:17:19Z",
+    "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
+    "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:46:11.75Z"
    }
   ],
   "nom": "[🌟X2 EVENT] Steal an Anime Pack",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T09:12:06.368Z"
+  "updated": "2026-12-16T10:46:11.75Z"
  },
  "10708913337": {
   "historique": [],
@@ -171,10 +189,20 @@
   "updated": "2026-12-10T20:22:59.935Z"
  },
  "10762636904": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T11:17:19Z",
+    "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
+    "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:17:43.041Z"
+   }
+  ],
   "nom": "[⚙ MAINTENANCE] Cameraman Tower Defense",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T18:00:26.079Z"
+  "updated": "2026-12-16T10:17:43.041Z"
  },
  "10763764817": {
   "historique": [
@@ -1044,18 +1072,27 @@
  "10779533699": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "[❄️ XMAS] Voxels",
     "nom_avant": "[❄️ XMAS] Voxels",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T10:16:36.675Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T11:17:19Z",
+    "nom_apres": "[❄️ XMAS] Voxels",
+    "nom_avant": "[❄️ XMAS] Voxels",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:28:41.777Z"
    }
   ],
   "nom": "[❄️ XMAS] Voxels",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T10:16:36.675Z"
+  "updated": "2026-12-16T10:28:41.777Z"
  },
  "10779610025": {
   "historique": [],
@@ -1107,7 +1144,7 @@
  "10780320827": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1116,24 +1153,43 @@
     "updated": "2026-12-16T09:15:25.07Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T10:16:44.816Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-16T11:17:19Z",
+    "nom_apres": "Ragdoll Prison",
+    "nom_avant": "Ragdoll Prison",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T11:14:02.4Z"
    }
   ],
   "nom": "Ragdoll Prison",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T10:16:44.816Z"
+  "updated": "2026-12-16T11:14:02.4Z"
  },
  "10780708770": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T11:17:19Z",
+    "nom_apres": "Saimai Town",
+    "nom_avant": "Saimai Town",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:51:11.912Z"
+   }
+  ],
   "nom": "Saimai Town",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-15T15:32:10.556Z"
+  "updated": "2026-12-16T10:51:11.912Z"
  },
  "10780718533": {
   "historique": [],
@@ -1224,10 +1280,20 @@
   "updated": "2026-12-12T23:38:49.483Z"
  },
  "6035872082": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T11:17:19Z",
+    "nom_apres": "[🎄] RIVALS",
+    "nom_avant": "[🎄] RIVALS",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:58:18.688Z"
+   }
+  ],
   "nom": "[🎄] RIVALS",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-12T02:50:29.174Z"
+  "updated": "2026-12-16T10:58:18.688Z"
  },
  "6275120808": {
   "historique": [],
