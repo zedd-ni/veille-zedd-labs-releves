@@ -134,7 +134,7 @@
  "10701622575": {
   "historique": [
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T08:17:19Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -143,7 +143,7 @@
     "updated": "2026-12-16T08:08:56.975Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -152,7 +152,7 @@
     "updated": "2026-12-16T09:12:06.368Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
@@ -161,18 +161,27 @@
     "updated": "2026-12-16T10:46:11.75Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T11:57:11.657Z"
+   },
+   {
+    "autres_maj_3j": 4,
+    "detecte_utc": "2026-12-16T13:17:22Z",
+    "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
+    "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T13:12:52.869Z"
    }
   ],
   "nom": "[🌟X2 EVENT] Steal an Anime Pack",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T11:57:11.657Z"
+  "updated": "2026-12-16T13:12:52.869Z"
  },
  "10708913337": {
   "historique": [],
@@ -219,18 +228,27 @@
  "10762636904": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T10:17:43.041Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T13:17:22Z",
+    "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
+    "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T13:15:24.535Z"
    }
   ],
   "nom": "[⚙ MAINTENANCE] Cameraman Tower Defense",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T10:17:43.041Z"
+  "updated": "2026-12-16T13:15:24.535Z"
  },
  "10763764817": {
   "historique": [
@@ -973,7 +991,7 @@
  "10775691788": {
   "historique": [
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -982,7 +1000,7 @@
     "updated": "2026-12-15T19:15:41.303Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -991,7 +1009,7 @@
     "updated": "2026-12-15T20:16:23.835Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1000,7 +1018,7 @@
     "updated": "2026-12-15T21:13:40.763Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1009,7 +1027,7 @@
     "updated": "2026-12-15T22:14:48.531Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1018,7 +1036,7 @@
     "updated": "2026-12-15T23:12:03.05Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1027,7 +1045,7 @@
     "updated": "2026-12-16T00:09:17.06Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1036,18 +1054,27 @@
     "updated": "2026-12-16T01:14:25.256Z"
    },
    {
-    "autres_maj_3j": 7,
+    "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T01:21:51Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T01:18:32.162Z"
+   },
+   {
+    "autres_maj_3j": 8,
+    "detecte_utc": "2026-12-16T13:17:22Z",
+    "nom_apres": "Throw An Egg Into Space",
+    "nom_avant": "Throw An Egg Into Space",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T12:29:55.173Z"
    }
   ],
   "nom": "Throw An Egg Into Space",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T01:18:32.162Z"
+  "updated": "2026-12-16T12:29:55.173Z"
  },
  "10776692342": {
   "historique": [
@@ -1152,10 +1179,20 @@
   "updated": "2026-12-16T10:28:41.777Z"
  },
  "10779610025": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T13:17:22Z",
+    "nom_apres": "Hair Sandbox : Real Hair !",
+    "nom_avant": "Hair Sandbox : Real Hair !",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T13:12:55.803Z"
+   }
+  ],
   "nom": "Hair Sandbox : Real Hair !",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T00:09:56.808Z"
+  "updated": "2026-12-16T13:12:55.803Z"
  },
  "10779767290": {
   "historique": [
@@ -1201,7 +1238,7 @@
  "10780320827": {
   "historique": [
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1210,7 +1247,7 @@
     "updated": "2026-12-16T09:15:25.07Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1219,7 +1256,7 @@
     "updated": "2026-12-16T10:16:44.816Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1228,34 +1265,52 @@
     "updated": "2026-12-16T11:14:02.4Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T12:15:02.537Z"
+   },
+   {
+    "autres_maj_3j": 4,
+    "detecte_utc": "2026-12-16T13:17:22Z",
+    "nom_apres": "Ragdoll Prison",
+    "nom_avant": "Ragdoll Prison",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T13:16:10.512Z"
    }
   ],
   "nom": "Ragdoll Prison",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T12:15:02.537Z"
+  "updated": "2026-12-16T13:16:10.512Z"
  },
  "10780708770": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "Saimai Town",
     "nom_avant": "Saimai Town",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T10:51:11.912Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T13:17:22Z",
+    "nom_apres": "Saimai Town",
+    "nom_avant": "Saimai Town",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T13:01:30.911Z"
    }
   ],
   "nom": "Saimai Town",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T10:51:11.912Z"
+  "updated": "2026-12-16T13:01:30.911Z"
  },
  "10780718533": {
   "historique": [],
@@ -1354,10 +1409,20 @@
   "updated": "2026-12-16T01:00:02.24Z"
  },
  "4227209361": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T13:17:22Z",
+    "nom_apres": "obby but you shrink every stage",
+    "nom_avant": "obby but you shrink every stage",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T12:42:34.934Z"
+   }
+  ],
   "nom": "obby but you shrink every stage",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T04:15:48.441Z"
+  "updated": "2026-12-16T12:42:34.934Z"
  },
  "5569032992": {
   "historique": [],
@@ -1396,7 +1461,7 @@
  "7444995913": {
   "historique": [
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Guess What I'm Thinking! 🐸",
     "nom_avant": "Guess What I'm Thinking! 🐸",
@@ -1405,7 +1470,7 @@
     "updated": "2026-12-16T09:13:59.699Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "Guess What I'm Thinking! 🐸",
     "nom_avant": "Guess What I'm Thinking! 🐸",
@@ -1414,18 +1479,27 @@
     "updated": "2026-12-16T10:07:59.463Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "Guess What I'm Thinking! 🐸",
     "nom_avant": "Guess What I'm Thinking! 🐸",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T11:45:50.715Z"
+   },
+   {
+    "autres_maj_3j": 3,
+    "detecte_utc": "2026-12-16T13:17:22Z",
+    "nom_apres": "Guess What I'm Thinking! 🐸",
+    "nom_avant": "Guess What I'm Thinking! 🐸",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T13:12:14.157Z"
    }
   ],
   "nom": "Guess What I'm Thinking! 🐸",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T11:45:50.715Z"
+  "updated": "2026-12-16T13:12:14.157Z"
  },
  "8539298853": {
   "historique": [],
