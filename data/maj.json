@@ -347,18 +347,27 @@
  "10768372261": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Patrol Sim",
     "nom_avant": "Patrol Sim",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T09:15:55.229Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T10:17:20Z",
+    "nom_apres": "Patrol Sim",
+    "nom_avant": "Patrol Sim",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T09:37:04.831Z"
    }
   ],
   "nom": "Patrol Sim",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T09:15:55.229Z"
+  "updated": "2026-12-16T09:37:04.831Z"
  },
  "10768449395": {
   "historique": [],
@@ -1033,10 +1042,20 @@
   "updated": "2026-12-15T10:12:47.585Z"
  },
  "10779533699": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T10:17:20Z",
+    "nom_apres": "[❄️ XMAS] Voxels",
+    "nom_avant": "[❄️ XMAS] Voxels",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:16:36.675Z"
+   }
+  ],
   "nom": "[❄️ XMAS] Voxels",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-13T21:29:32.478Z"
+  "updated": "2026-12-16T10:16:36.675Z"
  },
  "10779610025": {
   "historique": [],
@@ -1047,40 +1066,68 @@
  "10779767290": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "اسم، مدينة، حيوان! [🇸🇦]",
     "nom_avant": "اسم، مدينة، حيوان! [🇸🇦]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T09:16:01.455Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T10:17:20Z",
+    "nom_apres": "اسم، مدينة، حيوان! [🇸🇦]",
+    "nom_avant": "اسم، مدينة، حيوان! [🇸🇦]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T09:39:57.104Z"
    }
   ],
   "nom": "اسم، مدينة، حيوان! [🇸🇦]",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T09:16:01.455Z"
+  "updated": "2026-12-16T09:39:57.104Z"
  },
  "10780237328": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T10:17:20Z",
+    "nom_apres": "[RELEASE] Reverse Tower Defense",
+    "nom_avant": "[RELEASE] Reverse Tower Defense",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:11:58.966Z"
+   }
+  ],
   "nom": "[RELEASE] Reverse Tower Defense",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T06:59:27.441Z"
+  "updated": "2026-12-16T10:11:58.966Z"
  },
  "10780320827": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T09:15:25.07Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T10:17:20Z",
+    "nom_apres": "Ragdoll Prison",
+    "nom_avant": "Ragdoll Prison",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:16:44.816Z"
    }
   ],
   "nom": "Ragdoll Prison",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T09:15:25.07Z"
+  "updated": "2026-12-16T10:16:44.816Z"
  },
  "10780708770": {
   "historique": [],
@@ -1197,18 +1244,27 @@
  "7444995913": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Guess What I'm Thinking! 🐸",
     "nom_avant": "Guess What I'm Thinking! 🐸",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T09:13:59.699Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T10:17:20Z",
+    "nom_apres": "Guess What I'm Thinking! 🐸",
+    "nom_avant": "Guess What I'm Thinking! 🐸",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T10:07:59.463Z"
    }
   ],
   "nom": "Guess What I'm Thinking! 🐸",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T09:13:59.699Z"
+  "updated": "2026-12-16T10:07:59.463Z"
  },
  "8539298853": {
   "historique": [],
