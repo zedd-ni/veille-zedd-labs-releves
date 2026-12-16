@@ -1181,18 +1181,27 @@
  "10779610025": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T13:17:22Z",
     "nom_apres": "Hair Sandbox : Real Hair !",
     "nom_avant": "Hair Sandbox : Real Hair !",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T13:12:55.803Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T13:30:39Z",
+    "nom_apres": "Hair Sandbox : Real Hair !",
+    "nom_avant": "Hair Sandbox : Real Hair !",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T13:26:23.81Z"
    }
   ],
   "nom": "Hair Sandbox : Real Hair !",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T13:12:55.803Z"
+  "updated": "2026-12-16T13:26:23.81Z"
  },
  "10779767290": {
   "historique": [
@@ -1238,7 +1247,7 @@
  "10780320827": {
   "historique": [
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1247,7 +1256,7 @@
     "updated": "2026-12-16T09:15:25.07Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1256,7 +1265,7 @@
     "updated": "2026-12-16T10:16:44.816Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1265,7 +1274,7 @@
     "updated": "2026-12-16T11:14:02.4Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1274,18 +1283,27 @@
     "updated": "2026-12-16T12:15:02.537Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T13:17:22Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T13:16:10.512Z"
+   },
+   {
+    "autres_maj_3j": 5,
+    "detecte_utc": "2026-12-16T13:30:39Z",
+    "nom_apres": "Ragdoll Prison",
+    "nom_avant": "Ragdoll Prison",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T13:28:26.75Z"
    }
   ],
   "nom": "Ragdoll Prison",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T13:16:10.512Z"
+  "updated": "2026-12-16T13:28:26.75Z"
  },
  "10780708770": {
   "historique": [
