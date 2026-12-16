@@ -388,7 +388,7 @@
  "10770730129": {
   "historique": [
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -397,7 +397,7 @@
     "updated": "2026-12-15T21:14:10.454Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -406,7 +406,7 @@
     "updated": "2026-12-15T21:26:31.758Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -415,7 +415,7 @@
     "updated": "2026-12-15T23:16:04.51Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -424,18 +424,27 @@
     "updated": "2026-12-16T00:12:57.58Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T01:14:23.908Z"
+   },
+   {
+    "autres_maj_3j": 5,
+    "detecte_utc": "2026-12-16T01:21:51Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T01:18:31.048Z"
    }
   ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T01:14:23.908Z"
+  "updated": "2026-12-16T01:18:31.048Z"
  },
  "10771053183": {
   "historique": [],
@@ -631,7 +640,7 @@
  "10775691788": {
   "historique": [
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -640,7 +649,7 @@
     "updated": "2026-12-15T19:15:41.303Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -649,7 +658,7 @@
     "updated": "2026-12-15T20:16:23.835Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -658,7 +667,7 @@
     "updated": "2026-12-15T21:13:40.763Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -667,7 +676,7 @@
     "updated": "2026-12-15T22:14:48.531Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -676,7 +685,7 @@
     "updated": "2026-12-15T23:12:03.05Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -685,18 +694,27 @@
     "updated": "2026-12-16T00:09:17.06Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T01:14:25.256Z"
+   },
+   {
+    "autres_maj_3j": 7,
+    "detecte_utc": "2026-12-16T01:21:51Z",
+    "nom_apres": "Throw An Egg Into Space",
+    "nom_avant": "Throw An Egg Into Space",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T01:18:32.162Z"
    }
   ],
   "nom": "Throw An Egg Into Space",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T01:14:25.256Z"
+  "updated": "2026-12-16T01:18:32.162Z"
  },
  "10776692342": {
   "historique": [
