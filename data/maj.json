@@ -561,10 +561,20 @@
   "updated": "2026-12-15T15:22:51.227Z"
  },
  "10772066587": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T07:17:20Z",
+    "nom_apres": "[SURVIVAL] NIGHT WITH OPAH",
+    "nom_avant": "[SURVIVAL] NIGHT WITH OPAH",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T07:06:25.318Z"
+   }
+  ],
   "nom": "[SURVIVAL] NIGHT WITH OPAH",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T18:10:00.134Z"
+  "updated": "2026-12-16T07:06:25.318Z"
  },
  "10772543706": {
   "historique": [],
