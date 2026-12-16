@@ -106,18 +106,27 @@
  "10701622575": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T08:17:19Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T08:08:56.975Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T09:17:19Z",
+    "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
+    "nom_avant": "Steal an Anime Pack",
+    "nom_change": true,
+    "publie": true,
+    "updated": "2026-12-16T09:12:06.368Z"
    }
   ],
-  "nom": "Steal an Anime Pack",
+  "nom": "[🌟X2 EVENT] Steal an Anime Pack",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T08:08:56.975Z"
+  "updated": "2026-12-16T09:12:06.368Z"
  },
  "10708913337": {
   "historique": [],
@@ -336,10 +345,20 @@
   "updated": "2026-12-12T16:53:43.158Z"
  },
  "10768372261": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T09:17:19Z",
+    "nom_apres": "Patrol Sim",
+    "nom_avant": "Patrol Sim",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T09:15:55.229Z"
+   }
+  ],
   "nom": "Patrol Sim",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T08:16:21.814Z"
+  "updated": "2026-12-16T09:15:55.229Z"
  },
  "10768449395": {
   "historique": [],
@@ -802,10 +821,20 @@
   "updated": "2026-12-16T02:22:20.036Z"
  },
  "10774769300": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T09:17:19Z",
+    "nom_apres": "[🏆 RANKED] River Hunter",
+    "nom_avant": "[🏆 RANKED] River Hunter",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T08:28:59.591Z"
+   }
+  ],
   "nom": "[🏆 RANKED] River Hunter",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-15T18:52:19.772Z"
+  "updated": "2026-12-16T08:28:59.591Z"
  },
  "10774810800": {
   "historique": [],
@@ -1016,10 +1045,20 @@
   "updated": "2026-12-16T00:09:56.808Z"
  },
  "10779767290": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T09:17:19Z",
+    "nom_apres": "اسم، مدينة، حيوان! [🇸🇦]",
+    "nom_avant": "اسم، مدينة، حيوان! [🇸🇦]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T09:16:01.455Z"
+   }
+  ],
   "nom": "اسم، مدينة، حيوان! [🇸🇦]",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-15T09:54:03.052Z"
+  "updated": "2026-12-16T09:16:01.455Z"
  },
  "10780237328": {
   "historique": [],
@@ -1028,10 +1067,20 @@
   "updated": "2026-12-16T06:59:27.441Z"
  },
  "10780320827": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T09:17:19Z",
+    "nom_apres": "Ragdoll Prison",
+    "nom_avant": "Ragdoll Prison",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T09:15:25.07Z"
+   }
+  ],
   "nom": "Ragdoll Prison",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T08:14:13.093Z"
+  "updated": "2026-12-16T09:15:25.07Z"
  },
  "10780708770": {
   "historique": [],
@@ -1146,10 +1195,20 @@
   "updated": "2026-12-13T03:10:02.96Z"
  },
  "7444995913": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T09:17:19Z",
+    "nom_apres": "Guess What I'm Thinking! 🐸",
+    "nom_avant": "Guess What I'm Thinking! 🐸",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T09:13:59.699Z"
+   }
+  ],
   "nom": "Guess What I'm Thinking! 🐸",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T07:43:34.411Z"
+  "updated": "2026-12-16T09:13:59.699Z"
  },
  "8539298853": {
   "historique": [],
