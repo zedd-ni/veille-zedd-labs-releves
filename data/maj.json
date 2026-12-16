@@ -24,18 +24,27 @@
  "10323282681": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T21:36:32.864Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T01:17:20Z",
+    "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T00:58:02.665Z"
    }
   ],
   "nom": "[🍵] Roburbia [WELL-BEING UPDATE]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T21:36:32.864Z"
+  "updated": "2026-12-16T00:58:02.665Z"
  },
  "10563114921": {
   "historique": [],
@@ -286,18 +295,27 @@
  "10769420234": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "MOUSE 🎄",
     "nom_avant": "MOUSE 🎄",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T00:01:16.365Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T01:17:20Z",
+    "nom_apres": "MOUSE 🎄",
+    "nom_avant": "MOUSE 🎄",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T01:14:10.572Z"
    }
   ],
   "nom": "MOUSE 🎄",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T00:01:16.365Z"
+  "updated": "2026-12-16T01:14:10.572Z"
  },
  "10769464063": {
   "historique": [],
@@ -370,7 +388,7 @@
  "10770730129": {
   "historique": [
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -379,7 +397,7 @@
     "updated": "2026-12-15T21:14:10.454Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -388,7 +406,7 @@
     "updated": "2026-12-15T21:26:31.758Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -397,18 +415,27 @@
     "updated": "2026-12-15T23:16:04.51Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T00:12:57.58Z"
+   },
+   {
+    "autres_maj_3j": 4,
+    "detecte_utc": "2026-12-16T01:17:20Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T01:14:23.908Z"
    }
   ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T00:12:57.58Z"
+  "updated": "2026-12-16T01:14:23.908Z"
  },
  "10771053183": {
   "historique": [],
@@ -527,7 +554,7 @@
  "10774764208": {
   "historique": [
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -536,7 +563,7 @@
     "updated": "2026-12-15T21:13:39.997Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -545,7 +572,7 @@
     "updated": "2026-12-15T21:45:46.902Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -554,18 +581,27 @@
     "updated": "2026-12-15T23:13:54.85Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T23:29:59.491Z"
+   },
+   {
+    "autres_maj_3j": 4,
+    "detecte_utc": "2026-12-16T01:17:20Z",
+    "nom_apres": "Anime Pixel Legends",
+    "nom_avant": "Anime Pixel Legends",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T01:09:50.586Z"
    }
   ],
   "nom": "Anime Pixel Legends",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T23:29:59.491Z"
+  "updated": "2026-12-16T01:09:50.586Z"
  },
  "10775016983": {
   "historique": [
@@ -595,7 +631,7 @@
  "10775691788": {
   "historique": [
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -604,7 +640,7 @@
     "updated": "2026-12-15T19:15:41.303Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -613,7 +649,7 @@
     "updated": "2026-12-15T20:16:23.835Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -622,7 +658,7 @@
     "updated": "2026-12-15T21:13:40.763Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -631,7 +667,7 @@
     "updated": "2026-12-15T22:14:48.531Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -640,18 +676,27 @@
     "updated": "2026-12-15T23:12:03.05Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T00:09:17.06Z"
+   },
+   {
+    "autres_maj_3j": 6,
+    "detecte_utc": "2026-12-16T01:17:20Z",
+    "nom_apres": "Throw An Egg Into Space",
+    "nom_avant": "Throw An Egg Into Space",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T01:14:25.256Z"
    }
   ],
   "nom": "Throw An Egg Into Space",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T00:09:17.06Z"
+  "updated": "2026-12-16T01:14:25.256Z"
  },
  "10776692342": {
   "historique": [
@@ -739,7 +784,7 @@
  "383310974": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "[DAY 15 🎁] Adopt Me!",
     "nom_avant": "[DAY 15 🎁] Adopt Me!",
@@ -748,18 +793,27 @@
     "updated": "2026-12-15T22:59:06.15Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "[✏️2D TUESDAY] Adopt Me!",
     "nom_avant": "[DAY 15 🎁] Adopt Me!",
     "nom_change": true,
     "publie": true,
     "updated": "2026-12-16T00:00:04.897Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-16T01:17:20Z",
+    "nom_apres": "[DAY 15 🎁] Adopt Me!",
+    "nom_avant": "[✏️2D TUESDAY] Adopt Me!",
+    "nom_change": true,
+    "publie": true,
+    "updated": "2026-12-16T01:00:02.24Z"
    }
   ],
-  "nom": "[✏️2D TUESDAY] Adopt Me!",
+  "nom": "[DAY 15 🎁] Adopt Me!",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T00:00:04.897Z"
+  "updated": "2026-12-16T01:00:02.24Z"
  },
  "5569032992": {
   "historique": [],
