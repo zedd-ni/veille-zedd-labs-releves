@@ -1,16 +1,178 @@
 {
  "debuts_de_titre_par_semaine": {
+  "2026-S46": [
+   [
+    "early access",
+    1
+   ],
+   [
+    "eusloth obby",
+    1
+   ],
+   [
+    "ragdoll carts",
+    1
+   ],
+   [
+    "tipo é",
+    1
+   ],
+   [
+    "brainrot attack",
+    1
+   ],
+   [
+    "red zone",
+    1
+   ]
+  ],
+  "2026-S47": [
+   [
+    "update 1",
+    1
+   ],
+   [
+    "meteor crystal",
+    1
+   ],
+   [
+    "dark fantasy",
+    1
+   ],
+   [
+    "ce alegi",
+    1
+   ],
+   [
+    "extreme bracket",
+    1
+   ],
+   [
+    "divine hatchers",
+    1
+   ],
+   [
+    "steal the",
+    1
+   ],
+   [
+    "mount chami",
+    1
+   ],
+   [
+    "донеси пока",
+    1
+   ],
+   [
+    "trending hus",
+    1
+   ],
+   [
+    "เก ยวข",
+    1
+   ]
+  ],
+  "2026-S48": [
+   [
+    "kart khaos",
+    1
+   ],
+   [
+    "unseal",
+    1
+   ],
+   [
+    "100 miles",
+    1
+   ],
+   [
+    "new random",
+    1
+   ],
+   [
+    "crater rush",
+    1
+   ],
+   [
+    "pimple empire",
+    1
+   ],
+   [
+    "blackout cay",
+    1
+   ],
+   [
+    "spinner madness",
+    1
+   ]
+  ],
   "2026-S49": [
+   [
+    "tank arena",
+    1
+   ],
+   [
+    "up obstacle",
+    1
+   ],
    [
     "spend money",
     1
    ],
    [
+    "build a",
+    1
+   ],
+   [
+    "100 walls",
+    1
+   ],
+   [
+    "fruit factory",
+    1
+   ],
+   [
+    "lasso for",
+    1
+   ],
+   [
+    "pixel knight",
+    1
+   ],
+   [
+    "new vtr",
+    1
+   ],
+   [
     "herd sheeps",
+    1
+   ],
+   [
+    "bad boys",
     1
    ]
   ],
   "2026-S50": [
+   [
+    "soccer juggle",
+    1
+   ],
+   [
+    "night shift",
+    1
+   ],
+   [
+    "fly a",
+    1
+   ],
+   [
+    "winter my",
+    1
+   ],
+   [
+    "toss a",
+    1
+   ],
    [
     "upd mining",
     1
@@ -24,7 +186,19 @@
     1
    ],
    [
+    "abidjan liferp",
+    1
+   ],
+   [
     "anime pixel",
+    1
+   ],
+   [
+    "guess the",
+    1
+   ],
+   [
+    "drop a",
     1
    ],
    [
@@ -33,11 +207,53 @@
    ]
   ]
  },
- "jeux_tires": 7,
- "mis_a_jour_utc": "2026-12-15T18:37:36Z",
+ "jeux_tires": 49,
+ "mis_a_jour_utc": "2026-12-16T08:50:10Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
+  "Action / Battlegrounds & Fighting": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 3
+  },
+  "Adventure": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "All": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
+  },
   "Entertainment": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Obby & Platformer": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
+  },
+  "Obby & Platformer / Tower Obby": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Party & Casual": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Party & Casual / Coloring & Drawing": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
@@ -49,17 +265,95 @@
    "plus_de_1000": 0,
    "tires": 1
   },
+  "Party & Casual / Quiz": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "RPG": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "RPG / Action RPG": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
   "Simulation": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
+   "tires": 6
+  },
+  "Simulation / Idle": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Simulation / Incremental Simulator": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
    "tires": 4
+  },
+  "Simulation / Tycoon": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 7
+  },
+  "Social": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
+  },
+  "Sports & Racing": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
+  },
+  "Sports & Racing / Racing": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Sports & Racing / Sports": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
   },
   "Strategy / Tower Defense": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
    "tires": 1
+  },
+  "Survival": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 3
+  },
+  "Survival / 1 vs All": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
+  },
+  "Survival / Escape": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
   }
  }
 }
