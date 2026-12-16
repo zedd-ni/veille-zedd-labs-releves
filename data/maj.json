@@ -2375,7 +2375,7 @@
  "10785629983": {
   "historique": [
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
@@ -2384,7 +2384,7 @@
     "updated": "2026-12-16T11:50:37.682Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T16:17:20Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
@@ -2393,7 +2393,7 @@
     "updated": "2026-12-16T16:16:58.161Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
@@ -2402,7 +2402,7 @@
     "updated": "2026-12-16T16:45:39.861Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T18:17:20Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
@@ -2411,7 +2411,7 @@
     "updated": "2026-12-16T18:15:05.817Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T19:17:23Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
@@ -2420,7 +2420,7 @@
     "updated": "2026-12-16T18:44:06.203Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T21:17:26Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
@@ -2429,18 +2429,27 @@
     "updated": "2026-12-16T21:14:34.27Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T22:13:47Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T22:11:40.48Z"
+   },
+   {
+    "autres_maj_3j": 7,
+    "detecte_utc": "2026-12-16T22:17:18Z",
+    "nom_apres": "ARABSPIN",
+    "nom_avant": "ARABSPIN",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T22:15:49.188Z"
    }
   ],
   "nom": "ARABSPIN",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T22:11:40.48Z"
+  "updated": "2026-12-16T22:15:49.188Z"
  },
  "10786200991": {
   "historique": [],
