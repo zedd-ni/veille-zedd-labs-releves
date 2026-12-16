@@ -30,7 +30,7 @@
  "10323282681": {
   "historique": [
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -39,7 +39,7 @@
     "updated": "2026-12-15T21:36:32.864Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -48,7 +48,7 @@
     "updated": "2026-12-16T00:58:02.665Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T03:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -57,7 +57,7 @@
     "updated": "2026-12-16T02:17:30.14Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -66,7 +66,7 @@
     "updated": "2026-12-16T10:20:09.366Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -75,7 +75,7 @@
     "updated": "2026-12-16T11:47:43.067Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T14:17:21Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -84,18 +84,27 @@
     "updated": "2026-12-16T13:33:14.834Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T16:55:29.416Z"
+   },
+   {
+    "autres_maj_3j": 7,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:16:37.163Z"
    }
   ],
   "nom": "[🍵] Roburbia [WELL-BEING UPDATE]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T16:55:29.416Z"
+  "updated": "2026-12-16T18:16:37.163Z"
  },
  "10563114921": {
   "historique": [],
@@ -104,10 +113,20 @@
   "updated": "2026-12-14T22:31:53.589Z"
  },
  "10578076062": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "[❄️] Adventure Time RPG",
+    "nom_avant": "[❄️] Adventure Time RPG",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:12:49.174Z"
+   }
+  ],
   "nom": "[❄️] Adventure Time RPG",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-15T14:17:26.094Z"
+  "updated": "2026-12-16T18:12:49.174Z"
  },
  "10604772590": {
   "historique": [],
@@ -255,7 +274,7 @@
  "10762636904": {
   "historique": [
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
@@ -264,7 +283,7 @@
     "updated": "2026-12-16T10:17:43.041Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T13:17:22Z",
     "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
@@ -273,7 +292,7 @@
     "updated": "2026-12-16T13:15:24.535Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T14:17:21Z",
     "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
@@ -282,7 +301,7 @@
     "updated": "2026-12-16T13:59:42.35Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T15:17:20Z",
     "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
@@ -291,7 +310,7 @@
     "updated": "2026-12-16T15:00:13.071Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T16:17:20Z",
     "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
@@ -300,18 +319,27 @@
     "updated": "2026-12-16T15:48:42.537Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T16:45:00.003Z"
+   },
+   {
+    "autres_maj_3j": 6,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "[⚙ MAINTENANCE] Cameraman Tower Defense",
+    "nom_avant": "[⚙ MAINTENANCE] Cameraman Tower Defense",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T17:53:19.548Z"
    }
   ],
   "nom": "[⚙ MAINTENANCE] Cameraman Tower Defense",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T16:45:00.003Z"
+  "updated": "2026-12-16T17:53:19.548Z"
  },
  "10763764817": {
   "historique": [
@@ -512,7 +540,7 @@
  "10768372261": {
   "historique": [
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Patrol Sim",
     "nom_avant": "Patrol Sim",
@@ -521,7 +549,7 @@
     "updated": "2026-12-16T09:15:55.229Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "Patrol Sim",
     "nom_avant": "Patrol Sim",
@@ -530,7 +558,7 @@
     "updated": "2026-12-16T09:37:04.831Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T15:17:20Z",
     "nom_apres": "Patrol Sim",
     "nom_avant": "Patrol Sim",
@@ -539,7 +567,7 @@
     "updated": "2026-12-16T15:01:00.777Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T16:17:20Z",
     "nom_apres": "Patrol Sim",
     "nom_avant": "Patrol Sim",
@@ -548,18 +576,27 @@
     "updated": "2026-12-16T16:15:54.914Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "Patrol Sim",
     "nom_avant": "Patrol Sim",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T17:14:57.774Z"
+   },
+   {
+    "autres_maj_3j": 5,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "Patrol Sim",
+    "nom_avant": "Patrol Sim",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:14:09.244Z"
    }
   ],
   "nom": "Patrol Sim",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T17:14:57.774Z"
+  "updated": "2026-12-16T18:14:09.244Z"
  },
  "10768449395": {
   "historique": [
@@ -718,7 +755,7 @@
  "10770730129": {
   "historique": [
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -727,7 +764,7 @@
     "updated": "2026-12-15T21:14:10.454Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -736,7 +773,7 @@
     "updated": "2026-12-15T21:26:31.758Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -745,7 +782,7 @@
     "updated": "2026-12-15T23:16:04.51Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -754,7 +791,7 @@
     "updated": "2026-12-16T00:12:57.58Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -763,7 +800,7 @@
     "updated": "2026-12-16T01:14:23.908Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T01:21:51Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -772,7 +809,7 @@
     "updated": "2026-12-16T01:18:31.048Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T02:17:21Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -781,7 +818,7 @@
     "updated": "2026-12-16T02:15:28.711Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T03:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -790,7 +827,7 @@
     "updated": "2026-12-16T03:16:35.551Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T04:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -799,7 +836,7 @@
     "updated": "2026-12-16T04:13:42.938Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T05:17:28Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -808,7 +845,7 @@
     "updated": "2026-12-16T04:54:13.522Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T06:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -817,7 +854,7 @@
     "updated": "2026-12-16T05:42:43.478Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T08:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -826,18 +863,27 @@
     "updated": "2026-12-16T08:15:05.878Z"
    },
    {
-    "autres_maj_3j": 12,
+    "autres_maj_3j": 13,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T17:10:09.069Z"
+   },
+   {
+    "autres_maj_3j": 13,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:11:02.928Z"
    }
   ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T17:10:09.069Z"
+  "updated": "2026-12-16T18:11:02.928Z"
  },
  "10770933473": {
   "historique": [],
@@ -951,7 +997,7 @@
  "10774386745": {
   "historique": [
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T08:17:19Z",
     "nom_apres": " [UPD] Sandworm Playground",
     "nom_avant": " [UPD] Sandworm Playground",
@@ -960,7 +1006,7 @@
     "updated": "2026-12-16T07:41:02.293Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T15:17:20Z",
     "nom_apres": " [UPD] Sandworm Playground",
     "nom_avant": " [UPD] Sandworm Playground",
@@ -969,7 +1015,7 @@
     "updated": "2026-12-16T14:47:32.432Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T16:17:20Z",
     "nom_apres": " [UPD] Sandworm Playground",
     "nom_avant": " [UPD] Sandworm Playground",
@@ -978,18 +1024,27 @@
     "updated": "2026-12-16T16:16:03.197Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": " [UPD] Sandworm Playground",
     "nom_avant": " [UPD] Sandworm Playground",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T17:11:06.843Z"
+   },
+   {
+    "autres_maj_3j": 4,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": " [UPD] Sandworm Playground",
+    "nom_avant": " [UPD] Sandworm Playground",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T17:38:11.794Z"
    }
   ],
   "nom": " [UPD] Sandworm Playground",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T17:11:06.843Z"
+  "updated": "2026-12-16T17:38:11.794Z"
  },
  "10774538332": {
   "historique": [
@@ -1103,10 +1158,20 @@
   "updated": "2026-12-16T08:28:59.591Z"
  },
  "10774810800": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "[UPD] Realistic Ragdoll MMA 🥊",
+    "nom_avant": "[UPD] Realistic Ragdoll MMA 🥊",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:02:18.466Z"
+   }
+  ],
   "nom": "[UPD] Realistic Ragdoll MMA 🥊",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-15T11:47:13.827Z"
+  "updated": "2026-12-16T18:02:18.466Z"
  },
  "10775016983": {
   "historique": [
@@ -1145,7 +1210,7 @@
  "10775691788": {
   "historique": [
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-15T19:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1154,7 +1219,7 @@
     "updated": "2026-12-15T19:15:41.303Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1163,7 +1228,7 @@
     "updated": "2026-12-15T20:16:23.835Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1172,7 +1237,7 @@
     "updated": "2026-12-15T21:13:40.763Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1181,7 +1246,7 @@
     "updated": "2026-12-15T22:14:48.531Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1190,7 +1255,7 @@
     "updated": "2026-12-15T23:12:03.05Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1199,7 +1264,7 @@
     "updated": "2026-12-16T00:09:17.06Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1208,7 +1273,7 @@
     "updated": "2026-12-16T01:14:25.256Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T01:21:51Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1217,7 +1282,7 @@
     "updated": "2026-12-16T01:18:32.162Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T13:17:22Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -1226,18 +1291,27 @@
     "updated": "2026-12-16T12:29:55.173Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T15:17:20Z",
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T14:47:30.502Z"
+   },
+   {
+    "autres_maj_3j": 10,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "Throw An Egg Into Space",
+    "nom_avant": "Throw An Egg Into Space",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:13:03.245Z"
    }
   ],
   "nom": "Throw An Egg Into Space",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T14:47:30.502Z"
+  "updated": "2026-12-16T18:13:03.245Z"
  },
  "10776692342": {
   "historique": [
@@ -1292,18 +1366,27 @@
  "10776816185": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Road to Area 51",
     "nom_avant": "Road to Area 51",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T21:43:09.773Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "Road to Area 51",
+    "nom_avant": "Road to Area 51",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:10:01.732Z"
    }
   ],
   "nom": "Road to Area 51",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T21:43:09.773Z"
+  "updated": "2026-12-16T18:10:01.732Z"
  },
  "10777356903": {
   "historique": [],
@@ -1336,18 +1419,27 @@
  "10777975337": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "Cross Country 🚗 [Road Trip]",
     "nom_avant": "Cross Country 🚗 [Road Trip]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T17:10:21.611Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "Cross Country 🚗 [Road Trip]",
+    "nom_avant": "Cross Country 🚗 [Road Trip]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T17:56:28.283Z"
    }
   ],
   "nom": "Cross Country 🚗 [Road Trip]",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T17:10:21.611Z"
+  "updated": "2026-12-16T17:56:28.283Z"
  },
  "10778875696": {
   "historique": [],
@@ -1383,7 +1475,7 @@
  "10779610025": {
   "historique": [
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T13:17:22Z",
     "nom_apres": "Hair Sandbox : Real Hair !",
     "nom_avant": "Hair Sandbox : Real Hair !",
@@ -1392,7 +1484,7 @@
     "updated": "2026-12-16T13:12:55.803Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T13:30:39Z",
     "nom_apres": "Hair Sandbox : Real Hair !",
     "nom_avant": "Hair Sandbox : Real Hair !",
@@ -1401,7 +1493,7 @@
     "updated": "2026-12-16T13:26:23.81Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T14:17:21Z",
     "nom_apres": "Hair Sandbox : Real Hair !",
     "nom_avant": "Hair Sandbox : Real Hair !",
@@ -1410,7 +1502,7 @@
     "updated": "2026-12-16T13:50:44.613Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T16:17:20Z",
     "nom_apres": "Hair Sandbox : Real Hair !",
     "nom_avant": "Hair Sandbox : Real Hair !",
@@ -1419,18 +1511,27 @@
     "updated": "2026-12-16T16:02:51.644Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "Hair Sandbox : Real Hair !",
     "nom_avant": "Hair Sandbox : Real Hair !",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T17:15:05.023Z"
+   },
+   {
+    "autres_maj_3j": 5,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "Hair Sandbox : Real Hair !",
+    "nom_avant": "Hair Sandbox : Real Hair !",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:15:21.376Z"
    }
   ],
   "nom": "Hair Sandbox : Real Hair !",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T17:15:05.023Z"
+  "updated": "2026-12-16T18:15:21.376Z"
  },
  "10779767290": {
   "historique": [
@@ -1460,7 +1561,7 @@
  "10780237328": {
   "historique": [
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "[RELEASE] Reverse Tower Defense",
     "nom_avant": "[RELEASE] Reverse Tower Defense",
@@ -1469,7 +1570,7 @@
     "updated": "2026-12-16T10:11:58.966Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T16:17:20Z",
     "nom_apres": "[RELEASE] Reverse Tower Defense",
     "nom_avant": "[RELEASE] Reverse Tower Defense",
@@ -1478,23 +1579,32 @@
     "updated": "2026-12-16T16:04:57.758Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "[RELEASE] Reverse Tower Defense",
     "nom_avant": "[RELEASE] Reverse Tower Defense",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T17:11:23.028Z"
+   },
+   {
+    "autres_maj_3j": 3,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "[RELEASE] Reverse Tower Defense",
+    "nom_avant": "[RELEASE] Reverse Tower Defense",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T17:57:18.677Z"
    }
   ],
   "nom": "[RELEASE] Reverse Tower Defense",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T17:11:23.028Z"
+  "updated": "2026-12-16T17:57:18.677Z"
  },
  "10780320827": {
   "historique": [
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1503,7 +1613,7 @@
     "updated": "2026-12-16T09:15:25.07Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T10:17:20Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1512,7 +1622,7 @@
     "updated": "2026-12-16T10:16:44.816Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1521,7 +1631,7 @@
     "updated": "2026-12-16T11:14:02.4Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1530,7 +1640,7 @@
     "updated": "2026-12-16T12:15:02.537Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T13:17:22Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1539,7 +1649,7 @@
     "updated": "2026-12-16T13:16:10.512Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T13:30:39Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1548,7 +1658,7 @@
     "updated": "2026-12-16T13:28:26.75Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T14:17:21Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1557,7 +1667,7 @@
     "updated": "2026-12-16T14:09:29.256Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T15:17:20Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1566,7 +1676,7 @@
     "updated": "2026-12-16T15:14:38.775Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T16:17:20Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
@@ -1575,18 +1685,27 @@
     "updated": "2026-12-16T16:11:47.969Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "Ragdoll Prison",
     "nom_avant": "Ragdoll Prison",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T17:13:13.411Z"
+   },
+   {
+    "autres_maj_3j": 10,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "Ragdoll Prison",
+    "nom_avant": "Ragdoll Prison",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T17:58:27.209Z"
    }
   ],
   "nom": "Ragdoll Prison",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T17:13:13.411Z"
+  "updated": "2026-12-16T17:58:27.209Z"
  },
  "10780708770": {
   "historique": [
@@ -1652,7 +1771,7 @@
  "10785629983": {
   "historique": [
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
@@ -1661,7 +1780,7 @@
     "updated": "2026-12-16T11:50:37.682Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T16:17:20Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
@@ -1670,18 +1789,27 @@
     "updated": "2026-12-16T16:16:58.161Z"
    },
    {
-    "autres_maj_3j": 2,
+    "autres_maj_3j": 3,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "ARABSPIN",
     "nom_avant": "ARABSPIN",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T16:45:39.861Z"
+   },
+   {
+    "autres_maj_3j": 3,
+    "detecte_utc": "2026-12-16T18:17:20Z",
+    "nom_apres": "ARABSPIN",
+    "nom_avant": "ARABSPIN",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T18:15:05.817Z"
    }
   ],
   "nom": "ARABSPIN",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-16T16:45:39.861Z"
+  "updated": "2026-12-16T18:15:05.817Z"
  },
  "10787081581": {
   "historique": [],
