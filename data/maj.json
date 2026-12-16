@@ -24,7 +24,7 @@
  "10323282681": {
   "historique": [
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -33,18 +33,27 @@
     "updated": "2026-12-15T21:36:32.864Z"
    },
    {
-    "autres_maj_3j": 1,
+    "autres_maj_3j": 2,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T00:58:02.665Z"
+   },
+   {
+    "autres_maj_3j": 2,
+    "detecte_utc": "2026-12-16T03:17:20Z",
+    "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T02:17:30.14Z"
    }
   ],
   "nom": "[🍵] Roburbia [WELL-BEING UPDATE]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T00:58:02.665Z"
+  "updated": "2026-12-16T02:17:30.14Z"
  },
  "10563114921": {
   "historique": [],
@@ -161,18 +170,27 @@
  "10764627709": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T20:17:20Z",
     "nom_apres": "Huss Valley",
     "nom_avant": "Huss Valley",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-15T19:52:48.583Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-16T03:17:20Z",
+    "nom_apres": "Huss Valley",
+    "nom_avant": "Huss Valley",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T02:37:34.06Z"
    }
   ],
   "nom": "Huss Valley",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-15T19:52:48.583Z"
+  "updated": "2026-12-16T02:37:34.06Z"
  },
  "10765288803": {
   "historique": [],
@@ -388,7 +406,7 @@
  "10770730129": {
   "historique": [
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -397,7 +415,7 @@
     "updated": "2026-12-15T21:14:10.454Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -406,7 +424,7 @@
     "updated": "2026-12-15T21:26:31.758Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -415,7 +433,7 @@
     "updated": "2026-12-15T23:16:04.51Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -424,7 +442,7 @@
     "updated": "2026-12-16T00:12:57.58Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -433,7 +451,7 @@
     "updated": "2026-12-16T01:14:23.908Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T01:21:51Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -442,18 +460,27 @@
     "updated": "2026-12-16T01:18:31.048Z"
    },
    {
-    "autres_maj_3j": 6,
+    "autres_maj_3j": 7,
     "detecte_utc": "2026-12-16T02:17:21Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T02:15:28.711Z"
+   },
+   {
+    "autres_maj_3j": 7,
+    "detecte_utc": "2026-12-16T03:17:20Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T03:16:35.551Z"
    }
   ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T02:15:28.711Z"
+  "updated": "2026-12-16T03:16:35.551Z"
  },
  "10771053183": {
   "historique": [],
@@ -572,7 +599,7 @@
  "10774764208": {
   "historique": [
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -581,7 +608,7 @@
     "updated": "2026-12-15T21:13:39.997Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -590,7 +617,7 @@
     "updated": "2026-12-15T21:45:46.902Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -599,7 +626,7 @@
     "updated": "2026-12-15T23:13:54.85Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -608,7 +635,7 @@
     "updated": "2026-12-15T23:29:59.491Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -617,18 +644,27 @@
     "updated": "2026-12-16T01:09:50.586Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T02:17:21Z",
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-16T01:26:13.674Z"
+   },
+   {
+    "autres_maj_3j": 6,
+    "detecte_utc": "2026-12-16T03:17:20Z",
+    "nom_apres": "Anime Pixel Legends",
+    "nom_avant": "Anime Pixel Legends",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-16T02:22:20.036Z"
    }
   ],
   "nom": "Anime Pixel Legends",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-16T01:26:13.674Z"
+  "updated": "2026-12-16T02:22:20.036Z"
  },
  "10775016983": {
   "historique": [
