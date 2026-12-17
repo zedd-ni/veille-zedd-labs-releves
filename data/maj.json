@@ -38,8 +38,8 @@
    {
     "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T19:17:19Z",
-    "effet_pct": -25.7,
-    "joueurs_apres_3j": 13947.9,
+    "effet_pct": -25.3,
+    "joueurs_apres_3j": 14015.2,
     "joueurs_avant_3j": 18769.0,
     "nom_apres": "[🎄] Animal Hospital (Anomaly) 🧪",
     "nom_avant": "[🎄] Animal Hospital (Anomaly) 🧪",
@@ -72,8 +72,8 @@
    {
     "autres_maj_3j": 10,
     "detecte_utc": "2026-12-15T22:17:20Z",
-    "effet_pct": 2.5,
-    "joueurs_apres_3j": 70080.0,
+    "effet_pct": 2.8,
+    "joueurs_apres_3j": 70228.6,
     "joueurs_avant_3j": 68342.4,
     "nom_apres": "[🍵] Roburbia [WELL-BEING UPDATE]",
     "nom_avant": "[🍵] Roburbia [WELL-BEING UPDATE]",
@@ -360,7 +360,7 @@
  "10701622575": {
   "historique": [
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T08:17:19Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -369,7 +369,7 @@
     "updated": "2026-12-16T08:08:56.975Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T09:17:19Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -378,7 +378,7 @@
     "updated": "2026-12-16T09:12:06.368Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T11:17:19Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
@@ -387,7 +387,7 @@
     "updated": "2026-12-16T10:46:11.75Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
@@ -396,7 +396,7 @@
     "updated": "2026-12-16T11:57:11.657Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T13:17:22Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
@@ -405,7 +405,7 @@
     "updated": "2026-12-16T13:12:52.869Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T14:17:21Z",
     "nom_apres": "[🌟X2 EVENT] Steal an Anime Pack",
     "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
@@ -414,7 +414,7 @@
     "updated": "2026-12-16T14:11:39.163Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-16T21:17:26Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "[🌟X2 EVENT] Steal an Anime Pack",
@@ -423,7 +423,7 @@
     "updated": "2026-12-16T21:07:40.666Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-17T04:17:22Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -432,7 +432,7 @@
     "updated": "2026-12-17T03:23:18.12Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-17T07:17:21Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
@@ -441,18 +441,27 @@
     "updated": "2026-12-17T06:57:32.571Z"
    },
    {
-    "autres_maj_3j": 9,
+    "autres_maj_3j": 10,
     "detecte_utc": "2026-12-17T09:17:22Z",
     "nom_apres": "Steal an Anime Pack",
     "nom_avant": "Steal an Anime Pack",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-17T08:27:27.249Z"
+   },
+   {
+    "autres_maj_3j": 10,
+    "detecte_utc": "2026-12-17T12:17:22Z",
+    "nom_apres": "Steal an Anime Pack",
+    "nom_avant": "Steal an Anime Pack",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-17T12:13:55.166Z"
    }
   ],
   "nom": "Steal an Anime Pack",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-17T08:27:27.249Z"
+  "updated": "2026-12-17T12:13:55.166Z"
  },
  "10708913337": {
   "historique": [],
@@ -617,8 +626,8 @@
    {
     "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T21:17:20Z",
-    "effet_pct": -57.4,
-    "joueurs_apres_3j": 149.9,
+    "effet_pct": -56.5,
+    "joueurs_apres_3j": 153.1,
     "joueurs_avant_3j": 351.7,
     "nom_apres": "[🕸️] Swing For Eggs",
     "nom_avant": "[🕸️] Swing For Eggs",
@@ -670,8 +679,8 @@
    {
     "autres_maj_3j": 5,
     "detecte_utc": "2026-12-15T20:17:20Z",
-    "effet_pct": -1.1,
-    "joueurs_apres_3j": 28397.8,
+    "effet_pct": -1.0,
+    "joueurs_apres_3j": 28426.6,
     "joueurs_avant_3j": 28704.4,
     "nom_apres": "Huss Valley",
     "nom_avant": "Huss Valley",
@@ -764,8 +773,8 @@
    {
     "autres_maj_3j": 0,
     "detecte_utc": "2026-12-15T22:17:20Z",
-    "effet_pct": -38.9,
-    "joueurs_apres_3j": 3463.1,
+    "effet_pct": -37.8,
+    "joueurs_apres_3j": 3521.8,
     "joueurs_avant_3j": 5664.7,
     "nom_apres": "Bike For Egg!",
     "nom_avant": "Bike For Egg!",
@@ -799,18 +808,27 @@
  "10767380385": {
   "historique": [
    {
-    "autres_maj_3j": 0,
+    "autres_maj_3j": 1,
     "detecte_utc": "2026-12-17T11:17:20Z",
     "nom_apres": "[🎄] Sell Fries! [Anomaly] 🍟",
     "nom_avant": "[🎄] Sell Fries! [Anomaly] 🍟",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-17T11:13:20.388Z"
+   },
+   {
+    "autres_maj_3j": 1,
+    "detecte_utc": "2026-12-17T12:17:22Z",
+    "nom_apres": "[🎄] Sell Fries! [Anomaly] 🍟",
+    "nom_avant": "[🎄] Sell Fries! [Anomaly] 🍟",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-17T12:14:06.359Z"
    }
   ],
   "nom": "[🎄] Sell Fries! [Anomaly] 🍟",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-17T11:13:20.388Z"
+  "updated": "2026-12-17T12:14:06.359Z"
  },
  "10767537135": {
   "historique": [],
@@ -1241,10 +1259,10 @@
  "10769941703": {
   "historique": [
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "effet_pct": -11.7,
-    "joueurs_apres_3j": 15255.2,
+    "joueurs_apres_3j": 15252.0,
     "joueurs_avant_3j": 17278.6,
     "nom_apres": "13 Days to Escape [ALPHA]",
     "nom_avant": "13 Days to Escape [ALPHA]",
@@ -1253,7 +1271,7 @@
     "updated": "2026-12-15T22:26:36.984Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T12:17:24Z",
     "nom_apres": "13 Days to Escape [ALPHA]",
     "nom_avant": "13 Days to Escape [ALPHA]",
@@ -1262,7 +1280,7 @@
     "updated": "2026-12-16T11:18:26.098Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-16T20:17:21Z",
     "nom_apres": "13 Days to Escape [ALPHA]",
     "nom_avant": "13 Days to Escape [ALPHA]",
@@ -1271,18 +1289,27 @@
     "updated": "2026-12-16T19:55:44.624Z"
    },
    {
-    "autres_maj_3j": 3,
+    "autres_maj_3j": 4,
     "detecte_utc": "2026-12-17T05:17:23Z",
     "nom_apres": "13 Days to Escape [ALPHA]",
     "nom_avant": "13 Days to Escape [ALPHA]",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-17T05:08:48.649Z"
+   },
+   {
+    "autres_maj_3j": 4,
+    "detecte_utc": "2026-12-17T12:17:22Z",
+    "nom_apres": "13 Days to Escape [ALPHA]",
+    "nom_avant": "13 Days to Escape [ALPHA]",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-17T11:31:26.365Z"
    }
   ],
   "nom": "13 Days to Escape [ALPHA]",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-17T05:08:48.649Z"
+  "updated": "2026-12-17T11:31:26.365Z"
  },
  "10769957062": {
   "historique": [],
@@ -1308,7 +1335,7 @@
     "autres_maj_3j": 0,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "effet_pct": -57.3,
-    "joueurs_apres_3j": 11158.0,
+    "joueurs_apres_3j": 11156.2,
     "joueurs_avant_3j": 26108.7,
     "nom_apres": "100 Miles Down the River",
     "nom_avant": "[UPD] 100 Miles Down the River",
@@ -1346,10 +1373,10 @@
  "10770730129": {
   "historique": [
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-15T21:17:20Z",
     "effet_pct": -19.9,
-    "joueurs_apres_3j": 31407.7,
+    "joueurs_apres_3j": 31373.5,
     "joueurs_avant_3j": 39186.8,
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1358,10 +1385,10 @@
     "updated": "2026-12-15T21:14:10.454Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "effet_pct": -19.9,
-    "joueurs_apres_3j": 31407.7,
+    "joueurs_apres_3j": 31373.5,
     "joueurs_avant_3j": 39186.8,
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1370,10 +1397,10 @@
     "updated": "2026-12-15T21:26:31.758Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-15T23:17:20Z",
     "effet_pct": -19.9,
-    "joueurs_apres_3j": 31407.7,
+    "joueurs_apres_3j": 31373.5,
     "joueurs_avant_3j": 39186.8,
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1382,7 +1409,7 @@
     "updated": "2026-12-15T23:16:04.51Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T00:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1391,7 +1418,7 @@
     "updated": "2026-12-16T00:12:57.58Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T01:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1400,7 +1427,7 @@
     "updated": "2026-12-16T01:14:23.908Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T01:21:51Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1409,7 +1436,7 @@
     "updated": "2026-12-16T01:18:31.048Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T02:17:21Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1418,7 +1445,7 @@
     "updated": "2026-12-16T02:15:28.711Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T03:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1427,7 +1454,7 @@
     "updated": "2026-12-16T03:16:35.551Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T04:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1436,7 +1463,7 @@
     "updated": "2026-12-16T04:13:42.938Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T05:17:28Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1445,7 +1472,7 @@
     "updated": "2026-12-16T04:54:13.522Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T06:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1454,7 +1481,7 @@
     "updated": "2026-12-16T05:42:43.478Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T08:17:19Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1463,7 +1490,7 @@
     "updated": "2026-12-16T08:15:05.878Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T17:17:22Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1472,7 +1499,7 @@
     "updated": "2026-12-16T17:10:09.069Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T18:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1481,7 +1508,7 @@
     "updated": "2026-12-16T18:11:02.928Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T19:17:23Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1490,7 +1517,7 @@
     "updated": "2026-12-16T18:23:10.236Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T20:17:21Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1499,7 +1526,7 @@
     "updated": "2026-12-16T20:08:19.953Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T21:17:26Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1508,7 +1535,7 @@
     "updated": "2026-12-16T21:13:19.562Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T22:13:47Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1517,7 +1544,7 @@
     "updated": "2026-12-16T22:10:23.235Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-16T23:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1526,7 +1553,7 @@
     "updated": "2026-12-16T22:38:47.379Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-17T01:17:26Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1535,7 +1562,7 @@
     "updated": "2026-12-17T01:07:45.54Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-17T02:17:25Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1544,7 +1571,7 @@
     "updated": "2026-12-17T02:08:42.064Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-17T03:17:21Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1553,7 +1580,7 @@
     "updated": "2026-12-17T03:13:20.096Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-17T09:17:22Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1562,7 +1589,7 @@
     "updated": "2026-12-17T09:11:29.896Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-17T09:56:49Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
@@ -1571,18 +1598,27 @@
     "updated": "2026-12-17T09:46:09.174Z"
    },
    {
-    "autres_maj_3j": 24,
+    "autres_maj_3j": 25,
     "detecte_utc": "2026-12-17T11:17:20Z",
     "nom_apres": "Ragdoll Soccer",
     "nom_avant": "Ragdoll Soccer",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-17T11:15:26.586Z"
+   },
+   {
+    "autres_maj_3j": 25,
+    "detecte_utc": "2026-12-17T12:17:22Z",
+    "nom_apres": "Ragdoll Soccer",
+    "nom_avant": "Ragdoll Soccer",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-17T11:51:53.933Z"
    }
   ],
   "nom": "Ragdoll Soccer",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-17T11:15:26.586Z"
+  "updated": "2026-12-17T11:51:53.933Z"
  },
  "10770933473": {
   "historique": [],
@@ -1661,10 +1697,10 @@
  "10773416193": {
   "historique": [
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-15T22:17:20Z",
-    "effet_pct": -1.8,
-    "joueurs_apres_3j": 26730.6,
+    "effet_pct": -1.0,
+    "joueurs_apres_3j": 26946.1,
     "joueurs_avant_3j": 27219.9,
     "nom_apres": "Voxel Wars",
     "nom_avant": "Voxel Wars",
@@ -1673,7 +1709,7 @@
     "updated": "2026-12-15T22:09:38.647Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-16T22:13:47Z",
     "nom_apres": "Voxel Wars",
     "nom_avant": "Voxel Wars",
@@ -1682,7 +1718,7 @@
     "updated": "2026-12-16T21:22:16.086Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-17T00:17:19Z",
     "nom_apres": "Voxel Wars",
     "nom_avant": "Voxel Wars",
@@ -1691,7 +1727,7 @@
     "updated": "2026-12-16T23:23:29.499Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-17T08:17:21Z",
     "nom_apres": "Voxel Wars",
     "nom_avant": "Voxel Wars",
@@ -1700,7 +1736,7 @@
     "updated": "2026-12-17T07:22:26.991Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-17T09:17:22Z",
     "nom_apres": "Voxel Wars",
     "nom_avant": "Voxel Wars",
@@ -1709,26 +1745,35 @@
     "updated": "2026-12-17T08:44:23.516Z"
    },
    {
-    "autres_maj_3j": 5,
+    "autres_maj_3j": 6,
     "detecte_utc": "2026-12-17T09:56:49Z",
     "nom_apres": "Voxel Wars",
     "nom_avant": "Voxel Wars",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-17T09:25:09.399Z"
+   },
+   {
+    "autres_maj_3j": 6,
+    "detecte_utc": "2026-12-17T12:17:22Z",
+    "nom_apres": "Voxel Wars",
+    "nom_avant": "Voxel Wars",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-17T11:21:26.256Z"
    }
   ],
   "nom": "Voxel Wars",
   "suivi_depuis_utc": "2026-12-15T18:27:47Z",
-  "updated": "2026-12-17T09:25:09.399Z"
+  "updated": "2026-12-17T11:21:26.256Z"
  },
  "10773618503": {
   "historique": [
    {
     "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T20:17:20Z",
-    "effet_pct": -34.6,
-    "joueurs_apres_3j": 69871.9,
+    "effet_pct": -34.4,
+    "joueurs_apres_3j": 70171.9,
     "joueurs_avant_3j": 106913.4,
     "nom_apres": "Hyper Realistic Ragdoll",
     "nom_avant": "Hyper Realistic Ragdoll",
@@ -1739,8 +1784,8 @@
    {
     "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T22:17:20Z",
-    "effet_pct": -34.6,
-    "joueurs_apres_3j": 69871.9,
+    "effet_pct": -34.4,
+    "joueurs_apres_3j": 70171.9,
     "joueurs_avant_3j": 106913.4,
     "nom_apres": "Hyper Realistic Ragdoll",
     "nom_avant": "Hyper Realistic Ragdoll",
@@ -1834,8 +1879,8 @@
    {
     "autres_maj_3j": 5,
     "detecte_utc": "2026-12-15T22:17:20Z",
-    "effet_pct": -31.6,
-    "joueurs_apres_3j": 18832.3,
+    "effet_pct": -31.4,
+    "joueurs_apres_3j": 18886.5,
     "joueurs_avant_3j": 27514.5,
     "nom_apres": "Clean a Pool!💦",
     "nom_avant": "Clean a Pool!💦",
@@ -1846,8 +1891,8 @@
    {
     "autres_maj_3j": 5,
     "detecte_utc": "2026-12-15T23:17:20Z",
-    "effet_pct": -31.6,
-    "joueurs_apres_3j": 18832.3,
+    "effet_pct": -31.4,
+    "joueurs_apres_3j": 18886.5,
     "joueurs_avant_3j": 27514.5,
     "nom_apres": "Clean a Pool!💦",
     "nom_avant": "Clean a Pool!💦",
@@ -1901,8 +1946,8 @@
    {
     "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T21:17:20Z",
-    "effet_pct": 63.9,
-    "joueurs_apres_3j": 1175083.9,
+    "effet_pct": 64.6,
+    "joueurs_apres_3j": 1180192.5,
     "joueurs_avant_3j": 716933.3,
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -1913,8 +1958,8 @@
    {
     "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T22:17:20Z",
-    "effet_pct": 63.9,
-    "joueurs_apres_3j": 1175083.9,
+    "effet_pct": 64.6,
+    "joueurs_apres_3j": 1180192.5,
     "joueurs_avant_3j": 716933.3,
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -1925,8 +1970,8 @@
    {
     "autres_maj_3j": 8,
     "detecte_utc": "2026-12-15T23:17:20Z",
-    "effet_pct": 63.9,
-    "joueurs_apres_3j": 1175083.9,
+    "effet_pct": 64.6,
+    "joueurs_apres_3j": 1180192.5,
     "joueurs_avant_3j": 716933.3,
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -1937,8 +1982,8 @@
    {
     "autres_maj_3j": 8,
     "detecte_utc": "2026-12-16T00:17:19Z",
-    "effet_pct": 63.9,
-    "joueurs_apres_3j": 1175083.9,
+    "effet_pct": 64.6,
+    "joueurs_apres_3j": 1180192.5,
     "joueurs_avant_3j": 716933.3,
     "nom_apres": "Anime Pixel Legends",
     "nom_avant": "Anime Pixel Legends",
@@ -2015,7 +2060,7 @@
  "10774810800": {
   "historique": [
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-16T18:17:20Z",
     "nom_apres": "[UPD] Realistic Ragdoll MMA 🥊",
     "nom_avant": "[UPD] Realistic Ragdoll MMA 🥊",
@@ -2024,7 +2069,7 @@
     "updated": "2026-12-16T18:02:18.466Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-17T02:17:25Z",
     "nom_apres": "[UPD] Realistic Ragdoll MMA 🥊",
     "nom_avant": "[UPD] Realistic Ragdoll MMA 🥊",
@@ -2033,7 +2078,7 @@
     "updated": "2026-12-17T01:26:28.072Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-17T03:17:21Z",
     "nom_apres": "[UPD] Realistic Ragdoll MMA 🥊",
     "nom_avant": "[UPD] Realistic Ragdoll MMA 🥊",
@@ -2042,7 +2087,7 @@
     "updated": "2026-12-17T02:45:37.52Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-17T04:17:22Z",
     "nom_apres": "[UPD] Realistic Ragdoll MMA 🥊",
     "nom_avant": "[UPD] Realistic Ragdoll MMA 🥊",
@@ -2051,26 +2096,35 @@
     "updated": "2026-12-17T03:50:06.045Z"
    },
    {
-    "autres_maj_3j": 4,
+    "autres_maj_3j": 5,
     "detecte_utc": "2026-12-17T05:17:23Z",
     "nom_apres": "[UPD] Realistic Ragdoll MMA 🥊",
     "nom_avant": "[UPD] Realistic Ragdoll MMA 🥊",
     "nom_change": false,
     "publie": true,
     "updated": "2026-12-17T05:05:06.57Z"
+   },
+   {
+    "autres_maj_3j": 5,
+    "detecte_utc": "2026-12-17T12:17:22Z",
+    "nom_apres": "[UPD] Realistic Ragdoll MMA 🥊",
+    "nom_avant": "[UPD] Realistic Ragdoll MMA 🥊",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-17T12:02:50.199Z"
    }
   ],
   "nom": "[UPD] Realistic Ragdoll MMA 🥊",
   "suivi_depuis_utc": "2026-12-16T08:17:19Z",
-  "updated": "2026-12-17T05:05:06.57Z"
+  "updated": "2026-12-17T12:02:50.199Z"
  },
  "10775016983": {
   "historique": [
    {
     "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T22:17:20Z",
-    "effet_pct": -57.2,
-    "joueurs_apres_3j": 3281.9,
+    "effet_pct": -57.0,
+    "joueurs_apres_3j": 3302.9,
     "joueurs_avant_3j": 7674.7,
     "nom_apres": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
     "nom_avant": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
@@ -2081,8 +2135,8 @@
    {
     "autres_maj_3j": 4,
     "detecte_utc": "2026-12-15T23:17:20Z",
-    "effet_pct": -57.2,
-    "joueurs_apres_3j": 3281.9,
+    "effet_pct": -57.0,
+    "joueurs_apres_3j": 3302.9,
     "joueurs_avant_3j": 7674.7,
     "nom_apres": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
     "nom_avant": "[CHRISTMAS UPDATE] Mechs vs Kaiju's Ragdoll",
@@ -2133,8 +2187,8 @@
    {
     "autres_maj_3j": 13,
     "detecte_utc": "2026-12-15T19:17:19Z",
-    "effet_pct": -11.9,
-    "joueurs_apres_3j": 70925.8,
+    "effet_pct": -11.1,
+    "joueurs_apres_3j": 71572.0,
     "joueurs_avant_3j": 80510.8,
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -2145,8 +2199,8 @@
    {
     "autres_maj_3j": 13,
     "detecte_utc": "2026-12-15T20:17:20Z",
-    "effet_pct": -11.9,
-    "joueurs_apres_3j": 70925.8,
+    "effet_pct": -11.1,
+    "joueurs_apres_3j": 71572.0,
     "joueurs_avant_3j": 80510.8,
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -2157,8 +2211,8 @@
    {
     "autres_maj_3j": 13,
     "detecte_utc": "2026-12-15T21:17:20Z",
-    "effet_pct": -11.9,
-    "joueurs_apres_3j": 70925.8,
+    "effet_pct": -11.1,
+    "joueurs_apres_3j": 71572.0,
     "joueurs_avant_3j": 80510.8,
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -2169,8 +2223,8 @@
    {
     "autres_maj_3j": 13,
     "detecte_utc": "2026-12-15T22:17:20Z",
-    "effet_pct": -11.9,
-    "joueurs_apres_3j": 70925.8,
+    "effet_pct": -11.1,
+    "joueurs_apres_3j": 71572.0,
     "joueurs_avant_3j": 80510.8,
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -2181,8 +2235,8 @@
    {
     "autres_maj_3j": 13,
     "detecte_utc": "2026-12-15T23:17:20Z",
-    "effet_pct": -11.9,
-    "joueurs_apres_3j": 70925.8,
+    "effet_pct": -11.1,
+    "joueurs_apres_3j": 71572.0,
     "joueurs_avant_3j": 80510.8,
     "nom_apres": "Throw An Egg Into Space",
     "nom_avant": "Throw An Egg Into Space",
@@ -2281,8 +2335,8 @@
    {
     "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T19:17:19Z",
-    "effet_pct": -22.5,
-    "joueurs_apres_3j": 176267.4,
+    "effet_pct": -22.2,
+    "joueurs_apres_3j": 177024.1,
     "joueurs_avant_3j": 227496.3,
     "nom_apres": "Snipe For Animals",
     "nom_avant": "Snipe For Animals",
@@ -2293,8 +2347,8 @@
    {
     "autres_maj_3j": 1,
     "detecte_utc": "2026-12-15T21:17:20Z",
-    "effet_pct": -22.5,
-    "joueurs_apres_3j": 176267.4,
+    "effet_pct": -22.2,
+    "joueurs_apres_3j": 177024.1,
     "joueurs_avant_3j": 227496.3,
     "nom_apres": "Snipe For Animals",
     "nom_avant": "Snipe For Animals",
@@ -2365,7 +2419,7 @@
     "autres_maj_3j": 2,
     "detecte_utc": "2026-12-15T22:17:20Z",
     "effet_pct": -29.0,
-    "joueurs_apres_3j": 73867.0,
+    "joueurs_apres_3j": 73863.9,
     "joueurs_avant_3j": 104051.4,
     "nom_apres": "Road to Area 51",
     "nom_avant": "Road to Area 51",
@@ -3313,10 +3367,20 @@
   "updated": "2026-12-08T23:13:47.899Z"
  },
  "10781158005": {
-  "historique": [],
+  "historique": [
+   {
+    "autres_maj_3j": 0,
+    "detecte_utc": "2026-12-17T12:17:22Z",
+    "nom_apres": "NEW VTR CLUB",
+    "nom_avant": "NEW VTR CLUB",
+    "nom_change": false,
+    "publie": true,
+    "updated": "2026-12-17T12:17:08.251Z"
+   }
+  ],
   "nom": "NEW VTR CLUB",
   "suivi_depuis_utc": "2026-12-16T19:17:23Z",
-  "updated": "2026-12-15T05:05:49.527Z"
+  "updated": "2026-12-17T12:17:08.251Z"
  },
  "10781655732": {
   "historique": [],
@@ -3692,8 +3756,8 @@
    {
     "autres_maj_3j": 3,
     "detecte_utc": "2026-12-15T23:17:20Z",
-    "effet_pct": -15.8,
-    "joueurs_apres_3j": 396672.2,
+    "effet_pct": -16.0,
+    "joueurs_apres_3j": 395933.0,
     "joueurs_avant_3j": 471154.0,
     "nom_apres": "[DAY 15 🎁] Adopt Me!",
     "nom_avant": "[DAY 15 🎁] Adopt Me!",
