@@ -36,11 +36,39 @@
     1
    ],
    [
+    "peel the",
+    1
+   ],
+   [
+    "ragdoll incremental",
+    1
+   ],
+   [
     "dark fantasy",
     1
    ],
    [
+    "lab partners",
+    1
+   ],
+   [
     "ce alegi",
+    1
+   ],
+   [
+    "farm wood",
+    1
+   ],
+   [
+    "throw fish",
+    1
+   ],
+   [
+    "ram tycoon",
+    1
+   ],
+   [
+    "meteor miner",
     1
    ],
    [
@@ -56,25 +84,17 @@
     1
    ],
    [
-    "mount chami",
-    1
-   ],
-   [
-    "донеси пока",
-    1
-   ],
-   [
-    "trending hus",
-    1
-   ],
-   [
-    "เก ยวข",
+    "throw food",
     1
    ]
   ],
   "2026-S48": [
    [
     "kart khaos",
+    1
+   ],
+   [
+    "1 magnet",
     1
    ],
    [
@@ -86,6 +106,26 @@
     1
    ],
    [
+    "timebomb competitive",
+    1
+   ],
+   [
+    "eggs fight",
+    1
+   ],
+   [
+    "nba h",
+    1
+   ],
+   [
+    "update snowy",
+    1
+   ],
+   [
+    "rags to",
+    1
+   ],
+   [
     "new random",
     1
    ],
@@ -94,25 +134,45 @@
     1
    ],
    [
+    "upd2 steal",
+    1
+   ],
+   [
+    "new infinite",
+    1
+   ],
+   [
     "pimple empire",
     1
    ],
    [
-    "blackout cay",
-    1
-   ],
-   [
-    "spinner madness",
+    "release kotoamatsukami",
     1
    ]
   ],
   "2026-S49": [
    [
+    "zombie rush",
+    1
+   ],
+   [
     "tank arena",
     1
    ],
    [
+    "new steal",
+    1
+   ],
+   [
     "up obstacle",
+    1
+   ],
+   [
+    "steal and",
+    1
+   ],
+   [
+    "steal with",
     1
    ],
    [
@@ -144,11 +204,11 @@
     1
    ],
    [
-    "herd sheeps",
+    "xmas dino",
     1
    ],
    [
-    "bad boys",
+    "mystic incubator",
     1
    ]
   ],
@@ -166,11 +226,19 @@
     1
    ],
    [
+    "apex",
+    1
+   ],
+   [
     "winter my",
     1
    ],
    [
     "toss a",
+    1
+   ],
+   [
+    "siemreab",
     1
    ],
    [
@@ -182,6 +250,14 @@
     1
    ],
    [
+    "2x weekend",
+    1
+   ],
+   [
+    "alpha colossal",
+    1
+   ],
+   [
     "snow day",
     1
    ],
@@ -190,32 +266,36 @@
     1
    ],
    [
-    "anime pixel",
+    "parcourse",
     1
    ],
    [
-    "guess the",
+    "escape the",
     1
-   ],
+   ]
+  ],
+  "2026-S51": [
    [
-    "drop a",
-    1
-   ],
-   [
-    "talladega vs",
+    "ragdoll wrestling",
     1
    ]
   ]
  },
- "jeux_tires": 49,
- "mis_a_jour_utc": "2026-12-16T21:23:29Z",
+ "jeux_tires": 89,
+ "mis_a_jour_utc": "2026-12-17T06:37:02Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
+  "Action": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
+  },
   "Action / Battlegrounds & Fighting": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "Adventure": {
    "exemples_1000": [],
@@ -227,19 +307,31 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 4
   },
   "Entertainment": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Obby & Platformer": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
    "tires": 2
+  },
+  "Obby & Platformer / Classic Obby": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Obby & Platformer / Runner": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
   },
   "Obby & Platformer / Tower Obby": {
    "exemples_1000": [],
@@ -251,7 +343,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Party & Casual / Coloring & Drawing": {
    "exemples_1000": [],
@@ -281,13 +373,19 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
+   "tires": 2
+  },
+  "Shooter / PvE Shooter": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
    "tires": 1
   },
   "Simulation": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 6
+   "tires": 11
   },
   "Simulation / Idle": {
    "exemples_1000": [],
@@ -299,13 +397,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 4
+   "tires": 16
   },
   "Simulation / Tycoon": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 7
+   "tires": 17
   },
   "Social": {
    "exemples_1000": [],
@@ -317,7 +415,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Sports & Racing / Racing": {
    "exemples_1000": [],
@@ -353,7 +451,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   }
  }
 }
