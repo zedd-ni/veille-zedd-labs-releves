@@ -44,11 +44,23 @@
     1
    ],
    [
+    "roba y",
+    1
+   ],
+   [
+    "alpha the",
+    1
+   ],
+   [
     "dark fantasy",
     1
    ],
    [
     "lab partners",
+    1
+   ],
+   [
+    "new launch",
     1
    ],
    [
@@ -64,33 +76,33 @@
     1
    ],
    [
+    "catch all",
+    1
+   ],
+   [
     "ram tycoon",
     1
    ],
    [
     "meteor miner",
     1
-   ],
-   [
-    "extreme bracket",
-    1
-   ],
-   [
-    "divine hatchers",
-    1
-   ],
-   [
-    "steal the",
-    1
-   ],
-   [
-    "throw food",
-    1
    ]
   ],
   "2026-S48": [
    [
     "kart khaos",
+    1
+   ],
+   [
+    "throw balls",
+    1
+   ],
+   [
+    "mopugurumi atlas",
+    1
+   ],
+   [
+    "update evolve",
     1
    ],
    [
@@ -114,6 +126,10 @@
     1
    ],
    [
+    "uil state",
+    1
+   ],
+   [
     "nba h",
     1
    ],
@@ -132,27 +148,19 @@
    [
     "crater rush",
     1
-   ],
-   [
-    "upd2 steal",
-    1
-   ],
-   [
-    "new infinite",
-    1
-   ],
-   [
-    "pimple empire",
-    1
-   ],
-   [
-    "release kotoamatsukami",
-    1
    ]
   ],
   "2026-S49": [
    [
     "zombie rush",
+    1
+   ],
+   [
+    "battle urban",
+    1
+   ],
+   [
+    "pull a",
     1
    ],
    [
@@ -172,7 +180,27 @@
     1
    ],
    [
+    "xusa military",
+    1
+   ],
+   [
+    "krixi quest",
+    1
+   ],
+   [
     "steal with",
+    1
+   ],
+   [
+    "fever dream",
+    1
+   ],
+   [
+    "rob your",
+    1
+   ],
+   [
+    "florida state",
     1
    ],
    [
@@ -182,39 +210,19 @@
    [
     "build a",
     1
-   ],
-   [
-    "100 walls",
-    1
-   ],
-   [
-    "fruit factory",
-    1
-   ],
-   [
-    "lasso for",
-    1
-   ],
-   [
-    "pixel knight",
-    1
-   ],
-   [
-    "new vtr",
-    1
-   ],
-   [
-    "xmas dino",
-    1
-   ],
-   [
-    "mystic incubator",
-    1
    ]
   ],
   "2026-S50": [
    [
+    "break a",
+    1
+   ],
+   [
     "soccer juggle",
+    1
+   ],
+   [
+    "ranked subway",
     1
    ],
    [
@@ -242,6 +250,10 @@
     1
    ],
    [
+    "2d pixel",
+    1
+   ],
+   [
     "upd mining",
     1
    ],
@@ -260,44 +272,42 @@
    [
     "snow day",
     1
-   ],
-   [
-    "abidjan liferp",
-    1
-   ],
-   [
-    "parcourse",
-    1
-   ],
-   [
-    "escape the",
-    1
    ]
   ],
   "2026-S51": [
+   [
+    "new candy",
+    1
+   ],
    [
     "ragdoll wrestling",
     1
    ]
   ]
  },
- "jeux_tires": 89,
- "mis_a_jour_utc": "2026-12-17T22:28:53Z",
+ "jeux_tires": 123,
+ "mis_a_jour_utc": "2026-12-18T05:54:20Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
   "Action": {
    "exemples_1000": [],
-   "plus_de_100": 0,
+   "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 4
   },
   "Action / Battlegrounds & Fighting": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 4
+   "tires": 6
   },
   "Adventure": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
+  },
+  "Adventure / Exploration": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
@@ -307,13 +317,19 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 4
+   "tires": 7
   },
   "Entertainment": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
    "tires": 2
+  },
+  "Entertainment / Showcase & Hub": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
   },
   "Obby & Platformer": {
    "exemples_1000": [],
@@ -325,13 +341,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Obby & Platformer / Runner": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Obby & Platformer / Tower Obby": {
    "exemples_1000": [],
@@ -343,7 +359,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Party & Casual / Coloring & Drawing": {
    "exemples_1000": [],
@@ -367,13 +383,19 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "RPG / Action RPG": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
+  },
+  "Roleplay & Avatar Sim": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
   },
   "Shooter / PvE Shooter": {
    "exemples_1000": [],
@@ -385,31 +407,37 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 11
+   "tires": 14
   },
   "Simulation / Idle": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Simulation / Incremental Simulator": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 16
+   "tires": 18
   },
   "Simulation / Tycoon": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 17
+   "tires": 24
+  },
+  "Simulation / Vehicle Sim": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
   },
   "Social": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Sports & Racing": {
    "exemples_1000": [],
@@ -427,7 +455,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Strategy / Tower Defense": {
    "exemples_1000": [],
@@ -439,7 +467,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 5
   },
   "Survival / 1 vs All": {
    "exemples_1000": [],
