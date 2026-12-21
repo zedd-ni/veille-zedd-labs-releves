@@ -98,7 +98,15 @@
     1
    ],
    [
+    "v duncanville",
+    1
+   ],
+   [
     "mopugurumi atlas",
+    1
+   ],
+   [
+    "pixel test",
     1
    ],
    [
@@ -111,6 +119,10 @@
    ],
    [
     "hotpoint washers",
+    1
+   ],
+   [
+    "update yukai",
     1
    ],
    [
@@ -135,18 +147,6 @@
    ],
    [
     "unseal",
-    1
-   ],
-   [
-    "100 miles",
-    1
-   ],
-   [
-    "1 anime",
-    1
-   ],
-   [
-    "stop the",
     1
    ]
   ],
@@ -208,7 +208,7 @@
     1
    ],
    [
-    "xusa military",
+    "released anime",
     1
    ]
   ],
@@ -223,6 +223,10 @@
    ],
    [
     "break a",
+    1
+   ],
+   [
+    "christmas baddie",
     1
    ],
    [
@@ -268,10 +272,6 @@
    [
     "toss a",
     1
-   ],
-   [
-    "siemreab",
-    1
    ]
   ],
   "2026-S51": [
@@ -314,24 +314,32 @@
    [
     "upd new",
     1
+   ],
+   [
+    "fighting style",
+    1
+   ],
+   [
+    "print money",
+    1
    ]
   ]
  },
- "jeux_tires": 191,
- "mis_a_jour_utc": "2026-12-20T21:55:04Z",
+ "jeux_tires": 218,
+ "mis_a_jour_utc": "2026-12-21T06:18:34Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
   "Action": {
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 9
+   "tires": 11
   },
   "Action / Battlegrounds & Fighting": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 8
+   "tires": 10
   },
   "Adventure": {
    "exemples_1000": [],
@@ -349,13 +357,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 11
+   "tires": 13
   },
   "Entertainment": {
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "Entertainment / Music & Audio": {
    "exemples_1000": [],
@@ -368,6 +376,12 @@
    "plus_de_100": 0,
    "plus_de_1000": 0,
    "tires": 1
+  },
+  "Entertainment / Video": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 2
   },
   "Obby & Platformer": {
    "exemples_1000": [],
@@ -397,7 +411,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 4
+   "tires": 6
   },
   "Party & Casual / Coloring & Drawing": {
    "exemples_1000": [],
@@ -427,7 +441,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "RPG / Action RPG": {
    "exemples_1000": [],
@@ -445,7 +459,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Shooter": {
    "exemples_1000": [],
@@ -459,11 +473,17 @@
    "plus_de_1000": 0,
    "tires": 2
   },
+  "Shopping": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
   "Simulation": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 23
+   "tires": 25
   },
   "Simulation / Idle": {
    "exemples_1000": [],
@@ -475,7 +495,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 25
+   "tires": 33
   },
   "Simulation / Physics Sim": {
    "exemples_1000": [],
@@ -487,13 +507,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 32
+   "tires": 33
   },
   "Simulation / Vehicle Sim": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Social": {
    "exemples_1000": [],
@@ -517,7 +537,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "Strategy": {
    "exemples_1000": [],
