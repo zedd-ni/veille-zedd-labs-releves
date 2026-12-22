@@ -338,7 +338,7 @@
   ]
  },
  "jeux_tires": 252,
- "mis_a_jour_utc": "2026-12-22T00:59:45Z",
+ "mis_a_jour_utc": "2026-12-22T14:37:44Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
   "Action": {
@@ -529,7 +529,7 @@
   },
   "Simulation / Tycoon": {
    "exemples_1000": [],
-   "plus_de_100": 0,
+   "plus_de_100": 1,
    "plus_de_1000": 0,
    "tires": 39
   },
