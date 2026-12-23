@@ -114,6 +114,10 @@
     1
    ],
    [
+    "ki ascension",
+    1
+   ],
+   [
     "mopugurumi atlas",
     1
    ],
@@ -144,10 +148,6 @@
    [
     "update evolve",
     1
-   ],
-   [
-    "smash eggs",
-    1
    ]
   ],
   "2026-S49": [
@@ -156,7 +156,15 @@
     2
    ],
    [
+    "unearthed smp",
+    1
+   ],
+   [
     "zombie rush",
+    1
+   ],
+   [
+    "swoop for",
     1
    ],
    [
@@ -180,6 +188,10 @@
     1
    ],
    [
+    "le ventre",
+    1
+   ],
+   [
     "north taftvile",
     1
    ],
@@ -198,23 +210,15 @@
    [
     "steal and",
     1
-   ],
-   [
-    "shovel snow",
-    1
-   ],
-   [
-    "escapa de",
-    1
-   ],
-   [
-    "upd grab",
-    1
    ]
   ],
   "2026-S50": [
    [
     "steal a",
+    2
+   ],
+   [
+    "snipe for",
     2
    ],
    [
@@ -242,6 +246,10 @@
     1
    ],
    [
+    "1 flight",
+    1
+   ],
+   [
     "soccer juggle",
     1
    ],
@@ -264,14 +272,6 @@
    [
     "crush an",
     1
-   ],
-   [
-    "apex",
-    1
-   ],
-   [
-    "upd zap",
-    1
    ]
   ],
   "2026-S51": [
@@ -280,7 +280,15 @@
     1
    ],
    [
+    "ragdoll sculpt",
+    1
+   ],
+   [
     "صيد الكلمات",
+    1
+   ],
+   [
+    "harpoon a",
     1
    ],
    [
@@ -296,6 +304,18 @@
     1
    ],
    [
+    "christmas winter",
+    1
+   ],
+   [
+    "po stadium",
+    1
+   ],
+   [
+    "lead a",
+    1
+   ],
+   [
     "smash a",
     1
    ],
@@ -308,56 +328,50 @@
     1
    ],
    [
-    "retro mall",
+    "fight a",
     1
    ],
    [
-    "new candy",
+    "rhythm system",
     1
-   ],
+   ]
+  ],
+  "2026-S52": [
    [
-    "ragdoll wrestling",
-    1
-   ],
-   [
-    "votação f15",
-    1
-   ],
-   [
-    "nuevo laredo",
-    1
-   ],
-   [
-    "one shot",
-    1
-   ],
-   [
-    "yh",
+    "big wave",
     1
    ]
   ]
  },
- "jeux_tires": 252,
- "mis_a_jour_utc": "2026-12-22T23:33:00Z",
+ "jeux_tires": 287,
+ "mis_a_jour_utc": "2026-12-23T06:32:46Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
   "Action": {
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 13
+   "tires": 14
   },
   "Action / Battlegrounds & Fighting": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 12
+   "tires": 16
+  },
+  "Action / Music & Rhythm": {
+   "exemples_1000": [
+    "Rhythm System V3 (Testing Place)"
+   ],
+   "plus_de_100": 1,
+   "plus_de_1000": 1,
+   "tires": 1
   },
   "Adventure": {
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 5
+   "tires": 6
   },
   "Adventure / Exploration": {
    "exemples_1000": [],
@@ -369,13 +383,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 15
+   "tires": 16
   },
   "Entertainment": {
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 5
+   "tires": 6
   },
   "Entertainment / Music & Audio": {
    "exemples_1000": [],
@@ -397,7 +411,7 @@
   },
   "Obby & Platformer": {
    "exemples_1000": [],
-   "plus_de_100": 0,
+   "plus_de_100": 1,
    "plus_de_1000": 0,
    "tires": 3
   },
@@ -405,19 +419,19 @@
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 5
+   "tires": 6
   },
   "Obby & Platformer / Runner": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Obby & Platformer / Tower Obby": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Party & Casual": {
    "exemples_1000": [],
@@ -429,7 +443,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Party & Casual / Minigame": {
    "exemples_1000": [],
@@ -459,13 +473,19 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "RPG / Action RPG": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
    "tires": 4
+  },
+  "RPG / Open World & Survival RPG": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
   },
   "Roleplay & Avatar Sim": {
    "exemples_1000": [],
@@ -495,9 +515,15 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Shopping": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
+  "Shopping / Avatar Shopping": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
@@ -507,7 +533,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 26
+   "tires": 28
   },
   "Simulation / Idle": {
    "exemples_1000": [],
@@ -519,7 +545,7 @@
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 38
+   "tires": 41
   },
   "Simulation / Physics Sim": {
    "exemples_1000": [],
@@ -527,11 +553,17 @@
    "plus_de_1000": 0,
    "tires": 4
   },
+  "Simulation / Sandbox": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
   "Simulation / Tycoon": {
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 39
+   "tires": 45
   },
   "Simulation / Vehicle Sim": {
    "exemples_1000": [],
@@ -549,7 +581,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 4
+   "tires": 5
   },
   "Sports & Racing / Racing": {
    "exemples_1000": [],
@@ -561,13 +593,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 4
+   "tires": 7
   },
   "Strategy": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Strategy / Board & Card Games": {
    "exemples_1000": [],
@@ -591,7 +623,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "Survival / Escape": {
    "exemples_1000": [],
