@@ -344,7 +344,7 @@
   ]
  },
  "jeux_tires": 287,
- "mis_a_jour_utc": "2026-12-23T06:32:46Z",
+ "mis_a_jour_utc": "2026-12-23T14:20:48Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
   "Action": {
@@ -548,9 +548,11 @@
    "tires": 41
   },
   "Simulation / Physics Sim": {
-   "exemples_1000": [],
+   "exemples_1000": [
+    "Realistic Ragdoll Robots"
+   ],
    "plus_de_100": 1,
-   "plus_de_1000": 0,
+   "plus_de_1000": 1,
    "tires": 4
   },
   "Simulation / Sandbox": {
