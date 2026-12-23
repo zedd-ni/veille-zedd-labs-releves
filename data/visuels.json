@@ -130,6 +130,135 @@
    "place": 124216119978534,
    "saturation": 74
   },
+  "10066492989": {
+   "chaud": 18,
+   "contraste": 50,
+   "couleurs_principales": [
+    "bleu",
+    "rose",
+    "blanc",
+    "vert"
+   ],
+   "icone": {
+    "chaud": 6,
+    "contraste": 47,
+    "couleurs": [
+     {
+      "hex": "#1b309f",
+      "nom": "bleu",
+      "part": 23
+     },
+     {
+      "hex": "#fffff9",
+      "nom": "blanc",
+      "part": 21
+     },
+     {
+      "hex": "#91528f",
+      "nom": "rose",
+      "part": 20
+     },
+     {
+      "hex": "#759ae2",
+      "nom": "bleu",
+      "part": 16
+     },
+     {
+      "hex": "#f8dcd4",
+      "nom": "blanc",
+      "part": 11
+     },
+     {
+      "hex": "#9fd1f2",
+      "nom": "bleu",
+      "part": 9
+     }
+    ],
+    "luminosite": 81,
+    "saturation": 47
+   },
+   "image1": {
+    "chaud": 13,
+    "contraste": 51,
+    "couleurs": [
+     {
+      "hex": "#4ac06c",
+      "nom": "vert",
+      "part": 22
+     },
+     {
+      "hex": "#1e6e59",
+      "nom": "turquoise",
+      "part": 21
+     },
+     {
+      "hex": "#2f343b",
+      "nom": "bleu",
+      "part": 20
+     },
+     {
+      "hex": "#7e735d",
+      "nom": "marron",
+      "part": 15
+     },
+     {
+      "hex": "#aca78c",
+      "nom": "jaune",
+      "part": 12
+     },
+     {
+      "hex": "#bfeaab",
+      "nom": "vert",
+      "part": 10
+     }
+    ],
+    "luminosite": 61,
+    "saturation": 55
+   },
+   "image2": {
+    "chaud": 34,
+    "contraste": 53,
+    "couleurs": [
+     {
+      "hex": "#8d0039",
+      "nom": "rose",
+      "part": 20
+     },
+     {
+      "hex": "#12000f",
+      "nom": "noir",
+      "part": 18
+     },
+     {
+      "hex": "#497ebd",
+      "nom": "bleu",
+      "part": 17
+     },
+     {
+      "hex": "#2f0012",
+      "nom": "rose",
+      "part": 16
+     },
+     {
+      "hex": "#590022",
+      "nom": "rose",
+      "part": 15
+     },
+     {
+      "hex": "#56174a",
+      "nom": "rose",
+      "part": 14
+     }
+    ],
+    "luminosite": 42,
+    "saturation": 89
+   },
+   "luminosite": 61,
+   "maj": "2026-12-23",
+   "nom": "Eleons [🎉BETA]",
+   "place": 135338626509366,
+   "saturation": 64
+  },
   "10148749921": {
    "chaud": 17,
    "contraste": 54,
@@ -1548,51 +1677,51 @@
    "saturation": 43
   },
   "10701622575": {
-   "chaud": 42,
-   "contraste": 62,
+   "chaud": 50,
+   "contraste": 64,
    "couleurs_principales": [
     "noir",
     "rouge",
-    "marron",
+    "orange",
     "jaune"
    ],
    "icone": {
-    "chaud": 25,
-    "contraste": 56,
+    "chaud": 49,
+    "contraste": 62,
     "couleurs": [
      {
-      "hex": "#0d030a",
+      "hex": "#23041b",
       "nom": "noir",
-      "part": 30
+      "part": 24
      },
      {
-      "hex": "#3e0822",
+      "hex": "#580838",
       "nom": "rose",
-      "part": 17
+      "part": 20
      },
      {
-      "hex": "#603f3a",
+      "hex": "#d89176",
+      "nom": "orange",
+      "part": 16
+     },
+     {
+      "hex": "#a1434f",
       "nom": "rouge",
       "part": 16
      },
      {
-      "hex": "#4b2226",
-      "nom": "bordeaux",
-      "part": 13
+      "hex": "#f5dd9a",
+      "nom": "jaune",
+      "part": 12
      },
      {
-      "hex": "#f3f3f3",
-      "nom": "blanc",
-      "part": 13
-     },
-     {
-      "hex": "#7d735e",
-      "nom": "marron",
-      "part": 10
+      "hex": "#9d0d52",
+      "nom": "rose",
+      "part": 12
      }
     ],
-    "luminosite": 35,
-    "saturation": 58
+    "luminosite": 57,
+    "saturation": 74
    },
    "image1": {
     "chaud": 40,
@@ -1670,11 +1799,11 @@
     "luminosite": 57,
     "saturation": 55
    },
-   "luminosite": 48,
+   "luminosite": 55,
    "maj": "2026-12-23",
    "nom": "Steal an Anime Pack",
    "place": 133151378618377,
-   "saturation": 51
+   "saturation": 56
   },
   "10708913337": {
    "chaud": 21,
@@ -2281,6 +2410,135 @@
    "nom": "Would You Rather: Halloween Outfit Tower 🎃",
    "place": 135188440743933,
    "saturation": 73
+  },
+  "10753751277": {
+   "chaud": 38,
+   "contraste": 60,
+   "couleurs_principales": [
+    "jaune",
+    "bordeaux",
+    "turquoise",
+    "vert"
+   ],
+   "icone": {
+    "chaud": 26,
+    "contraste": 64,
+    "couleurs": [
+     {
+      "hex": "#45181e",
+      "nom": "bordeaux",
+      "part": 28
+     },
+     {
+      "hex": "#e1daa5",
+      "nom": "jaune",
+      "part": 17
+     },
+     {
+      "hex": "#6e7a8c",
+      "nom": "bleu",
+      "part": 15
+     },
+     {
+      "hex": "#71ed82",
+      "nom": "vert",
+      "part": 14
+     },
+     {
+      "hex": "#f4fbb3",
+      "nom": "vert",
+      "part": 13
+     },
+     {
+      "hex": "#37db7c",
+      "nom": "vert",
+      "part": 13
+     }
+    ],
+    "luminosite": 76,
+    "saturation": 65
+   },
+   "image1": {
+    "chaud": 56,
+    "contraste": 58,
+    "couleurs": [
+     {
+      "hex": "#49bad1",
+      "nom": "turquoise",
+      "part": 23
+     },
+     {
+      "hex": "#561925",
+      "nom": "bordeaux",
+      "part": 21
+     },
+     {
+      "hex": "#cd6525",
+      "nom": "orange",
+      "part": 16
+     },
+     {
+      "hex": "#fccd14",
+      "nom": "jaune",
+      "part": 15
+     },
+     {
+      "hex": "#fde629",
+      "nom": "jaune",
+      "part": 13
+     },
+     {
+      "hex": "#4e536c",
+      "nom": "bleu",
+      "part": 12
+     }
+    ],
+    "luminosite": 75,
+    "saturation": 79
+   },
+   "image2": {
+    "chaud": 33,
+    "contraste": 58,
+    "couleurs": [
+     {
+      "hex": "#3e2d47",
+      "nom": "violet",
+      "part": 24
+     },
+     {
+      "hex": "#59c9b7",
+      "nom": "turquoise",
+      "part": 21
+     },
+     {
+      "hex": "#f2e9ad",
+      "nom": "jaune",
+      "part": 17
+     },
+     {
+      "hex": "#edbb6d",
+      "nom": "orange",
+      "part": 15
+     },
+     {
+      "hex": "#cb7b85",
+      "nom": "rouge",
+      "part": 12
+     },
+     {
+      "hex": "#496d90",
+      "nom": "bleu",
+      "part": 11
+     }
+    ],
+    "luminosite": 74,
+    "saturation": 57
+   },
+   "luminosite": 75,
+   "maj": "2026-12-23",
+   "nom": "[😇] Steal From The Rich!",
+   "place": 120475074479690,
+   "saturation": 67
   },
   "10756011174": {
    "chaud": 56,
@@ -8183,6 +8441,135 @@
    "place": 138666683767450,
    "saturation": 29
   },
+  "10770485623": {
+   "chaud": 45,
+   "contraste": 50,
+   "couleurs_principales": [
+    "marron",
+    "noir",
+    "orange",
+    "rouge"
+   ],
+   "icone": {
+    "chaud": 53,
+    "contraste": 58,
+    "couleurs": [
+     {
+      "hex": "#282728",
+      "nom": "noir",
+      "part": 23
+     },
+     {
+      "hex": "#eeab8c",
+      "nom": "orange",
+      "part": 19
+     },
+     {
+      "hex": "#6d241b",
+      "nom": "rouge",
+      "part": 15
+     },
+     {
+      "hex": "#ad8268",
+      "nom": "orange",
+      "part": 15
+     },
+     {
+      "hex": "#81493e",
+      "nom": "rouge",
+      "part": 15
+     },
+     {
+      "hex": "#ebcdcd",
+      "nom": "blanc",
+      "part": 13
+     }
+    ],
+    "luminosite": 58,
+    "saturation": 46
+   },
+   "image1": {
+    "chaud": 33,
+    "contraste": 50,
+    "couleurs": [
+     {
+      "hex": "#172022",
+      "nom": "noir",
+      "part": 23
+     },
+     {
+      "hex": "#464645",
+      "nom": "gris",
+      "part": 21
+     },
+     {
+      "hex": "#2d2727",
+      "nom": "noir",
+      "part": 17
+     },
+     {
+      "hex": "#4f2a1b",
+      "nom": "marron",
+      "part": 14
+     },
+     {
+      "hex": "#d5b198",
+      "nom": "orange",
+      "part": 13
+     },
+     {
+      "hex": "#8d7163",
+      "nom": "marron",
+      "part": 12
+     }
+    ],
+    "luminosite": 37,
+    "saturation": 40
+   },
+   "image2": {
+    "chaud": 49,
+    "contraste": 43,
+    "couleurs": [
+     {
+      "hex": "#2f2621",
+      "nom": "marron",
+      "part": 21
+     },
+     {
+      "hex": "#684c40",
+      "nom": "marron",
+      "part": 19
+     },
+     {
+      "hex": "#483026",
+      "nom": "marron",
+      "part": 19
+     },
+     {
+      "hex": "#866859",
+      "nom": "marron",
+      "part": 15
+     },
+     {
+      "hex": "#6c3424",
+      "nom": "rouge",
+      "part": 14
+     },
+     {
+      "hex": "#d79e7d",
+      "nom": "orange",
+      "part": 12
+     }
+    ],
+    "luminosite": 41,
+    "saturation": 40
+   },
+   "luminosite": 45,
+   "maj": "2026-12-23",
+   "nom": "Anomalies During The Test",
+   "place": 79598072574330,
+   "saturation": 42
+  },
   "10770526777": {
    "chaud": 5,
    "contraste": 47,
@@ -12444,51 +12831,51 @@
    "saturation": 64
   },
   "10775691788": {
-   "chaud": 13,
-   "contraste": 57,
+   "chaud": 11,
+   "contraste": 53,
    "couleurs_principales": [
     "bleu",
-    "rose",
+    "turquoise",
     "violet",
-    "turquoise"
+    "vert"
    ],
    "icone": {
-    "chaud": 16,
-    "contraste": 55,
+    "chaud": 11,
+    "contraste": 44,
     "couleurs": [
      {
-      "hex": "#0aa3fc",
+      "hex": "#00265b",
       "nom": "bleu",
-      "part": 35
+      "part": 32
      },
      {
-      "hex": "#024ec1",
-      "nom": "bleu",
-      "part": 19
+      "hex": "#0e172d",
+      "nom": "noir",
+      "part": 16
      },
      {
-      "hex": "#64184d",
-      "nom": "rose",
-      "part": 14
-     },
-     {
-      "hex": "#c8eaa8",
+      "hex": "#51674f",
       "nom": "vert",
+      "part": 15
+     },
+     {
+      "hex": "#22495c",
+      "nom": "turquoise",
       "part": 12
      },
      {
-      "hex": "#87526e",
+      "hex": "#4c1f2e",
       "nom": "rose",
-      "part": 11
+      "part": 12
      },
      {
-      "hex": "#acad9b",
-      "nom": "gris",
-      "part": 9
+      "hex": "#e4e6e8",
+      "nom": "blanc",
+      "part": 12
      }
     ],
-    "luminosite": 81,
-    "saturation": 74
+    "luminosite": 42,
+    "saturation": 65
    },
    "image1": {
     "chaud": 12,
@@ -12566,11 +12953,11 @@
     "luminosite": 80,
     "saturation": 81
    },
-   "luminosite": 73,
+   "luminosite": 60,
    "maj": "2026-12-23",
    "nom": "Throw An Egg Into Space",
    "place": 128516664027669,
-   "saturation": 79
+   "saturation": 76
   },
   "10775705594": {
    "chaud": 10,
@@ -14981,6 +15368,133 @@
    "place": 86277251633288,
    "saturation": 46
   },
+  "10777935575": {
+   "chaud": 6,
+   "contraste": 58,
+   "couleurs_principales": [
+    "bleu",
+    "violet"
+   ],
+   "icone": {
+    "chaud": 4,
+    "contraste": 58,
+    "couleurs": [
+     {
+      "hex": "#452563",
+      "nom": "violet",
+      "part": 27
+     },
+     {
+      "hex": "#015bea",
+      "nom": "bleu",
+      "part": 24
+     },
+     {
+      "hex": "#022695",
+      "nom": "bleu",
+      "part": 16
+     },
+     {
+      "hex": "#cdd4d9",
+      "nom": "blanc",
+      "part": 15
+     },
+     {
+      "hex": "#635b90",
+      "nom": "bleu",
+      "part": 13
+     },
+     {
+      "hex": "#5591d0",
+      "nom": "bleu",
+      "part": 5
+     }
+    ],
+    "luminosite": 66,
+    "saturation": 65
+   },
+   "image1": {
+    "chaud": 8,
+    "contraste": 59,
+    "couleurs": [
+     {
+      "hex": "#0a294d",
+      "nom": "bleu",
+      "part": 22
+     },
+     {
+      "hex": "#2e3a46",
+      "nom": "bleu",
+      "part": 17
+     },
+     {
+      "hex": "#4d7dab",
+      "nom": "bleu",
+      "part": 16
+     },
+     {
+      "hex": "#6e4883",
+      "nom": "violet",
+      "part": 16
+     },
+     {
+      "hex": "#5fb8d1",
+      "nom": "turquoise",
+      "part": 15
+     },
+     {
+      "hex": "#d7ce94",
+      "nom": "jaune",
+      "part": 15
+     }
+    ],
+    "luminosite": 58,
+    "saturation": 58
+   },
+   "image2": {
+    "chaud": 6,
+    "contraste": 57,
+    "couleurs": [
+     {
+      "hex": "#172743",
+      "nom": "bleu",
+      "part": 27
+     },
+     {
+      "hex": "#51435f",
+      "nom": "violet",
+      "part": 24
+     },
+     {
+      "hex": "#8f7695",
+      "nom": "violet",
+      "part": 17
+     },
+     {
+      "hex": "#d7ccc3",
+      "nom": "gris",
+      "part": 13
+     },
+     {
+      "hex": "#3575bc",
+      "nom": "bleu",
+      "part": 13
+     },
+     {
+      "hex": "#739cc4",
+      "nom": "bleu",
+      "part": 6
+     }
+    ],
+    "luminosite": 55,
+    "saturation": 44
+   },
+   "luminosite": 60,
+   "maj": "2026-12-23",
+   "nom": "Drag Bike 201m Sunmori",
+   "place": 132231267843664,
+   "saturation": 56
+  },
   "10777975337": {
    "chaud": 46,
    "contraste": 44,
@@ -16746,6 +17260,135 @@
    "nom": "Be a Cheater [FPS]",
    "place": 87138572800156,
    "saturation": 36
+  },
+  "10779150520": {
+   "chaud": 45,
+   "contraste": 56,
+   "couleurs_principales": [
+    "orange",
+    "rouge",
+    "blanc",
+    "marron"
+   ],
+   "icone": {
+    "chaud": 72,
+    "contraste": 53,
+    "couleurs": [
+     {
+      "hex": "#e8b47a",
+      "nom": "orange",
+      "part": 22
+     },
+     {
+      "hex": "#5f3134",
+      "nom": "rouge",
+      "part": 22
+     },
+     {
+      "hex": "#d77e5f",
+      "nom": "orange",
+      "part": 18
+     },
+     {
+      "hex": "#f8d08d",
+      "nom": "orange",
+      "part": 17
+     },
+     {
+      "hex": "#f9e6be",
+      "nom": "jaune",
+      "part": 10
+     },
+     {
+      "hex": "#867261",
+      "nom": "marron",
+      "part": 10
+     }
+    ],
+    "luminosite": 75,
+    "saturation": 45
+   },
+   "image1": {
+    "chaud": 39,
+    "contraste": 58,
+    "couleurs": [
+     {
+      "hex": "#4c362d",
+      "nom": "marron",
+      "part": 23
+     },
+     {
+      "hex": "#ab855c",
+      "nom": "orange",
+      "part": 20
+     },
+     {
+      "hex": "#fdede4",
+      "nom": "blanc",
+      "part": 17
+     },
+     {
+      "hex": "#fdbb6f",
+      "nom": "orange",
+      "part": 16
+     },
+     {
+      "hex": "#ebccbb",
+      "nom": "orange",
+      "part": 13
+     },
+     {
+      "hex": "#7ab7b1",
+      "nom": "turquoise",
+      "part": 10
+     }
+    ],
+    "luminosite": 75,
+    "saturation": 45
+   },
+   "image2": {
+    "chaud": 24,
+    "contraste": 57,
+    "couleurs": [
+     {
+      "hex": "#43303f",
+      "nom": "rose",
+      "part": 22
+     },
+     {
+      "hex": "#5f6571",
+      "nom": "bleu",
+      "part": 20
+     },
+     {
+      "hex": "#fdebdd",
+      "nom": "blanc",
+      "part": 18
+     },
+     {
+      "hex": "#f9c9c1",
+      "nom": "rouge",
+      "part": 16
+     },
+     {
+      "hex": "#b0717b",
+      "nom": "rouge",
+      "part": 15
+     },
+     {
+      "hex": "#b9b393",
+      "nom": "jaune",
+      "part": 10
+     }
+    ],
+    "luminosite": 69,
+    "saturation": 35
+   },
+   "luminosite": 73,
+   "maj": "2026-12-23",
+   "nom": "Cat Tycoon",
+   "place": 91445154893711,
+   "saturation": 42
   },
   "10779226439": {
    "chaud": 24,
@@ -19257,38 +19900,38 @@
     "contraste": 58,
     "couleurs": [
      {
-      "hex": "#011016",
+      "hex": "#011118",
       "nom": "noir",
       "part": 21
      },
      {
-      "hex": "#071929",
+      "hex": "#091928",
       "nom": "noir",
       "part": 20
      },
      {
       "hex": "#3f4d5f",
       "nom": "bleu",
-      "part": 20
+      "part": 19
      },
      {
-      "hex": "#788692",
+      "hex": "#778591",
       "nom": "bleu",
       "part": 14
      },
      {
-      "hex": "#f7f8f8",
+      "hex": "#f7f7f8",
       "nom": "blanc",
       "part": 13
      },
      {
-      "hex": "#231b24",
+      "hex": "#251c24",
       "nom": "noir",
       "part": 12
      }
     ],
     "luminosite": 36,
-    "saturation": 49
+    "saturation": 50
    },
    "image1": {
     "chaud": 25,
@@ -19848,51 +20491,51 @@
    "saturation": 45
   },
   "10780237328": {
-   "chaud": 26,
-   "contraste": 60,
+   "chaud": 28,
+   "contraste": 61,
    "couleurs_principales": [
     "orange",
     "vert",
-    "bleu",
-    "marron"
+    "turquoise",
+    "noir"
    ],
    "icone": {
-    "chaud": 0,
-    "contraste": 59,
+    "chaud": 4,
+    "contraste": 62,
     "couleurs": [
      {
-      "hex": "#2f2f3d",
-      "nom": "bleu",
-      "part": 27
-     },
-     {
-      "hex": "#050302",
-      "nom": "noir",
+      "hex": "#174f3c",
+      "nom": "vert",
       "part": 26
      },
      {
-      "hex": "#251f39",
-      "nom": "bleu",
-      "part": 15
-     },
-     {
-      "hex": "#f5f6f6",
-      "nom": "blanc",
-      "part": 14
-     },
-     {
-      "hex": "#131418",
+      "hex": "#00100b",
       "nom": "noir",
-      "part": 14
+      "part": 21
      },
      {
-      "hex": "#475554",
+      "hex": "#03130e",
+      "nom": "noir",
+      "part": 19
+     },
+     {
+      "hex": "#87e8d9",
       "nom": "turquoise",
-      "part": 5
+      "part": 12
+     },
+     {
+      "hex": "#26140a",
+      "nom": "noir",
+      "part": 11
+     },
+     {
+      "hex": "#3c8174",
+      "nom": "turquoise",
+      "part": 11
      }
     ],
-    "luminosite": 28,
-    "saturation": 31
+    "luminosite": 32,
+    "saturation": 66
    },
    "image1": {
     "chaud": 8,
@@ -19970,11 +20613,11 @@
     "luminosite": 83,
     "saturation": 51
    },
-   "luminosite": 60,
+   "luminosite": 61,
    "maj": "2026-12-23",
    "nom": "[RELEASE] Reverse Tower Defense",
    "place": 97517793711454,
-   "saturation": 49
+   "saturation": 61
   },
   "10780246050": {
    "chaud": 31,
@@ -20492,13 +21135,13 @@
    "saturation": 45
   },
   "10780419410": {
-   "chaud": 27,
-   "contraste": 60,
+   "chaud": 12,
+   "contraste": 56,
    "couleurs_principales": [
     "vert",
     "bleu",
-    "bordeaux",
-    "orange"
+    "turquoise",
+    "gris"
    ],
    "icone": {
     "chaud": 14,
@@ -20577,48 +21220,48 @@
     "saturation": 64
    },
    "image2": {
-    "chaud": 49,
-    "contraste": 59,
+    "chaud": 4,
+    "contraste": 46,
     "couleurs": [
      {
-      "hex": "#591b23",
-      "nom": "bordeaux",
-      "part": 22
-     },
-     {
-      "hex": "#a06c30",
-      "nom": "orange",
-      "part": 22
-     },
-     {
-      "hex": "#f3b87e",
-      "nom": "orange",
-      "part": 15
-     },
-     {
-      "hex": "#8bb97c",
+      "hex": "#59d13f",
       "nom": "vert",
-      "part": 14
+      "part": 32
      },
      {
-      "hex": "#f9df7d",
-      "nom": "jaune",
-      "part": 14
+      "hex": "#2f88b0",
+      "nom": "turquoise",
+      "part": 25
      },
      {
-      "hex": "#2967ab",
+      "hex": "#a3d1a1",
+      "nom": "vert",
+      "part": 16
+     },
+     {
+      "hex": "#204b9c",
       "nom": "bleu",
-      "part": 13
+      "part": 14
+     },
+     {
+      "hex": "#2eb2ab",
+      "nom": "turquoise",
+      "part": 11
+     },
+     {
+      "hex": "#aaee7b",
+      "nom": "vert",
+      "part": 1
      }
     ],
-    "luminosite": 72,
-    "saturation": 62
+    "luminosite": 82,
+    "saturation": 75
    },
-   "luminosite": 73,
+   "luminosite": 76,
    "maj": "2026-12-23",
    "nom": "Snipe For Anime",
    "place": 119411665146303,
-   "saturation": 63
+   "saturation": 67
   },
   "10780452135": {
    "chaud": 12,
@@ -21355,8 +21998,8 @@
    "saturation": 54
   },
   "10780711325": {
-   "chaud": 8,
-   "contraste": 59,
+   "chaud": 9,
+   "contraste": 61,
    "couleurs_principales": [
     "bleu",
     "gris",
@@ -21439,48 +22082,48 @@
     "saturation": 48
    },
    "image2": {
-    "chaud": 5,
-    "contraste": 54,
+    "chaud": 8,
+    "contraste": 59,
     "couleurs": [
      {
-      "hex": "#9c99aa",
+      "hex": "#828286",
       "nom": "gris",
-      "part": 30
+      "part": 23
      },
      {
-      "hex": "#4e3c43",
-      "nom": "rose",
+      "hex": "#1c2023",
+      "nom": "noir",
       "part": 22
      },
      {
-      "hex": "#f3eef6",
-      "nom": "blanc",
+      "hex": "#6d6a69",
+      "nom": "gris",
+      "part": 17
+     },
+     {
+      "hex": "#4faef5",
+      "nom": "bleu",
       "part": 15
      },
      {
-      "hex": "#8cb7e5",
-      "nom": "bleu",
+      "hex": "#524d4a",
+      "nom": "gris",
       "part": 14
      },
      {
-      "hex": "#cbc9d8",
-      "nom": "gris",
-      "part": 10
-     },
-     {
-      "hex": "#668fc7",
-      "nom": "bleu",
+      "hex": "#cabe92",
+      "nom": "jaune",
       "part": 10
      }
     ],
-    "luminosite": 72,
-    "saturation": 24
+    "luminosite": 51,
+    "saturation": 28
    },
-   "luminosite": 65,
+   "luminosite": 58,
    "maj": "2026-12-23",
    "nom": "Bike Engine",
    "place": 127201779012941,
-   "saturation": 36
+   "saturation": 37
   },
   "10780718533": {
    "chaud": 67,
@@ -22437,6 +23080,133 @@
    "place": 100292535792154,
    "saturation": 24
   },
+  "10781131971": {
+   "chaud": 12,
+   "contraste": 51,
+   "couleurs_principales": [
+    "bleu",
+    "gris"
+   ],
+   "icone": {
+    "chaud": 18,
+    "contraste": 63,
+    "couleurs": [
+     {
+      "hex": "#101531",
+      "nom": "bleu",
+      "part": 23
+     },
+     {
+      "hex": "#2b3260",
+      "nom": "bleu",
+      "part": 20
+     },
+     {
+      "hex": "#2da1ec",
+      "nom": "bleu",
+      "part": 19
+     },
+     {
+      "hex": "#4566ad",
+      "nom": "bleu",
+      "part": 15
+     },
+     {
+      "hex": "#dedb74",
+      "nom": "jaune",
+      "part": 12
+     },
+     {
+      "hex": "#922b3e",
+      "nom": "rouge",
+      "part": 11
+     }
+    ],
+    "luminosite": 59,
+    "saturation": 65
+   },
+   "image1": {
+    "chaud": 16,
+    "contraste": 42,
+    "couleurs": [
+     {
+      "hex": "#0367df",
+      "nom": "bleu",
+      "part": 25
+     },
+     {
+      "hex": "#51315e",
+      "nom": "violet",
+      "part": 21
+     },
+     {
+      "hex": "#e7f4e3",
+      "nom": "blanc",
+      "part": 16
+     },
+     {
+      "hex": "#ccccb1",
+      "nom": "gris",
+      "part": 15
+     },
+     {
+      "hex": "#68b2d1",
+      "nom": "turquoise",
+      "part": 14
+     },
+     {
+      "hex": "#4d70b0",
+      "nom": "bleu",
+      "part": 9
+     }
+    ],
+    "luminosite": 79,
+    "saturation": 57
+   },
+   "image2": {
+    "chaud": 3,
+    "contraste": 48,
+    "couleurs": [
+     {
+      "hex": "#617a9d",
+      "nom": "bleu",
+      "part": 22
+     },
+     {
+      "hex": "#1c8fed",
+      "nom": "bleu",
+      "part": 21
+     },
+     {
+      "hex": "#3c496c",
+      "nom": "bleu",
+      "part": 19
+     },
+     {
+      "hex": "#939aa8",
+      "nom": "gris",
+      "part": 16
+     },
+     {
+      "hex": "#42adee",
+      "nom": "bleu",
+      "part": 12
+     },
+     {
+      "hex": "#b7cdce",
+      "nom": "gris",
+      "part": 11
+     }
+    ],
+    "luminosite": 72,
+    "saturation": 48
+   },
+   "luminosite": 70,
+   "maj": "2026-12-23",
+   "nom": "+1 Animal Rampage",
+   "place": 91379343125946,
+   "saturation": 57
+  },
   "10781158005": {
    "chaud": 2,
    "contraste": 44,
@@ -22573,44 +23343,6 @@
     "saturation": 41
    },
    "image1": {
-    "chaud": 29,
-    "contraste": 49,
-    "couleurs": [
-     {
-      "hex": "#060000",
-      "nom": "noir",
-      "part": 23
-     },
-     {
-      "hex": "#350a04",
-      "nom": "bordeaux",
-      "part": 21
-     },
-     {
-      "hex": "#8e4a1f",
-      "nom": "marron",
-      "part": 16
-     },
-     {
-      "hex": "#040000",
-      "nom": "noir",
-      "part": 15
-     },
-     {
-      "hex": "#000000",
-      "nom": "noir",
-      "part": 14
-     },
-     {
-      "hex": "#0c0000",
-      "nom": "noir",
-      "part": 10
-     }
-    ],
-    "luminosite": 18,
-    "saturation": 82
-   },
-   "image2": {
     "chaud": 22,
     "contraste": 40,
     "couleurs": [
@@ -22648,6 +23380,44 @@
     "luminosite": 25,
     "saturation": 56
    },
+   "image2": {
+    "chaud": 29,
+    "contraste": 49,
+    "couleurs": [
+     {
+      "hex": "#060000",
+      "nom": "noir",
+      "part": 23
+     },
+     {
+      "hex": "#350a04",
+      "nom": "bordeaux",
+      "part": 21
+     },
+     {
+      "hex": "#8e4a1f",
+      "nom": "marron",
+      "part": 16
+     },
+     {
+      "hex": "#040000",
+      "nom": "noir",
+      "part": 15
+     },
+     {
+      "hex": "#000000",
+      "nom": "noir",
+      "part": 14
+     },
+     {
+      "hex": "#0c0000",
+      "nom": "noir",
+      "part": 10
+     }
+    ],
+    "luminosite": 18,
+    "saturation": 82
+   },
    "luminosite": 32,
    "maj": "2026-12-23",
    "nom": "Siren: INVASION",
@@ -22659,8 +23429,8 @@
    "contraste": 53,
    "couleurs_principales": [
     "noir",
-    "marron",
     "bleu",
+    "marron",
     "orange"
    ],
    "icone": {
@@ -22670,30 +23440,30 @@
      {
       "hex": "#14161b",
       "nom": "noir",
-      "part": 23
+      "part": 26
      },
      {
-      "hex": "#4c525c",
+      "hex": "#2a2e35",
       "nom": "bleu",
-      "part": 18
+      "part": 21
      },
      {
-      "hex": "#31353d",
+      "hex": "#40454e",
       "nom": "bleu",
-      "part": 18
+      "part": 16
      },
      {
-      "hex": "#78808c",
+      "hex": "#777f8b",
       "nom": "gris",
-      "part": 17
+      "part": 15
      },
      {
-      "hex": "#23272d",
-      "nom": "noir",
-      "part": 14
+      "hex": "#575d68",
+      "nom": "bleu",
+      "part": 12
      },
      {
-      "hex": "#d6d9dd",
+      "hex": "#d5d8dd",
       "nom": "blanc",
       "part": 10
      }
@@ -22964,8 +23734,8 @@
    "saturation": 24
   },
   "10781798986": {
-   "chaud": 26,
-   "contraste": 57,
+   "chaud": 24,
+   "contraste": 55,
    "couleurs_principales": [
     "vert",
     "rose",
@@ -22973,42 +23743,42 @@
     "violet"
    ],
    "icone": {
-    "chaud": 22,
-    "contraste": 56,
+    "chaud": 16,
+    "contraste": 52,
     "couleurs": [
      {
-      "hex": "#d5417a",
-      "nom": "rose",
-      "part": 25
-     },
-     {
-      "hex": "#81f60c",
+      "hex": "#45612e",
       "nom": "vert",
-      "part": 24
+      "part": 26
      },
      {
-      "hex": "#2f3059",
-      "nom": "bleu",
+      "hex": "#2a1326",
+      "nom": "noir",
       "part": 22
      },
      {
-      "hex": "#d3ac87",
-      "nom": "orange",
+      "hex": "#5f3622",
+      "nom": "marron",
+      "part": 17
+     },
+     {
+      "hex": "#fdfdfd",
+      "nom": "blanc",
       "part": 15
      },
      {
-      "hex": "#39b091",
-      "nom": "turquoise",
-      "part": 12
+      "hex": "#1e3746",
+      "nom": "bleu",
+      "part": 11
      },
      {
-      "hex": "#b8f85c",
+      "hex": "#7b8966",
       "nom": "vert",
-      "part": 2
+      "part": 9
      }
     ],
-    "luminosite": 78,
-    "saturation": 75
+    "luminosite": 43,
+    "saturation": 52
    },
    "image1": {
     "chaud": 27,
@@ -23086,11 +23856,11 @@
     "luminosite": 75,
     "saturation": 69
    },
-   "luminosite": 75,
+   "luminosite": 64,
    "maj": "2026-12-23",
    "nom": "Knife For Animals",
    "place": 103535523451445,
-   "saturation": 73
+   "saturation": 66
   },
   "10781882949": {
    "chaud": 40,
@@ -23824,6 +24594,134 @@
    "nom": "Grow A Concert",
    "place": 88980472967773,
    "saturation": 55
+  },
+  "10782099613": {
+   "chaud": 60,
+   "contraste": 39,
+   "couleurs_principales": [
+    "marron",
+    "noir",
+    "orange"
+   ],
+   "icone": {
+    "chaud": 46,
+    "contraste": 38,
+    "couleurs": [
+     {
+      "hex": "#3c362b",
+      "nom": "marron",
+      "part": 25
+     },
+     {
+      "hex": "#1d1c1b",
+      "nom": "noir",
+      "part": 22
+     },
+     {
+      "hex": "#6f5f48",
+      "nom": "marron",
+      "part": 15
+     },
+     {
+      "hex": "#4a453d",
+      "nom": "marron",
+      "part": 13
+     },
+     {
+      "hex": "#5e4e35",
+      "nom": "marron",
+      "part": 13
+     },
+     {
+      "hex": "#ad9269",
+      "nom": "orange",
+      "part": 11
+     }
+    ],
+    "luminosite": 33,
+    "saturation": 35
+   },
+   "image1": {
+    "chaud": 65,
+    "contraste": 41,
+    "couleurs": [
+     {
+      "hex": "#442f1b",
+      "nom": "marron",
+      "part": 25
+     },
+     {
+      "hex": "#1c181a",
+      "nom": "noir",
+      "part": 22
+     },
+     {
+      "hex": "#573f1d",
+      "nom": "marron",
+      "part": 19
+     },
+     {
+      "hex": "#715332",
+      "nom": "marron",
+      "part": 12
+     },
+     {
+      "hex": "#ba8f63",
+      "nom": "orange",
+      "part": 12
+     },
+     {
+      "hex": "#483b25",
+      "nom": "marron",
+      "part": 10
+     }
+    ],
+    "luminosite": 34,
+    "saturation": 55
+   },
+   "image2": {
+    "chaud": 70,
+    "contraste": 38,
+    "couleurs": [
+     {
+      "hex": "#382612",
+      "nom": "marron",
+      "part": 24
+     },
+     {
+      "hex": "#52381c",
+      "nom": "marron",
+      "part": 19
+     },
+     {
+      "hex": "#241b15",
+      "nom": "noir",
+      "part": 19
+     },
+     {
+      "hex": "#7a5329",
+      "nom": "marron",
+      "part": 16
+     },
+     {
+      "hex": "#492810",
+      "nom": "marron",
+      "part": 12
+     },
+     {
+      "hex": "#b58855",
+      "nom": "orange",
+      "part": 10
+     }
+    ],
+    "luminosite": 34,
+    "saturation": 67
+   },
+   "luminosite": 34,
+   "maj": "2026-12-23",
+   "nom": "HANG OR FALL",
+   "place": 122758666247525,
+   "saturation": 52
   },
   "10782308261": {
    "chaud": 10,
@@ -25678,6 +26576,135 @@
    "nom": "Extreme Flight Physics",
    "place": 101104995825655,
    "saturation": 31
+  },
+  "10782541548": {
+   "chaud": 40,
+   "contraste": 45,
+   "couleurs_principales": [
+    "bleu",
+    "orange",
+    "marron",
+    "vert"
+   ],
+   "icone": {
+    "chaud": 80,
+    "contraste": 60,
+    "couleurs": [
+     {
+      "hex": "#f8c181",
+      "nom": "orange",
+      "part": 28
+     },
+     {
+      "hex": "#4c3010",
+      "nom": "marron",
+      "part": 24
+     },
+     {
+      "hex": "#facc8f",
+      "nom": "orange",
+      "part": 18
+     },
+     {
+      "hex": "#876038",
+      "nom": "marron",
+      "part": 13
+     },
+     {
+      "hex": "#f8e5c6",
+      "nom": "orange",
+      "part": 9
+     },
+     {
+      "hex": "#e2af7a",
+      "nom": "orange",
+      "part": 8
+     }
+    ],
+    "luminosite": 74,
+    "saturation": 51
+   },
+   "image1": {
+    "chaud": 32,
+    "contraste": 41,
+    "couleurs": [
+     {
+      "hex": "#5e3e20",
+      "nom": "marron",
+      "part": 24
+     },
+     {
+      "hex": "#9d987c",
+      "nom": "jaune",
+      "part": 19
+     },
+     {
+      "hex": "#77cc95",
+      "nom": "vert",
+      "part": 17
+     },
+     {
+      "hex": "#6ac58b",
+      "nom": "vert",
+      "part": 14
+     },
+     {
+      "hex": "#cae3ca",
+      "nom": "blanc",
+      "part": 13
+     },
+     {
+      "hex": "#91d7a4",
+      "nom": "vert",
+      "part": 13
+     }
+    ],
+    "luminosite": 68,
+    "saturation": 41
+   },
+   "image2": {
+    "chaud": 8,
+    "contraste": 33,
+    "couleurs": [
+     {
+      "hex": "#79b3f1",
+      "nom": "bleu",
+      "part": 26
+     },
+     {
+      "hex": "#94cafb",
+      "nom": "bleu",
+      "part": 21
+     },
+     {
+      "hex": "#7d7f8e",
+      "nom": "gris",
+      "part": 18
+     },
+     {
+      "hex": "#83bffa",
+      "nom": "bleu",
+      "part": 14
+     },
+     {
+      "hex": "#d2e2ef",
+      "nom": "blanc",
+      "part": 11
+     },
+     {
+      "hex": "#b6cfe1",
+      "nom": "bleu",
+      "part": 10
+     }
+    ],
+    "luminosite": 89,
+    "saturation": 38
+   },
+   "luminosite": 77,
+   "maj": "2026-12-23",
+   "nom": "Build a Book Nook",
+   "place": 82116014037463,
+   "saturation": 43
   },
   "10782555916": {
    "chaud": 86,
@@ -28332,6 +29359,97 @@
    "place": 140318760063673,
    "saturation": 51
   },
+  "10785073202": {
+   "chaud": 30,
+   "contraste": 48,
+   "couleurs_principales": [
+    "bleu",
+    "orange",
+    "rose",
+    "marron"
+   ],
+   "icone": {
+    "chaud": 24,
+    "contraste": 48,
+    "couleurs": [
+     {
+      "hex": "#542d44",
+      "nom": "rose",
+      "part": 23
+     },
+     {
+      "hex": "#59a1dc",
+      "nom": "bleu",
+      "part": 20
+     },
+     {
+      "hex": "#d7b19e",
+      "nom": "orange",
+      "part": 16
+     },
+     {
+      "hex": "#e1e4ef",
+      "nom": "blanc",
+      "part": 16
+     },
+     {
+      "hex": "#5b769c",
+      "nom": "bleu",
+      "part": 14
+     },
+     {
+      "hex": "#4fdbf6",
+      "nom": "turquoise",
+      "part": 10
+     }
+    ],
+    "luminosite": 77,
+    "saturation": 57
+   },
+   "image1": {
+    "chaud": 35,
+    "contraste": 49,
+    "couleurs": [
+     {
+      "hex": "#52aee5",
+      "nom": "bleu",
+      "part": 24
+     },
+     {
+      "hex": "#303552",
+      "nom": "bleu",
+      "part": 18
+     },
+     {
+      "hex": "#2966a9",
+      "nom": "bleu",
+      "part": 17
+     },
+     {
+      "hex": "#946857",
+      "nom": "marron",
+      "part": 17
+     },
+     {
+      "hex": "#cf9e7a",
+      "nom": "orange",
+      "part": 15
+     },
+     {
+      "hex": "#e3dba6",
+      "nom": "jaune",
+      "part": 10
+     }
+    ],
+    "luminosite": 71,
+    "saturation": 56
+   },
+   "luminosite": 74,
+   "maj": "2026-12-23",
+   "nom": "FRAMEBREAK Chapter 2 [SEASON 2]",
+   "place": 134088739922674,
+   "saturation": 56
+  },
   "10785307390": {
    "chaud": 51,
    "contraste": 50,
@@ -29025,6 +30143,354 @@
    "place": 84245143798169,
    "saturation": 24
   },
+  "10787400693": {
+   "chaud": 28,
+   "contraste": 59,
+   "couleurs_principales": [
+    "blanc",
+    "rose",
+    "orange",
+    "jaune"
+   ],
+   "icone": {
+    "chaud": 15,
+    "contraste": 68,
+    "couleurs": [
+     {
+      "hex": "#27222c",
+      "nom": "noir",
+      "part": 26
+     },
+     {
+      "hex": "#fbfbfb",
+      "nom": "blanc",
+      "part": 24
+     },
+     {
+      "hex": "#fefefe",
+      "nom": "blanc",
+      "part": 17
+     },
+     {
+      "hex": "#e43096",
+      "nom": "rose",
+      "part": 15
+     },
+     {
+      "hex": "#d30e59",
+      "nom": "rose",
+      "part": 12
+     },
+     {
+      "hex": "#dddbd9",
+      "nom": "blanc",
+      "part": 8
+     }
+    ],
+    "luminosite": 73,
+    "saturation": 32
+   },
+   "image1": {
+    "chaud": 16,
+    "contraste": 58,
+    "couleurs": [
+     {
+      "hex": "#fefefe",
+      "nom": "blanc",
+      "part": 28
+     },
+     {
+      "hex": "#741e4c",
+      "nom": "rose",
+      "part": 20
+     },
+     {
+      "hex": "#fc2dc8",
+      "nom": "rose",
+      "part": 18
+     },
+     {
+      "hex": "#d0c089",
+      "nom": "jaune",
+      "part": 18
+     },
+     {
+      "hex": "#fa1bbb",
+      "nom": "rose",
+      "part": 14
+     },
+     {
+      "hex": "#fdfcb4",
+      "nom": "jaune",
+      "part": 2
+     }
+    ],
+    "luminosite": 82,
+    "saturation": 50
+   },
+   "image2": {
+    "chaud": 52,
+    "contraste": 52,
+    "couleurs": [
+     {
+      "hex": "#fefefe",
+      "nom": "blanc",
+      "part": 35
+     },
+     {
+      "hex": "#fab249",
+      "nom": "orange",
+      "part": 26
+     },
+     {
+      "hex": "#982452",
+      "nom": "rose",
+      "part": 22
+     },
+     {
+      "hex": "#b7916b",
+      "nom": "orange",
+      "part": 10
+     },
+     {
+      "hex": "#fee887",
+      "nom": "jaune",
+      "part": 3
+     },
+     {
+      "hex": "#f9e68d",
+      "nom": "jaune",
+      "part": 3
+     }
+    ],
+    "luminosite": 87,
+    "saturation": 46
+   },
+   "luminosite": 81,
+   "maj": "2026-12-23",
+   "nom": "How Bestie Are We? [1-2 Players]",
+   "place": 128093078533545,
+   "saturation": 43
+  },
+  "10787462943": {
+   "chaud": 5,
+   "contraste": 59,
+   "couleurs_principales": [
+    "bleu",
+    "gris",
+    "turquoise",
+    "blanc"
+   ],
+   "icone": {
+    "chaud": 1,
+    "contraste": 63,
+    "couleurs": [
+     {
+      "hex": "#232c3b",
+      "nom": "bleu",
+      "part": 22
+     },
+     {
+      "hex": "#818c9b",
+      "nom": "bleu",
+      "part": 18
+     },
+     {
+      "hex": "#1582e9",
+      "nom": "bleu",
+      "part": 17
+     },
+     {
+      "hex": "#5fc1e3",
+      "nom": "turquoise",
+      "part": 15
+     },
+     {
+      "hex": "#dbe8f7",
+      "nom": "blanc",
+      "part": 14
+     },
+     {
+      "hex": "#b3bace",
+      "nom": "gris",
+      "part": 14
+     }
+    ],
+    "luminosite": 71,
+    "saturation": 39
+   },
+   "image1": {
+    "chaud": 1,
+    "contraste": 63,
+    "couleurs": [
+     {
+      "hex": "#24232f",
+      "nom": "bleu",
+      "part": 25
+     },
+     {
+      "hex": "#56bfe7",
+      "nom": "turquoise",
+      "part": 21
+     },
+     {
+      "hex": "#808696",
+      "nom": "gris",
+      "part": 19
+     },
+     {
+      "hex": "#d8e5f6",
+      "nom": "blanc",
+      "part": 14
+     },
+     {
+      "hex": "#acb1c3",
+      "nom": "gris",
+      "part": 13
+     },
+     {
+      "hex": "#3278af",
+      "nom": "bleu",
+      "part": 9
+     }
+    ],
+    "luminosite": 66,
+    "saturation": 36
+   },
+   "image2": {
+    "chaud": 12,
+    "contraste": 51,
+    "couleurs": [
+     {
+      "hex": "#4b474d",
+      "nom": "gris",
+      "part": 23
+     },
+     {
+      "hex": "#dcbcb0",
+      "nom": "orange",
+      "part": 21
+     },
+     {
+      "hex": "#7386a2",
+      "nom": "bleu",
+      "part": 19
+     },
+     {
+      "hex": "#7da3c7",
+      "nom": "bleu",
+      "part": 15
+     },
+     {
+      "hex": "#f1e8de",
+      "nom": "blanc",
+      "part": 13
+     },
+     {
+      "hex": "#8fbfd4",
+      "nom": "turquoise",
+      "part": 9
+     }
+    ],
+    "luminosite": 72,
+    "saturation": 33
+   },
+   "luminosite": 70,
+   "maj": "2026-12-23",
+   "nom": "Realistic Ragdoll City",
+   "place": 97979319402732,
+   "saturation": 36
+  },
+  "10787536822": {
+   "chaud": 22,
+   "contraste": 49,
+   "couleurs_principales": [
+    "turquoise",
+    "rouge",
+    "blanc"
+   ],
+   "icone": {
+    "chaud": 22,
+    "contraste": 52,
+    "couleurs": [
+     {
+      "hex": "#5b322b",
+      "nom": "rouge",
+      "part": 26
+     },
+     {
+      "hex": "#23d0cf",
+      "nom": "turquoise",
+      "part": 24
+     },
+     {
+      "hex": "#f9f0e2",
+      "nom": "blanc",
+      "part": 16
+     },
+     {
+      "hex": "#60838c",
+      "nom": "turquoise",
+      "part": 13
+     },
+     {
+      "hex": "#e18d93",
+      "nom": "rouge",
+      "part": 11
+     },
+     {
+      "hex": "#9ae3d6",
+      "nom": "turquoise",
+      "part": 9
+     }
+    ],
+    "luminosite": 79,
+    "saturation": 60
+   },
+   "image1": {
+    "chaud": 21,
+    "contraste": 46,
+    "couleurs": [
+     {
+      "hex": "#1bcdfd",
+      "nom": "turquoise",
+      "part": 27
+     },
+     {
+      "hex": "#713c30",
+      "nom": "rouge",
+      "part": 27
+     },
+     {
+      "hex": "#faf3e1",
+      "nom": "blanc",
+      "part": 22
+     },
+     {
+      "hex": "#a9e7e1",
+      "nom": "turquoise",
+      "part": 10
+     },
+     {
+      "hex": "#4dd9a0",
+      "nom": "vert",
+      "part": 7
+     },
+     {
+      "hex": "#8ca2c3",
+      "nom": "bleu",
+      "part": 7
+     }
+    ],
+    "luminosite": 84,
+    "saturation": 60
+   },
+   "luminosite": 82,
+   "maj": "2026-12-23",
+   "nom": "صيد الكلمات 🇸🇦",
+   "place": 131621406815296,
+   "saturation": 60
+  },
   "10787551808": {
    "chaud": 19,
    "contraste": 24,
@@ -29245,6 +30711,97 @@
    "place": 82485685735585,
    "saturation": 74
   },
+  "10787554063": {
+   "chaud": 20,
+   "contraste": 50,
+   "couleurs_principales": [
+    "bleu",
+    "violet",
+    "jaune",
+    "noir"
+   ],
+   "icone": {
+    "chaud": 30,
+    "contraste": 41,
+    "couleurs": [
+     {
+      "hex": "#61b5f7",
+      "nom": "bleu",
+      "part": 39
+     },
+     {
+      "hex": "#f0cb4e",
+      "nom": "jaune",
+      "part": 25
+     },
+     {
+      "hex": "#655e7f",
+      "nom": "bleu",
+      "part": 15
+     },
+     {
+      "hex": "#fcf7ae",
+      "nom": "jaune",
+      "part": 11
+     },
+     {
+      "hex": "#9fc4d5",
+      "nom": "turquoise",
+      "part": 6
+     },
+     {
+      "hex": "#6e9fc0",
+      "nom": "bleu",
+      "part": 4
+     }
+    ],
+    "luminosite": 87,
+    "saturation": 56
+   },
+   "image1": {
+    "chaud": 11,
+    "contraste": 59,
+    "couleurs": [
+     {
+      "hex": "#110b20",
+      "nom": "noir",
+      "part": 24
+     },
+     {
+      "hex": "#491d75",
+      "nom": "violet",
+      "part": 21
+     },
+     {
+      "hex": "#633685",
+      "nom": "violet",
+      "part": 17
+     },
+     {
+      "hex": "#9547a3",
+      "nom": "rose",
+      "part": 14
+     },
+     {
+      "hex": "#c1d9a0",
+      "nom": "vert",
+      "part": 13
+     },
+     {
+      "hex": "#b07f9c",
+      "nom": "rose",
+      "part": 10
+     }
+    ],
+    "luminosite": 53,
+    "saturation": 61
+   },
+   "luminosite": 70,
+   "maj": "2026-12-23",
+   "nom": "Harpoon a Car",
+   "place": 120676802659325,
+   "saturation": 58
+  },
   "10787667405": {
    "chaud": 6,
    "contraste": 50,
@@ -29334,6 +30891,923 @@
    "place": 132335197074703,
    "saturation": 50
   },
+  "10787759280": {
+   "chaud": 31,
+   "contraste": 49,
+   "couleurs_principales": [
+    "rouge",
+    "bleu",
+    "turquoise",
+    "rose"
+   ],
+   "icone": {
+    "chaud": 47,
+    "contraste": 49,
+    "couleurs": [
+     {
+      "hex": "#34285f",
+      "nom": "bleu",
+      "part": 22
+     },
+     {
+      "hex": "#fbb59d",
+      "nom": "orange",
+      "part": 19
+     },
+     {
+      "hex": "#ae65a1",
+      "nom": "rose",
+      "part": 18
+     },
+     {
+      "hex": "#851f2d",
+      "nom": "rouge",
+      "part": 18
+     },
+     {
+      "hex": "#d31c39",
+      "nom": "rouge",
+      "part": 15
+     },
+     {
+      "hex": "#b6a7b7",
+      "nom": "gris",
+      "part": 9
+     }
+    ],
+    "luminosite": 72,
+    "saturation": 66
+   },
+   "image1": {
+    "chaud": 30,
+    "contraste": 50,
+    "couleurs": [
+     {
+      "hex": "#282b66",
+      "nom": "bleu",
+      "part": 24
+     },
+     {
+      "hex": "#fbc1be",
+      "nom": "rouge",
+      "part": 19
+     },
+     {
+      "hex": "#a771a8",
+      "nom": "rose",
+      "part": 19
+     },
+     {
+      "hex": "#be2746",
+      "nom": "rouge",
+      "part": 16
+     },
+     {
+      "hex": "#6c2f5f",
+      "nom": "rose",
+      "part": 12
+     },
+     {
+      "hex": "#b0aece",
+      "nom": "bleu",
+      "part": 10
+     }
+    ],
+    "luminosite": 70,
+    "saturation": 57
+   },
+   "image2": {
+    "chaud": 17,
+    "contraste": 47,
+    "couleurs": [
+     {
+      "hex": "#103e51",
+      "nom": "turquoise",
+      "part": 23
+     },
+     {
+      "hex": "#426982",
+      "nom": "bleu",
+      "part": 20
+     },
+     {
+      "hex": "#5eb5b7",
+      "nom": "turquoise",
+      "part": 18
+     },
+     {
+      "hex": "#568993",
+      "nom": "turquoise",
+      "part": 15
+     },
+     {
+      "hex": "#bfca73",
+      "nom": "vert",
+      "part": 12
+     },
+     {
+      "hex": "#653338",
+      "nom": "rouge",
+      "part": 11
+     }
+    ],
+    "luminosite": 60,
+    "saturation": 66
+   },
+   "luminosite": 67,
+   "maj": "2026-12-23",
+   "nom": "Ragebait Tower",
+   "place": 100664774810116,
+   "saturation": 63
+  },
+  "10787771163": {
+   "chaud": 43,
+   "contraste": 46,
+   "couleurs_principales": [
+    "vert",
+    "turquoise",
+    "orange",
+    "marron"
+   ],
+   "icone": {
+    "chaud": 42,
+    "contraste": 46,
+    "couleurs": [
+     {
+      "hex": "#4ada75",
+      "nom": "vert",
+      "part": 20
+     },
+     {
+      "hex": "#71452d",
+      "nom": "marron",
+      "part": 19
+     },
+     {
+      "hex": "#10a376",
+      "nom": "turquoise",
+      "part": 18
+     },
+     {
+      "hex": "#dea652",
+      "nom": "orange",
+      "part": 17
+     },
+     {
+      "hex": "#bee8c3",
+      "nom": "vert",
+      "part": 17
+     },
+     {
+      "hex": "#fdd985",
+      "nom": "jaune",
+      "part": 10
+     }
+    ],
+    "luminosite": 80,
+    "saturation": 67
+   },
+   "image1": {
+    "chaud": 30,
+    "contraste": 45,
+    "couleurs": [
+     {
+      "hex": "#25d8dd",
+      "nom": "turquoise",
+      "part": 24
+     },
+     {
+      "hex": "#76385d",
+      "nom": "rose",
+      "part": 24
+     },
+     {
+      "hex": "#91ea5f",
+      "nom": "vert",
+      "part": 21
+     },
+     {
+      "hex": "#e9e388",
+      "nom": "jaune",
+      "part": 19
+     },
+     {
+      "hex": "#78a67a",
+      "nom": "vert",
+      "part": 10
+     },
+     {
+      "hex": "#6cdb89",
+      "nom": "vert",
+      "part": 3
+     }
+    ],
+    "luminosite": 82,
+    "saturation": 70
+   },
+   "image2": {
+    "chaud": 56,
+    "contraste": 48,
+    "couleurs": [
+     {
+      "hex": "#674127",
+      "nom": "marron",
+      "part": 26
+     },
+     {
+      "hex": "#d0944b",
+      "nom": "orange",
+      "part": 20
+     },
+     {
+      "hex": "#fcc46e",
+      "nom": "orange",
+      "part": 17
+     },
+     {
+      "hex": "#fced99",
+      "nom": "jaune",
+      "part": 15
+     },
+     {
+      "hex": "#369292",
+      "nom": "turquoise",
+      "part": 13
+     },
+     {
+      "hex": "#8ad49e",
+      "nom": "vert",
+      "part": 10
+     }
+    ],
+    "luminosite": 79,
+    "saturation": 65
+   },
+   "luminosite": 80,
+   "maj": "2026-12-23",
+   "nom": "Grow a Pug!",
+   "place": 79595510254652,
+   "saturation": 67
+  },
+  "10787796928": {
+   "chaud": 25,
+   "contraste": 54,
+   "couleurs_principales": [
+    "bleu",
+    "jaune",
+    "turquoise",
+    "vert"
+   ],
+   "icone": {
+    "chaud": 18,
+    "contraste": 62,
+    "couleurs": [
+     {
+      "hex": "#141e37",
+      "nom": "bleu",
+      "part": 23
+     },
+     {
+      "hex": "#32374b",
+      "nom": "bleu",
+      "part": 19
+     },
+     {
+      "hex": "#90b0c3",
+      "nom": "bleu",
+      "part": 18
+     },
+     {
+      "hex": "#6f7a99",
+      "nom": "bleu",
+      "part": 17
+     },
+     {
+      "hex": "#d4cdae",
+      "nom": "jaune",
+      "part": 13
+     },
+     {
+      "hex": "#65417b",
+      "nom": "violet",
+      "part": 11
+     }
+    ],
+    "luminosite": 58,
+    "saturation": 54
+   },
+   "image1": {
+    "chaud": 45,
+    "contraste": 49,
+    "couleurs": [
+     {
+      "hex": "#fac930",
+      "nom": "jaune",
+      "part": 23
+     },
+     {
+      "hex": "#9a996c",
+      "nom": "jaune",
+      "part": 21
+     },
+     {
+      "hex": "#655042",
+      "nom": "marron",
+      "part": 20
+     },
+     {
+      "hex": "#c2d5b5",
+      "nom": "vert",
+      "part": 14
+     },
+     {
+      "hex": "#72c6b2",
+      "nom": "turquoise",
+      "part": 13
+     },
+     {
+      "hex": "#fbf079",
+      "nom": "jaune",
+      "part": 9
+     }
+    ],
+    "luminosite": 77,
+    "saturation": 54
+   },
+   "image2": {
+    "chaud": 13,
+    "contraste": 52,
+    "couleurs": [
+     {
+      "hex": "#254373",
+      "nom": "bleu",
+      "part": 25
+     },
+     {
+      "hex": "#85528e",
+      "nom": "rose",
+      "part": 18
+     },
+     {
+      "hex": "#5d8db0",
+      "nom": "bleu",
+      "part": 16
+     },
+     {
+      "hex": "#73b3c6",
+      "nom": "turquoise",
+      "part": 15
+     },
+     {
+      "hex": "#c2a8b3",
+      "nom": "gris",
+      "part": 14
+     },
+     {
+      "hex": "#d8deb7",
+      "nom": "vert",
+      "part": 12
+     }
+    ],
+    "luminosite": 72,
+    "saturation": 53
+   },
+   "luminosite": 69,
+   "maj": "2026-12-23",
+   "nom": "Catch a Hatchling",
+   "place": 127877547140921,
+   "saturation": 54
+  },
+  "10787802429": {
+   "chaud": 72,
+   "contraste": 58,
+   "couleurs_principales": [
+    "orange",
+    "rouge",
+    "vert",
+    "marron"
+   ],
+   "icone": {
+    "chaud": 85,
+    "contraste": 53,
+    "couleurs": [
+     {
+      "hex": "#35140b",
+      "nom": "bordeaux",
+      "part": 24
+     },
+     {
+      "hex": "#941410",
+      "nom": "rouge",
+      "part": 20
+     },
+     {
+      "hex": "#603b23",
+      "nom": "marron",
+      "part": 16
+     },
+     {
+      "hex": "#a7432a",
+      "nom": "rouge",
+      "part": 16
+     },
+     {
+      "hex": "#efb895",
+      "nom": "orange",
+      "part": 12
+     },
+     {
+      "hex": "#c1704e",
+      "nom": "orange",
+      "part": 12
+     }
+    ],
+    "luminosite": 54,
+    "saturation": 71
+   },
+   "image1": {
+    "chaud": 58,
+    "contraste": 62,
+    "couleurs": [
+     {
+      "hex": "#f6dcb6",
+      "nom": "orange",
+      "part": 31
+     },
+     {
+      "hex": "#1c4025",
+      "nom": "vert",
+      "part": 29
+     },
+     {
+      "hex": "#76523b",
+      "nom": "marron",
+      "part": 12
+     },
+     {
+      "hex": "#6d1919",
+      "nom": "rouge",
+      "part": 11
+     },
+     {
+      "hex": "#b8ae8c",
+      "nom": "jaune",
+      "part": 9
+     },
+     {
+      "hex": "#f7deb9",
+      "nom": "orange",
+      "part": 8
+     }
+    ],
+    "luminosite": 63,
+    "saturation": 42
+   },
+   "luminosite": 58,
+   "maj": "2026-12-23",
+   "nom": "Christmas/Winter Matching Outfits 🎄",
+   "place": 121787680386601,
+   "saturation": 56
+  },
+  "10787908622": {
+   "chaud": 2,
+   "contraste": 58,
+   "couleurs_principales": [
+    "gris",
+    "blanc",
+    "vert",
+    "noir"
+   ],
+   "icone": {
+    "chaud": 0,
+    "contraste": 52,
+    "couleurs": [
+     {
+      "hex": "#005a1b",
+      "nom": "vert",
+      "part": 30
+     },
+     {
+      "hex": "#010304",
+      "nom": "noir",
+      "part": 28
+     },
+     {
+      "hex": "#b3cdcf",
+      "nom": "gris",
+      "part": 13
+     },
+     {
+      "hex": "#113126",
+      "nom": "vert",
+      "part": 12
+     },
+     {
+      "hex": "#2b5c4c",
+      "nom": "turquoise",
+      "part": 8
+     },
+     {
+      "hex": "#337e58",
+      "nom": "vert",
+      "part": 8
+     }
+    ],
+    "luminosite": 32,
+    "saturation": 58
+   },
+   "image1": {
+    "chaud": 4,
+    "contraste": 64,
+    "couleurs": [
+     {
+      "hex": "#ffffff",
+      "nom": "blanc",
+      "part": 41
+     },
+     {
+      "hex": "#bbbbb5",
+      "nom": "gris",
+      "part": 24
+     },
+     {
+      "hex": "#443b3b",
+      "nom": "gris",
+      "part": 21
+     },
+     {
+      "hex": "#f7f7f6",
+      "nom": "blanc",
+      "part": 10
+     },
+     {
+      "hex": "#feffff",
+      "nom": "blanc",
+      "part": 2
+     },
+     {
+      "hex": "#fafcff",
+      "nom": "blanc",
+      "part": 1
+     }
+    ],
+    "luminosite": 76,
+    "saturation": 5
+   },
+   "luminosite": 54,
+   "maj": "2026-12-23",
+   "nom": "PO Stadium FC",
+   "place": 100398029911098,
+   "saturation": 32
+  },
+  "10787929857": {
+   "chaud": 17,
+   "contraste": 40,
+   "couleurs_principales": [
+    "bleu",
+    "turquoise",
+    "vert",
+    "blanc"
+   ],
+   "icone": {
+    "chaud": 15,
+    "contraste": 42,
+    "couleurs": [
+     {
+      "hex": "#7fd283",
+      "nom": "vert",
+      "part": 25
+     },
+     {
+      "hex": "#6a684b",
+      "nom": "jaune",
+      "part": 19
+     },
+     {
+      "hex": "#cdeddf",
+      "nom": "blanc",
+      "part": 18
+     },
+     {
+      "hex": "#47b3ce",
+      "nom": "turquoise",
+      "part": 16
+     },
+     {
+      "hex": "#9dbb82",
+      "nom": "vert",
+      "part": 11
+     },
+     {
+      "hex": "#bddaa3",
+      "nom": "vert",
+      "part": 11
+     }
+    ],
+    "luminosite": 79,
+    "saturation": 46
+   },
+   "image1": {
+    "chaud": 24,
+    "contraste": 45,
+    "couleurs": [
+     {
+      "hex": "#43b6db",
+      "nom": "turquoise",
+      "part": 25
+     },
+     {
+      "hex": "#2091f4",
+      "nom": "bleu",
+      "part": 23
+     },
+     {
+      "hex": "#713b5c",
+      "nom": "rose",
+      "part": 21
+     },
+     {
+      "hex": "#9a7e7c",
+      "nom": "rouge",
+      "part": 16
+     },
+     {
+      "hex": "#93d9d1",
+      "nom": "turquoise",
+      "part": 9
+     },
+     {
+      "hex": "#95b9b7",
+      "nom": "turquoise",
+      "part": 6
+     }
+    ],
+    "luminosite": 83,
+    "saturation": 68
+   },
+   "image2": {
+    "chaud": 11,
+    "contraste": 32,
+    "couleurs": [
+     {
+      "hex": "#409ada",
+      "nom": "bleu",
+      "part": 31
+     },
+     {
+      "hex": "#90c9e8",
+      "nom": "bleu",
+      "part": 23
+     },
+     {
+      "hex": "#e3eaee",
+      "nom": "blanc",
+      "part": 18
+     },
+     {
+      "hex": "#496d8f",
+      "nom": "bleu",
+      "part": 10
+     },
+     {
+      "hex": "#d6d6cf",
+      "nom": "gris",
+      "part": 9
+     },
+     {
+      "hex": "#89a7b9",
+      "nom": "bleu",
+      "part": 9
+     }
+    ],
+    "luminosite": 83,
+    "saturation": 42
+   },
+   "luminosite": 82,
+   "maj": "2026-12-23",
+   "nom": "Lead a Pet Parade",
+   "place": 86675466218163,
+   "saturation": 52
+  },
+  "10787968279": {
+   "chaud": 22,
+   "contraste": 49,
+   "couleurs_principales": [
+    "vert",
+    "turquoise",
+    "orange",
+    "rose"
+   ],
+   "icone": {
+    "chaud": 34,
+    "contraste": 47,
+    "couleurs": [
+     {
+      "hex": "#682136",
+      "nom": "rose",
+      "part": 21
+     },
+     {
+      "hex": "#e5ede3",
+      "nom": "blanc",
+      "part": 18
+     },
+     {
+      "hex": "#6cbdd1",
+      "nom": "turquoise",
+      "part": 18
+     },
+     {
+      "hex": "#ab6d4f",
+      "nom": "orange",
+      "part": 17
+     },
+     {
+      "hex": "#2c68a2",
+      "nom": "bleu",
+      "part": 16
+     },
+     {
+      "hex": "#dab78d",
+      "nom": "orange",
+      "part": 10
+     }
+    ],
+    "luminosite": 75,
+    "saturation": 56
+   },
+   "image1": {
+    "chaud": 10,
+    "contraste": 51,
+    "couleurs": [
+     {
+      "hex": "#608e4d",
+      "nom": "vert",
+      "part": 40
+     },
+     {
+      "hex": "#533a2f",
+      "nom": "marron",
+      "part": 19
+     },
+     {
+      "hex": "#bfe3ea",
+      "nom": "turquoise",
+      "part": 18
+     },
+     {
+      "hex": "#35d399",
+      "nom": "vert",
+      "part": 9
+     },
+     {
+      "hex": "#a0bc8f",
+      "nom": "vert",
+      "part": 9
+     },
+     {
+      "hex": "#54a977",
+      "nom": "vert",
+      "part": 5
+     }
+    ],
+    "luminosite": 67,
+    "saturation": 53
+   },
+   "luminosite": 71,
+   "maj": "2026-12-23",
+   "nom": "Smash a ball for soccer players",
+   "place": 137038069582973,
+   "saturation": 54
+  },
+  "10788077468": {
+   "chaud": 18,
+   "contraste": 31,
+   "couleurs_principales": [
+    "noir",
+    "bordeaux",
+    "rouge"
+   ],
+   "icone": {
+    "chaud": 37,
+    "contraste": 36,
+    "couleurs": [
+     {
+      "hex": "#0c0708",
+      "nom": "noir",
+      "part": 24
+     },
+     {
+      "hex": "#24110f",
+      "nom": "noir",
+      "part": 23
+     },
+     {
+      "hex": "#2a1e1e",
+      "nom": "noir",
+      "part": 15
+     },
+     {
+      "hex": "#5e372b",
+      "nom": "rouge",
+      "part": 14
+     },
+     {
+      "hex": "#49241b",
+      "nom": "bordeaux",
+      "part": 13
+     },
+     {
+      "hex": "#845c50",
+      "nom": "rouge",
+      "part": 11
+     }
+    ],
+    "luminosite": 23,
+    "saturation": 55
+   },
+   "image1": {
+    "chaud": 8,
+    "contraste": 30,
+    "couleurs": [
+     {
+      "hex": "#1a1715",
+      "nom": "noir",
+      "part": 24
+     },
+     {
+      "hex": "#0c0a08",
+      "nom": "noir",
+      "part": 23
+     },
+     {
+      "hex": "#4b3e40",
+      "nom": "bordeaux",
+      "part": 15
+     },
+     {
+      "hex": "#262323",
+      "nom": "noir",
+      "part": 15
+     },
+     {
+      "hex": "#382b29",
+      "nom": "bordeaux",
+      "part": 13
+     },
+     {
+      "hex": "#73686b",
+      "nom": "gris",
+      "part": 10
+     }
+    ],
+    "luminosite": 19,
+    "saturation": 28
+   },
+   "image2": {
+    "chaud": 9,
+    "contraste": 27,
+    "couleurs": [
+     {
+      "hex": "#15171b",
+      "nom": "noir",
+      "part": 23
+     },
+     {
+      "hex": "#000408",
+      "nom": "noir",
+      "part": 22
+     },
+     {
+      "hex": "#2d2829",
+      "nom": "noir",
+      "part": 16
+     },
+     {
+      "hex": "#04080b",
+      "nom": "noir",
+      "part": 15
+     },
+     {
+      "hex": "#0d0c0c",
+      "nom": "noir",
+      "part": 14
+     },
+     {
+      "hex": "#554d52",
+      "nom": "gris",
+      "part": 10
+     }
+    ],
+    "luminosite": 14,
+    "saturation": 56
+   },
+   "luminosite": 19,
+   "maj": "2026-12-23",
+   "nom": "THATS NOT AUNTIE",
+   "place": 101258063161533,
+   "saturation": 46
+  },
   "10788132594": {
    "chaud": 0,
    "contraste": 7,
@@ -29384,6 +31858,316 @@
    "nom": "m&m",
    "place": 83297540746476,
    "saturation": 25
+  },
+  "10788198862": {
+   "chaud": 12,
+   "contraste": 51,
+   "couleurs_principales": [
+    "bleu",
+    "violet",
+    "vert"
+   ],
+   "icone": {
+    "chaud": 11,
+    "contraste": 56,
+    "couleurs": [
+     {
+      "hex": "#449ff3",
+      "nom": "bleu",
+      "part": 31
+     },
+     {
+      "hex": "#453e63",
+      "nom": "bleu",
+      "part": 24
+     },
+     {
+      "hex": "#d7eec7",
+      "nom": "vert",
+      "part": 12
+     },
+     {
+      "hex": "#77f28f",
+      "nom": "vert",
+      "part": 12
+     },
+     {
+      "hex": "#99b2c3",
+      "nom": "bleu",
+      "part": 11
+     },
+     {
+      "hex": "#577dcb",
+      "nom": "bleu",
+      "part": 9
+     }
+    ],
+    "luminosite": 80,
+    "saturation": 54
+   },
+   "image1": {
+    "chaud": 18,
+    "contraste": 48,
+    "couleurs": [
+     {
+      "hex": "#318bf0",
+      "nom": "bleu",
+      "part": 25
+     },
+     {
+      "hex": "#6ce47d",
+      "nom": "vert",
+      "part": 24
+     },
+     {
+      "hex": "#554e63",
+      "nom": "violet",
+      "part": 19
+     },
+     {
+      "hex": "#d2d1b2",
+      "nom": "jaune",
+      "part": 14
+     },
+     {
+      "hex": "#99928b",
+      "nom": "gris",
+      "part": 12
+     },
+     {
+      "hex": "#b8fd93",
+      "nom": "vert",
+      "part": 5
+     }
+    ],
+    "luminosite": 82,
+    "saturation": 53
+   },
+   "image2": {
+    "chaud": 6,
+    "contraste": 49,
+    "couleurs": [
+     {
+      "hex": "#371c67",
+      "nom": "violet",
+      "part": 25
+     },
+     {
+      "hex": "#a97fd1",
+      "nom": "violet",
+      "part": 20
+     },
+     {
+      "hex": "#6833a1",
+      "nom": "violet",
+      "part": 19
+     },
+     {
+      "hex": "#f8e1f1",
+      "nom": "blanc",
+      "part": 18
+     },
+     {
+      "hex": "#96d3c5",
+      "nom": "turquoise",
+      "part": 10
+     },
+     {
+      "hex": "#ba41ba",
+      "nom": "rose",
+      "part": 9
+     }
+    ],
+    "luminosite": 74,
+    "saturation": 54
+   },
+   "luminosite": 79,
+   "maj": "2026-12-23",
+   "nom": "Steal A Sock",
+   "place": 122635279803524,
+   "saturation": 54
+  },
+  "10788201310": {
+   "chaud": 6,
+   "contraste": 52,
+   "couleurs_principales": [
+    "blanc",
+    "rose",
+    "turquoise",
+    "vert"
+   ],
+   "icone": {
+    "chaud": 12,
+    "contraste": 56,
+    "couleurs": [
+     {
+      "hex": "#473942",
+      "nom": "rose",
+      "part": 27
+     },
+     {
+      "hex": "#07ccd9",
+      "nom": "turquoise",
+      "part": 24
+     },
+     {
+      "hex": "#f6f2e7",
+      "nom": "blanc",
+      "part": 14
+     },
+     {
+      "hex": "#4fd764",
+      "nom": "vert",
+      "part": 13
+     },
+     {
+      "hex": "#a98266",
+      "nom": "orange",
+      "part": 12
+     },
+     {
+      "hex": "#3c7a4b",
+      "nom": "vert",
+      "part": 10
+     }
+    ],
+    "luminosite": 72,
+    "saturation": 58
+   },
+   "image1": {
+    "chaud": 0,
+    "contraste": 49,
+    "couleurs": [
+     {
+      "hex": "#ffffff",
+      "nom": "blanc",
+      "part": 70
+     },
+     {
+      "hex": "#fefefe",
+      "nom": "blanc",
+      "part": 11
+     },
+     {
+      "hex": "#5c5c5c",
+      "nom": "gris",
+      "part": 11
+     },
+     {
+      "hex": "#eaeaea",
+      "nom": "blanc",
+      "part": 7
+     },
+     {
+      "hex": "#fffffe",
+      "nom": "blanc",
+      "part": 1
+     },
+     {
+      "hex": "#fefffe",
+      "nom": "blanc",
+      "part": 0
+     }
+    ],
+    "luminosite": 90,
+    "saturation": 0
+   },
+   "luminosite": 81,
+   "maj": "2026-12-23",
+   "nom": "Calculate Playtime",
+   "place": 87783550207305,
+   "saturation": 29
+  },
+  "10788338096": {
+   "chaud": 34,
+   "contraste": 50,
+   "couleurs_principales": [
+    "orange",
+    "turquoise",
+    "rouge",
+    "bleu"
+   ],
+   "icone": {
+    "chaud": 42,
+    "contraste": 49,
+    "couleurs": [
+     {
+      "hex": "#0f6abd",
+      "nom": "bleu",
+      "part": 22
+     },
+     {
+      "hex": "#5b2e28",
+      "nom": "rouge",
+      "part": 22
+     },
+     {
+      "hex": "#eba963",
+      "nom": "orange",
+      "part": 19
+     },
+     {
+      "hex": "#f4e5a9",
+      "nom": "jaune",
+      "part": 12
+     },
+     {
+      "hex": "#5fb7cb",
+      "nom": "turquoise",
+      "part": 12
+     },
+     {
+      "hex": "#836c66",
+      "nom": "rouge",
+      "part": 12
+     }
+    ],
+    "luminosite": 74,
+    "saturation": 63
+   },
+   "image1": {
+    "chaud": 26,
+    "contraste": 51,
+    "couleurs": [
+     {
+      "hex": "#967654",
+      "nom": "marron",
+      "part": 19
+     },
+     {
+      "hex": "#436973",
+      "nom": "turquoise",
+      "part": 18
+     },
+     {
+      "hex": "#e9c59e",
+      "nom": "orange",
+      "part": 18
+     },
+     {
+      "hex": "#3f3846",
+      "nom": "violet",
+      "part": 17
+     },
+     {
+      "hex": "#86b3ab",
+      "nom": "turquoise",
+      "part": 14
+     },
+     {
+      "hex": "#f2e0c0",
+      "nom": "orange",
+      "part": 14
+     }
+    ],
+    "luminosite": 67,
+    "saturation": 43
+   },
+   "luminosite": 70,
+   "maj": "2026-12-23",
+   "nom": "Fight a Brainrot",
+   "place": 122863056695313,
+   "saturation": 53
   },
   "10788632072": {
    "chaud": 36,
@@ -29603,6 +32387,404 @@
    "place": 74672243977056,
    "saturation": 33
   },
+  "10788765807": {
+   "chaud": 6,
+   "contraste": 44,
+   "couleurs_principales": [
+    "violet",
+    "noir",
+    "bleu"
+   ],
+   "icone": {
+    "chaud": 5,
+    "contraste": 42,
+    "couleurs": [
+     {
+      "hex": "#13042b",
+      "nom": "noir",
+      "part": 30
+     },
+     {
+      "hex": "#240c40",
+      "nom": "violet",
+      "part": 21
+     },
+     {
+      "hex": "#3d2858",
+      "nom": "violet",
+      "part": 16
+     },
+     {
+      "hex": "#180532",
+      "nom": "violet",
+      "part": 13
+     },
+     {
+      "hex": "#0f0327",
+      "nom": "noir",
+      "part": 10
+     },
+     {
+      "hex": "#9b9394",
+      "nom": "gris",
+      "part": 10
+     }
+    ],
+    "luminosite": 30,
+    "saturation": 79
+   },
+   "image1": {
+    "chaud": 6,
+    "contraste": 43,
+    "couleurs": [
+     {
+      "hex": "#0b0425",
+      "nom": "noir",
+      "part": 32
+     },
+     {
+      "hex": "#170634",
+      "nom": "violet",
+      "part": 15
+     },
+     {
+      "hex": "#250e41",
+      "nom": "violet",
+      "part": 15
+     },
+     {
+      "hex": "#1a2f47",
+      "nom": "bleu",
+      "part": 14
+     },
+     {
+      "hex": "#091631",
+      "nom": "bleu",
+      "part": 14
+     },
+     {
+      "hex": "#b29d9b",
+      "nom": "gris",
+      "part": 10
+     }
+    ],
+    "luminosite": 28,
+    "saturation": 77
+   },
+   "image2": {
+    "chaud": 7,
+    "contraste": 46,
+    "couleurs": [
+     {
+      "hex": "#0b0424",
+      "nom": "noir",
+      "part": 25
+     },
+     {
+      "hex": "#11062f",
+      "nom": "violet",
+      "part": 21
+     },
+     {
+      "hex": "#1c183c",
+      "nom": "bleu",
+      "part": 20
+     },
+     {
+      "hex": "#1f083e",
+      "nom": "violet",
+      "part": 14
+     },
+     {
+      "hex": "#a49186",
+      "nom": "orange",
+      "part": 11
+     },
+     {
+      "hex": "#4b3663",
+      "nom": "violet",
+      "part": 9
+     }
+    ],
+    "luminosite": 30,
+    "saturation": 77
+   },
+   "luminosite": 29,
+   "maj": "2026-12-23",
+   "nom": "🌴 RETRO MALL 🕹️ Tycoon Synthwave 🌆",
+   "place": 112079267079060,
+   "saturation": 78
+  },
+  "10788798146": {
+   "chaud": 36,
+   "contraste": 46,
+   "couleurs_principales": [
+    "vert",
+    "rouge",
+    "bleu"
+   ],
+   "icone": {
+    "chaud": 35,
+    "contraste": 46,
+    "couleurs": [
+     {
+      "hex": "#d4604c",
+      "nom": "rouge",
+      "part": 22
+     },
+     {
+      "hex": "#4c6546",
+      "nom": "vert",
+      "part": 21
+     },
+     {
+      "hex": "#6cd664",
+      "nom": "vert",
+      "part": 19
+     },
+     {
+      "hex": "#b6e8a5",
+      "nom": "vert",
+      "part": 13
+     },
+     {
+      "hex": "#6a3252",
+      "nom": "rose",
+      "part": 13
+     },
+     {
+      "hex": "#77a05e",
+      "nom": "vert",
+      "part": 12
+     }
+    ],
+    "luminosite": 69,
+    "saturation": 56
+   },
+   "image1": {
+    "chaud": 38,
+    "contraste": 45,
+    "couleurs": [
+     {
+      "hex": "#32bd4c",
+      "nom": "vert",
+      "part": 28
+     },
+     {
+      "hex": "#40454f",
+      "nom": "bleu",
+      "part": 23
+     },
+     {
+      "hex": "#d8624d",
+      "nom": "rouge",
+      "part": 14
+     },
+     {
+      "hex": "#a09d67",
+      "nom": "jaune",
+      "part": 13
+     },
+     {
+      "hex": "#c9334d",
+      "nom": "rouge",
+      "part": 11
+     },
+     {
+      "hex": "#9deca4",
+      "nom": "vert",
+      "part": 10
+     }
+    ],
+    "luminosite": 71,
+    "saturation": 64
+   },
+   "luminosite": 70,
+   "maj": "2026-12-23",
+   "nom": "[NEW] Candy SAB Modded",
+   "place": 125944591526729,
+   "saturation": 60
+  },
+  "10788805836": {
+   "chaud": 20,
+   "contraste": 64,
+   "couleurs_principales": [
+    "bleu",
+    "noir",
+    "rouge",
+    "blanc"
+   ],
+   "icone": {
+    "chaud": 24,
+    "contraste": 71,
+    "couleurs": [
+     {
+      "hex": "#06071d",
+      "nom": "noir",
+      "part": 32
+     },
+     {
+      "hex": "#9f0410",
+      "nom": "rouge",
+      "part": 19
+     },
+     {
+      "hex": "#172c8f",
+      "nom": "bleu",
+      "part": 13
+     },
+     {
+      "hex": "#e9e5f1",
+      "nom": "blanc",
+      "part": 13
+     },
+     {
+      "hex": "#aeabd4",
+      "nom": "bleu",
+      "part": 13
+     },
+     {
+      "hex": "#80557f",
+      "nom": "rose",
+      "part": 10
+     }
+    ],
+    "luminosite": 56,
+    "saturation": 55
+   },
+   "image1": {
+    "chaud": 15,
+    "contraste": 57,
+    "couleurs": [
+     {
+      "hex": "#2a223a",
+      "nom": "violet",
+      "part": 21
+     },
+     {
+      "hex": "#0c162f",
+      "nom": "bleu",
+      "part": 21
+     },
+     {
+      "hex": "#9495ba",
+      "nom": "bleu",
+      "part": 18
+     },
+     {
+      "hex": "#555a85",
+      "nom": "bleu",
+      "part": 18
+     },
+     {
+      "hex": "#a60b13",
+      "nom": "rouge",
+      "part": 11
+     },
+     {
+      "hex": "#d7d3e1",
+      "nom": "blanc",
+      "part": 11
+     }
+    ],
+    "luminosite": 50,
+    "saturation": 48
+   },
+   "luminosite": 53,
+   "maj": "2026-12-23",
+   "nom": "Ragdoll Wrestling",
+   "place": 127223377124896,
+   "saturation": 52
+  },
+  "10788807570": {
+   "chaud": 0,
+   "contraste": 6,
+   "couleurs_principales": [
+    "noir",
+    "bleu"
+   ],
+   "icone": {
+    "chaud": 0,
+    "contraste": 7,
+    "couleurs": [
+     {
+      "hex": "#1e2029",
+      "nom": "noir",
+      "part": 37
+     },
+     {
+      "hex": "#1a1c22",
+      "nom": "noir",
+      "part": 24
+     },
+     {
+      "hex": "#1b1d24",
+      "nom": "noir",
+      "part": 23
+     },
+     {
+      "hex": "#292d37",
+      "nom": "bleu",
+      "part": 16
+     },
+     {
+      "hex": "#191b22",
+      "nom": "noir",
+      "part": 0
+     },
+     {
+      "hex": "#191c22",
+      "nom": "noir",
+      "part": 0
+     }
+    ],
+    "luminosite": 17,
+    "saturation": 25
+   },
+   "image1": {
+    "chaud": 0,
+    "contraste": 6,
+    "couleurs": [
+     {
+      "hex": "#1d1f26",
+      "nom": "noir",
+      "part": 20
+     },
+     {
+      "hex": "#191a1f",
+      "nom": "noir",
+      "part": 19
+     },
+     {
+      "hex": "#1f222a",
+      "nom": "noir",
+      "part": 18
+     },
+     {
+      "hex": "#1b1d23",
+      "nom": "noir",
+      "part": 18
+     },
+     {
+      "hex": "#1a1c22",
+      "nom": "noir",
+      "part": 16
+     },
+     {
+      "hex": "#2b2d35",
+      "nom": "bleu",
+      "part": 9
+     }
+    ],
+    "luminosite": 15,
+    "saturation": 22
+   },
+   "luminosite": 16,
+   "maj": "2026-12-23",
+   "nom": "Votação F15",
+   "place": 115739754252223,
+   "saturation": 24
+  },
   "10788809491": {
    "chaud": 0,
    "contraste": 33,
@@ -29691,6 +32873,666 @@
    "nom": "MXL",
    "place": 124002194384692,
    "saturation": 25
+  },
+  "10789145619": {
+   "chaud": 26,
+   "contraste": 42,
+   "couleurs_principales": [
+    "marron",
+    "noir",
+    "gris",
+    "orange"
+   ],
+   "icone": {
+    "chaud": 14,
+    "contraste": 53,
+    "couleurs": [
+     {
+      "hex": "#000000",
+      "nom": "noir",
+      "part": 62
+     },
+     {
+      "hex": "#6f6555",
+      "nom": "marron",
+      "part": 12
+     },
+     {
+      "hex": "#87786a",
+      "nom": "marron",
+      "part": 9
+     },
+     {
+      "hex": "#97867c",
+      "nom": "marron",
+      "part": 7
+     },
+     {
+      "hex": "#474542",
+      "nom": "gris",
+      "part": 6
+     },
+     {
+      "hex": "#b7bbc1",
+      "nom": "gris",
+      "part": 4
+     }
+    ],
+    "luminosite": 20,
+    "saturation": 8
+   },
+   "image1": {
+    "chaud": 37,
+    "contraste": 32,
+    "couleurs": [
+     {
+      "hex": "#89796b",
+      "nom": "marron",
+      "part": 24
+     },
+     {
+      "hex": "#686457",
+      "nom": "marron",
+      "part": 20
+     },
+     {
+      "hex": "#4c4b47",
+      "nom": "gris",
+      "part": 18
+     },
+     {
+      "hex": "#9c8a80",
+      "nom": "orange",
+      "part": 16
+     },
+     {
+      "hex": "#796a55",
+      "nom": "marron",
+      "part": 12
+     },
+     {
+      "hex": "#bbc0c7",
+      "nom": "gris",
+      "part": 10
+     }
+    ],
+    "luminosite": 51,
+    "saturation": 21
+   },
+   "luminosite": 36,
+   "maj": "2026-12-23",
+   "nom": "NUEVO LAREDO",
+   "place": 113938696044972,
+   "saturation": 14
+  },
+  "10789193889": {
+   "chaud": 27,
+   "contraste": 57,
+   "couleurs_principales": [
+    "bleu",
+    "rose",
+    "rouge",
+    "turquoise"
+   ],
+   "icone": {
+    "chaud": 34,
+    "contraste": 59,
+    "couleurs": [
+     {
+      "hex": "#121630",
+      "nom": "bleu",
+      "part": 28
+     },
+     {
+      "hex": "#374c8c",
+      "nom": "bleu",
+      "part": 20
+     },
+     {
+      "hex": "#611c37",
+      "nom": "rose",
+      "part": 16
+     },
+     {
+      "hex": "#9f5764",
+      "nom": "rouge",
+      "part": 14
+     },
+     {
+      "hex": "#af888f",
+      "nom": "rouge",
+      "part": 11
+     },
+     {
+      "hex": "#bac6c2",
+      "nom": "gris",
+      "part": 11
+     }
+    ],
+    "luminosite": 53,
+    "saturation": 62
+   },
+   "image1": {
+    "chaud": 20,
+    "contraste": 55,
+    "couleurs": [
+     {
+      "hex": "#0f2637",
+      "nom": "bleu",
+      "part": 28
+     },
+     {
+      "hex": "#0c5b7a",
+      "nom": "turquoise",
+      "part": 24
+     },
+     {
+      "hex": "#762439",
+      "nom": "rose",
+      "part": 15
+     },
+     {
+      "hex": "#bacfdc",
+      "nom": "bleu",
+      "part": 12
+     },
+     {
+      "hex": "#6d5b75",
+      "nom": "violet",
+      "part": 11
+     },
+     {
+      "hex": "#6587a1",
+      "nom": "bleu",
+      "part": 10
+     }
+    ],
+    "luminosite": 51,
+    "saturation": 60
+   },
+   "luminosite": 52,
+   "maj": "2026-12-23",
+   "nom": "ONE SHOT ⚡ (SWIFT PLAY)",
+   "place": 73685499184026,
+   "saturation": 61
+  },
+  "10789248445": {
+   "chaud": 5,
+   "contraste": 45,
+   "couleurs_principales": [
+    "marron",
+    "gris",
+    "blanc",
+    "orange"
+   ],
+   "icone": {
+    "chaud": 7,
+    "contraste": 44,
+    "couleurs": [
+     {
+      "hex": "#473f36",
+      "nom": "marron",
+      "part": 26
+     },
+     {
+      "hex": "#aea293",
+      "nom": "orange",
+      "part": 19
+     },
+     {
+      "hex": "#887b6e",
+      "nom": "marron",
+      "part": 17
+     },
+     {
+      "hex": "#ccc1b0",
+      "nom": "gris",
+      "part": 14
+     },
+     {
+      "hex": "#bdb3a3",
+      "nom": "gris",
+      "part": 12
+     },
+     {
+      "hex": "#dcd3c0",
+      "nom": "blanc",
+      "part": 12
+     }
+    ],
+    "luminosite": 59,
+    "saturation": 18
+   },
+   "image1": {
+    "chaud": 3,
+    "contraste": 46,
+    "couleurs": [
+     {
+      "hex": "#3f3b32",
+      "nom": "marron",
+      "part": 21
+     },
+     {
+      "hex": "#b2a99b",
+      "nom": "gris",
+      "part": 21
+     },
+     {
+      "hex": "#cbc4b4",
+      "nom": "gris",
+      "part": 18
+     },
+     {
+      "hex": "#655d52",
+      "nom": "marron",
+      "part": 17
+     },
+     {
+      "hex": "#dad4c3",
+      "nom": "blanc",
+      "part": 12
+     },
+     {
+      "hex": "#8c8275",
+      "nom": "marron",
+      "part": 11
+     }
+    ],
+    "luminosite": 56,
+    "saturation": 15
+   },
+   "luminosite": 58,
+   "maj": "2026-12-23",
+   "nom": "yh",
+   "place": 114780833020738,
+   "saturation": 16
+  },
+  "10789600429": {
+   "chaud": 32,
+   "contraste": 41,
+   "couleurs_principales": [
+    "bleu",
+    "blanc",
+    "turquoise",
+    "orange"
+   ],
+   "icone": {
+    "chaud": 79,
+    "contraste": 43,
+    "couleurs": [
+     {
+      "hex": "#7a563b",
+      "nom": "marron",
+      "part": 24
+     },
+     {
+      "hex": "#eeb797",
+      "nom": "orange",
+      "part": 23
+     },
+     {
+      "hex": "#d29595",
+      "nom": "rouge",
+      "part": 23
+     },
+     {
+      "hex": "#feea84",
+      "nom": "jaune",
+      "part": 14
+     },
+     {
+      "hex": "#fbb77a",
+      "nom": "orange",
+      "part": 13
+     },
+     {
+      "hex": "#d3c08f",
+      "nom": "jaune",
+      "part": 3
+     }
+    ],
+    "luminosite": 81,
+    "saturation": 43
+   },
+   "image1": {
+    "chaud": 4,
+    "contraste": 25,
+    "couleurs": [
+     {
+      "hex": "#3dadf4",
+      "nom": "bleu",
+      "part": 22
+     },
+     {
+      "hex": "#2481ce",
+      "nom": "bleu",
+      "part": 20
+     },
+     {
+      "hex": "#daf0fe",
+      "nom": "blanc",
+      "part": 19
+     },
+     {
+      "hex": "#57c2f4",
+      "nom": "turquoise",
+      "part": 18
+     },
+     {
+      "hex": "#9cd8fc",
+      "nom": "bleu",
+      "part": 11
+     },
+     {
+      "hex": "#d2e7f3",
+      "nom": "blanc",
+      "part": 10
+     }
+    ],
+    "luminosite": 96,
+    "saturation": 57
+   },
+   "image2": {
+    "chaud": 13,
+    "contraste": 56,
+    "couleurs": [
+     {
+      "hex": "#4bb9f6",
+      "nom": "bleu",
+      "part": 28
+     },
+     {
+      "hex": "#463c3b",
+      "nom": "bordeaux",
+      "part": 24
+     },
+     {
+      "hex": "#82865f",
+      "nom": "vert",
+      "part": 16
+     },
+     {
+      "hex": "#0d8fcf",
+      "nom": "turquoise",
+      "part": 13
+     },
+     {
+      "hex": "#c9e9de",
+      "nom": "blanc",
+      "part": 11
+     },
+     {
+      "hex": "#96c2c6",
+      "nom": "turquoise",
+      "part": 8
+     }
+    ],
+    "luminosite": 76,
+    "saturation": 58
+   },
+   "luminosite": 84,
+   "maj": "2026-12-23",
+   "nom": "One Block Survival",
+   "place": 134689746740951,
+   "saturation": 53
+  },
+  "10789629555": {
+   "chaud": 38,
+   "contraste": 41,
+   "couleurs_principales": [
+    "noir",
+    "marron",
+    "rouge",
+    "gris"
+   ],
+   "icone": {
+    "chaud": 45,
+    "contraste": 40,
+    "couleurs": [
+     {
+      "hex": "#100e0e",
+      "nom": "noir",
+      "part": 29
+     },
+     {
+      "hex": "#221819",
+      "nom": "noir",
+      "part": 17
+     },
+     {
+      "hex": "#362526",
+      "nom": "bordeaux",
+      "part": 16
+     },
+     {
+      "hex": "#68332f",
+      "nom": "rouge",
+      "part": 14
+     },
+     {
+      "hex": "#662721",
+      "nom": "rouge",
+      "part": 13
+     },
+     {
+      "hex": "#924f42",
+      "nom": "rouge",
+      "part": 11
+     }
+    ],
+    "luminosite": 26,
+    "saturation": 36
+   },
+   "image1": {
+    "chaud": 54,
+    "contraste": 51,
+    "couleurs": [
+     {
+      "hex": "#140f0a",
+      "nom": "noir",
+      "part": 20
+     },
+     {
+      "hex": "#231a0f",
+      "nom": "noir",
+      "part": 19
+     },
+     {
+      "hex": "#593916",
+      "nom": "marron",
+      "part": 18
+     },
+     {
+      "hex": "#361f10",
+      "nom": "marron",
+      "part": 15
+     },
+     {
+      "hex": "#986318",
+      "nom": "marron",
+      "part": 15
+     },
+     {
+      "hex": "#d28f20",
+      "nom": "orange",
+      "part": 12
+     }
+    ],
+    "luminosite": 33,
+    "saturation": 67
+   },
+   "image2": {
+    "chaud": 14,
+    "contraste": 32,
+    "couleurs": [
+     {
+      "hex": "#0d0e11",
+      "nom": "noir",
+      "part": 27
+     },
+     {
+      "hex": "#1a1615",
+      "nom": "noir",
+      "part": 22
+     },
+     {
+      "hex": "#35373a",
+      "nom": "gris",
+      "part": 18
+     },
+     {
+      "hex": "#1c262d",
+      "nom": "noir",
+      "part": 16
+     },
+     {
+      "hex": "#322822",
+      "nom": "marron",
+      "part": 11
+     },
+     {
+      "hex": "#6a635e",
+      "nom": "gris",
+      "part": 7
+     }
+    ],
+    "luminosite": 20,
+    "saturation": 35
+   },
+   "luminosite": 26,
+   "maj": "2026-12-23",
+   "nom": "[UPD+NEW🐦] Birds is Watching [HORROR]",
+   "place": 86197746620952,
+   "saturation": 46
+  },
+  "10789700675": {
+   "chaud": 48,
+   "contraste": 57,
+   "couleurs_principales": [
+    "marron",
+    "orange",
+    "noir",
+    "turquoise"
+   ],
+   "icone": {
+    "chaud": 28,
+    "contraste": 51,
+    "couleurs": [
+     {
+      "hex": "#16181a",
+      "nom": "noir",
+      "part": 21
+     },
+     {
+      "hex": "#54473e",
+      "nom": "marron",
+      "part": 20
+     },
+     {
+      "hex": "#8e6b53",
+      "nom": "marron",
+      "part": 18
+     },
+     {
+      "hex": "#27292a",
+      "nom": "noir",
+      "part": 17
+     },
+     {
+      "hex": "#38312c",
+      "nom": "marron",
+      "part": 16
+     },
+     {
+      "hex": "#d6bea7",
+      "nom": "orange",
+      "part": 9
+     }
+    ],
+    "luminosite": 34,
+    "saturation": 25
+   },
+   "image1": {
+    "chaud": 72,
+    "contraste": 67,
+    "couleurs": [
+     {
+      "hex": "#1b1510",
+      "nom": "noir",
+      "part": 24
+     },
+     {
+      "hex": "#bd834a",
+      "nom": "orange",
+      "part": 16
+     },
+     {
+      "hex": "#e7af6d",
+      "nom": "orange",
+      "part": 16
+     },
+     {
+      "hex": "#805630",
+      "nom": "marron",
+      "part": 16
+     },
+     {
+      "hex": "#f6c66b",
+      "nom": "orange",
+      "part": 14
+     },
+     {
+      "hex": "#483628",
+      "nom": "marron",
+      "part": 13
+     }
+    ],
+    "luminosite": 55,
+    "saturation": 52
+   },
+   "image2": {
+    "chaud": 45,
+    "contraste": 54,
+    "couleurs": [
+     {
+      "hex": "#78d4da",
+      "nom": "turquoise",
+      "part": 25
+     },
+     {
+      "hex": "#433b31",
+      "nom": "marron",
+      "part": 22
+     },
+     {
+      "hex": "#6b7165",
+      "nom": "gris",
+      "part": 15
+     },
+     {
+      "hex": "#d2b285",
+      "nom": "orange",
+      "part": 14
+     },
+     {
+      "hex": "#f2d08f",
+      "nom": "orange",
+      "part": 12
+     },
+     {
+      "hex": "#a68b6a",
+      "nom": "orange",
+      "part": 11
+     }
+    ],
+    "luminosite": 65,
+    "saturation": 37
+   },
+   "luminosite": 51,
+   "maj": "2026-12-23",
+   "nom": "BREACH FIELD",
+   "place": 87526557871590,
+   "saturation": 38
   },
   "10789891755": {
    "chaud": 0,
@@ -30001,6 +33843,264 @@
    "place": 77424793675444,
    "saturation": 78
   },
+  "10790791034": {
+   "chaud": 48,
+   "contraste": 58,
+   "couleurs_principales": [
+    "bleu",
+    "rouge",
+    "noir",
+    "orange"
+   ],
+   "icone": {
+    "chaud": 69,
+    "contraste": 70,
+    "couleurs": [
+     {
+      "hex": "#160b08",
+      "nom": "noir",
+      "part": 32
+     },
+     {
+      "hex": "#ec1208",
+      "nom": "rouge",
+      "part": 22
+     },
+     {
+      "hex": "#9a3f19",
+      "nom": "orange",
+      "part": 16
+     },
+     {
+      "hex": "#b28445",
+      "nom": "orange",
+      "part": 12
+     },
+     {
+      "hex": "#d2dd86",
+      "nom": "vert",
+      "part": 12
+     },
+     {
+      "hex": "#8f0f0a",
+      "nom": "rouge",
+      "part": 7
+     }
+    ],
+    "luminosite": 57,
+    "saturation": 75
+   },
+   "image1": {
+    "chaud": 57,
+    "contraste": 60,
+    "couleurs": [
+     {
+      "hex": "#1e0816",
+      "nom": "noir",
+      "part": 26
+     },
+     {
+      "hex": "#59312b",
+      "nom": "bordeaux",
+      "part": 21
+     },
+     {
+      "hex": "#b43c36",
+      "nom": "rouge",
+      "part": 16
+     },
+     {
+      "hex": "#b4684d",
+      "nom": "orange",
+      "part": 13
+     },
+     {
+      "hex": "#860d35",
+      "nom": "rose",
+      "part": 12
+     },
+     {
+      "hex": "#dfb478",
+      "nom": "orange",
+      "part": 12
+     }
+    ],
+    "luminosite": 49,
+    "saturation": 70
+   },
+   "image2": {
+    "chaud": 17,
+    "contraste": 45,
+    "couleurs": [
+     {
+      "hex": "#376079",
+      "nom": "bleu",
+      "part": 31
+     },
+     {
+      "hex": "#17224d",
+      "nom": "bleu",
+      "part": 24
+     },
+     {
+      "hex": "#a98085",
+      "nom": "rouge",
+      "part": 15
+     },
+     {
+      "hex": "#494759",
+      "nom": "bleu",
+      "part": 12
+     },
+     {
+      "hex": "#d3c4c5",
+      "nom": "gris",
+      "part": 11
+     },
+     {
+      "hex": "#62667d",
+      "nom": "bleu",
+      "part": 8
+     }
+    ],
+    "luminosite": 51,
+    "saturation": 48
+   },
+   "luminosite": 52,
+   "maj": "2026-12-23",
+   "nom": "Fighting Style RNG",
+   "place": 115065800868151,
+   "saturation": 64
+  },
+  "10791077060": {
+   "chaud": 17,
+   "contraste": 56,
+   "couleurs_principales": [
+    "vert",
+    "jaune",
+    "turquoise",
+    "bordeaux"
+   ],
+   "icone": {
+    "chaud": 17,
+    "contraste": 59,
+    "couleurs": [
+     {
+      "hex": "#0342be",
+      "nom": "bleu",
+      "part": 25
+     },
+     {
+      "hex": "#462436",
+      "nom": "rose",
+      "part": 18
+     },
+     {
+      "hex": "#e3d07c",
+      "nom": "jaune",
+      "part": 16
+     },
+     {
+      "hex": "#43b1bc",
+      "nom": "turquoise",
+      "part": 15
+     },
+     {
+      "hex": "#735d54",
+      "nom": "marron",
+      "part": 13
+     },
+     {
+      "hex": "#e8fe9a",
+      "nom": "vert",
+      "part": 13
+     }
+    ],
+    "luminosite": 77,
+    "saturation": 66
+   },
+   "image1": {
+    "chaud": 18,
+    "contraste": 55,
+    "couleurs": [
+     {
+      "hex": "#372c2c",
+      "nom": "bordeaux",
+      "part": 26
+     },
+     {
+      "hex": "#5c7261",
+      "nom": "vert",
+      "part": 24
+     },
+     {
+      "hex": "#afaf8a",
+      "nom": "jaune",
+      "part": 16
+     },
+     {
+      "hex": "#3aab8d",
+      "nom": "turquoise",
+      "part": 12
+     },
+     {
+      "hex": "#cfe0a7",
+      "nom": "vert",
+      "part": 12
+     },
+     {
+      "hex": "#4ace98",
+      "nom": "vert",
+      "part": 11
+     }
+    ],
+    "luminosite": 64,
+    "saturation": 54
+   },
+   "image2": {
+    "chaud": 16,
+    "contraste": 54,
+    "couleurs": [
+     {
+      "hex": "#9e874b",
+      "nom": "jaune",
+      "part": 22
+     },
+     {
+      "hex": "#dbd7ae",
+      "nom": "jaune",
+      "part": 21
+     },
+     {
+      "hex": "#3a3340",
+      "nom": "violet",
+      "part": 21
+     },
+     {
+      "hex": "#0f8590",
+      "nom": "turquoise",
+      "part": 18
+     },
+     {
+      "hex": "#7fcd72",
+      "nom": "vert",
+      "part": 15
+     },
+     {
+      "hex": "#e5f696",
+      "nom": "vert",
+      "part": 3
+     }
+    ],
+    "luminosite": 73,
+    "saturation": 61
+   },
+   "luminosite": 71,
+   "maj": "2026-12-23",
+   "nom": "Print Money!",
+   "place": 98807297269688,
+   "saturation": 60
+  },
   "10792030278": {
    "chaud": 35,
    "contraste": 55,
@@ -30130,9 +34230,100 @@
    "place": 135865002159779,
    "saturation": 44
   },
+  "10792266653": {
+   "chaud": 38,
+   "contraste": 42,
+   "couleurs_principales": [
+    "turquoise",
+    "orange",
+    "blanc",
+    "marron"
+   ],
+   "icone": {
+    "chaud": 41,
+    "contraste": 44,
+    "couleurs": [
+     {
+      "hex": "#1d7f90",
+      "nom": "turquoise",
+      "part": 22
+     },
+     {
+      "hex": "#e07a45",
+      "nom": "orange",
+      "part": 19
+     },
+     {
+      "hex": "#f6ebd3",
+      "nom": "blanc",
+      "part": 18
+     },
+     {
+      "hex": "#65c4c3",
+      "nom": "turquoise",
+      "part": 15
+     },
+     {
+      "hex": "#f4ba8a",
+      "nom": "orange",
+      "part": 13
+     },
+     {
+      "hex": "#6a442b",
+      "nom": "marron",
+      "part": 13
+     }
+    ],
+    "luminosite": 76,
+    "saturation": 61
+   },
+   "image1": {
+    "chaud": 34,
+    "contraste": 39,
+    "couleurs": [
+     {
+      "hex": "#42adbc",
+      "nom": "turquoise",
+      "part": 25
+     },
+     {
+      "hex": "#e7bfa5",
+      "nom": "orange",
+      "part": 20
+     },
+     {
+      "hex": "#7b5244",
+      "nom": "marron",
+      "part": 19
+     },
+     {
+      "hex": "#efead6",
+      "nom": "blanc",
+      "part": 16
+     },
+     {
+      "hex": "#61898d",
+      "nom": "turquoise",
+      "part": 10
+     },
+     {
+      "hex": "#61d7d4",
+      "nom": "turquoise",
+      "part": 9
+     }
+    ],
+    "luminosite": 76,
+    "saturation": 58
+   },
+   "luminosite": 76,
+   "maj": "2026-12-23",
+   "nom": "Big Wave Surfer",
+   "place": 102004423318071,
+   "saturation": 60
+  },
   "1686885941": {
-   "chaud": 18,
-   "contraste": 40,
+   "chaud": 20,
+   "contraste": 43,
    "couleurs_principales": [
     "blanc",
     "gris",
@@ -30140,42 +34331,42 @@
     "bleu"
    ],
    "icone": {
-    "chaud": 15,
-    "contraste": 40,
+    "chaud": 22,
+    "contraste": 48,
     "couleurs": [
      {
-      "hex": "#a8a3a9",
-      "nom": "gris",
+      "hex": "#8d2224",
+      "nom": "rouge",
       "part": 22
      },
      {
       "hex": "#ffffff",
       "nom": "blanc",
-      "part": 21
-     },
-     {
-      "hex": "#974247",
-      "nom": "rouge",
       "part": 20
      },
      {
-      "hex": "#c8d5db",
+      "hex": "#cad4de",
       "nom": "blanc",
+      "part": 17
+     },
+     {
+      "hex": "#ae9c9e",
+      "nom": "gris",
       "part": 16
      },
      {
-      "hex": "#f9f8fa",
-      "nom": "blanc",
-      "part": 11
+      "hex": "#747f82",
+      "nom": "gris",
+      "part": 14
      },
      {
-      "hex": "#419acb",
-      "nom": "bleu",
-      "part": 10
+      "hex": "#f8f1ee",
+      "nom": "blanc",
+      "part": 12
      }
     ],
-    "luminosite": 82,
-    "saturation": 26
+    "luminosite": 77,
+    "saturation": 24
    },
    "image1": {
     "chaud": 17,
@@ -30253,11 +34444,11 @@
     "luminosite": 74,
     "saturation": 21
    },
-   "luminosite": 76,
+   "luminosite": 75,
    "maj": "2026-12-23",
    "nom": "Brookhaven RP (test et repère)",
    "place": 4924922222,
-   "saturation": 24
+   "saturation": 23
   },
   "2729513759": {
    "chaud": 21,
@@ -31804,53 +35995,91 @@
    "saturation": 61
   },
   "9800616505": {
-   "chaud": 10,
-   "contraste": 61,
+   "chaud": 3,
+   "contraste": 49,
    "couleurs_principales": [
-    "noir",
     "bleu",
+    "rose",
     "violet",
-    "rose"
+    "noir"
    ],
    "icone": {
     "chaud": 2,
-    "contraste": 65,
+    "contraste": 64,
     "couleurs": [
      {
-      "hex": "#0c0c3f",
+      "hex": "#090a43",
       "nom": "bleu",
-      "part": 26
+      "part": 24
      },
      {
-      "hex": "#331083",
-      "nom": "violet",
+      "hex": "#270c80",
+      "nom": "bleu",
       "part": 22
      },
      {
-      "hex": "#a014aa",
+      "hex": "#913b9e",
       "nom": "rose",
-      "part": 19
+      "part": 17
      },
      {
-      "hex": "#b7e1e3",
+      "hex": "#c6ebe4",
       "nom": "turquoise",
-      "part": 13
+      "part": 14
      },
      {
-      "hex": "#929ec5",
+      "hex": "#7f99c8",
       "nom": "bleu",
-      "part": 13
+      "part": 12
      },
      {
-      "hex": "#87409f",
+      "hex": "#7912a8",
       "nom": "violet",
-      "part": 7
+      "part": 11
      }
     ],
-    "luminosite": 62,
-    "saturation": 64
+    "luminosite": 63,
+    "saturation": 66
    },
    "image1": {
+    "chaud": 0,
+    "contraste": 17,
+    "couleurs": [
+     {
+      "hex": "#0e7fd8",
+      "nom": "bleu",
+      "part": 29
+     },
+     {
+      "hex": "#9fc1f8",
+      "nom": "bleu",
+      "part": 22
+     },
+     {
+      "hex": "#a7c6fb",
+      "nom": "bleu",
+      "part": 17
+     },
+     {
+      "hex": "#d8effe",
+      "nom": "blanc",
+      "part": 12
+     },
+     {
+      "hex": "#61a5e7",
+      "nom": "bleu",
+      "part": 10
+     },
+     {
+      "hex": "#b6d1fb",
+      "nom": "bleu",
+      "part": 10
+     }
+    ],
+    "luminosite": 93,
+    "saturation": 51
+   },
+   "image2": {
     "chaud": 6,
     "contraste": 67,
     "couleurs": [
@@ -31888,45 +36117,7 @@
     "luminosite": 52,
     "saturation": 77
    },
-   "image2": {
-    "chaud": 21,
-    "contraste": 51,
-    "couleurs": [
-     {
-      "hex": "#020204",
-      "nom": "noir",
-      "part": 24
-     },
-     {
-      "hex": "#09070a",
-      "nom": "noir",
-      "part": 23
-     },
-     {
-      "hex": "#4f3633",
-      "nom": "bordeaux",
-      "part": 18
-     },
-     {
-      "hex": "#311a1a",
-      "nom": "bordeaux",
-      "part": 16
-     },
-     {
-      "hex": "#1b0607",
-      "nom": "noir",
-      "part": 10
-     },
-     {
-      "hex": "#9e876c",
-      "nom": "orange",
-      "part": 9
-     }
-    ],
-    "luminosite": 21,
-    "saturation": 53
-   },
-   "luminosite": 45,
+   "luminosite": 69,
    "maj": "2026-12-23",
    "nom": "Beat Battle",
    "place": 75605211243454,
@@ -32062,5 +36253,5 @@
    "saturation": 65
   }
  },
- "maj_utc": "2026-12-23T12:01:23Z"
+ "maj_utc": "2026-12-23T18:53:06Z"
 }
