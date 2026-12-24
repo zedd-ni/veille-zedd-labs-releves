@@ -91,7 +91,7 @@
   "2026-S48": [
    [
     "don t",
-    2
+    3
    ],
    [
     "kart khaos",
@@ -262,15 +262,15 @@
     1
    ],
    [
+    "k4os",
+    1
+   ],
+   [
     "third option",
     1
    ],
    [
     "fly a",
-    1
-   ],
-   [
-    "crush an",
     1
    ]
   ],
@@ -281,6 +281,10 @@
    ],
    [
     "ragdoll sculpt",
+    1
+   ],
+   [
+    "name everything",
     1
    ],
    [
@@ -320,19 +324,15 @@
     1
    ],
    [
+    "evil levy",
+    1
+   ],
+   [
     "steal a",
     1
    ],
    [
     "calculate playtime",
-    1
-   ],
-   [
-    "fight a",
-    1
-   ],
-   [
-    "rhythm system",
     1
    ]
   ],
@@ -340,11 +340,19 @@
    [
     "big wave",
     1
+   ],
+   [
+    "winter drift",
+    1
+   ],
+   [
+    "jolly crownfall",
+    1
    ]
   ]
  },
- "jeux_tires": 287,
- "mis_a_jour_utc": "2026-12-23T23:30:12Z",
+ "jeux_tires": 315,
+ "mis_a_jour_utc": "2026-12-24T06:43:19Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
   "Action": {
@@ -379,6 +387,12 @@
    "plus_de_1000": 0,
    "tires": 3
   },
+  "Adventure / Story": {
+   "exemples_1000": [],
+   "plus_de_100": 0,
+   "plus_de_1000": 0,
+   "tires": 1
+  },
   "All": {
    "exemples_1000": [],
    "plus_de_100": 0,
@@ -389,7 +403,7 @@
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 6
+   "tires": 8
   },
   "Entertainment / Music & Audio": {
    "exemples_1000": [],
@@ -431,13 +445,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "Party & Casual": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 7
+   "tires": 8
   },
   "Party & Casual / Coloring & Drawing": {
    "exemples_1000": [],
@@ -449,13 +463,15 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "Party & Casual / Quiz": {
-   "exemples_1000": [],
-   "plus_de_100": 0,
-   "plus_de_1000": 0,
-   "tires": 1
+   "exemples_1000": [
+    "🎄Don't Match Answers❄️"
+   ],
+   "plus_de_100": 1,
+   "plus_de_1000": 1,
+   "tires": 2
   },
   "Puzzle": {
    "exemples_1000": [],
@@ -479,7 +495,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 4
+   "tires": 5
   },
   "RPG / Open World & Survival RPG": {
    "exemples_1000": [],
@@ -503,7 +519,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Shooter / Deathmatch Shooter": {
    "exemples_1000": [],
@@ -527,13 +543,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Simulation": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 28
+   "tires": 29
   },
   "Simulation / Idle": {
    "exemples_1000": [],
@@ -545,7 +561,7 @@
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 41
+   "tires": 44
   },
   "Simulation / Physics Sim": {
    "exemples_1000": [
@@ -553,7 +569,7 @@
    ],
    "plus_de_100": 1,
    "plus_de_1000": 1,
-   "tires": 4
+   "tires": 5
   },
   "Simulation / Sandbox": {
    "exemples_1000": [],
@@ -565,7 +581,7 @@
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 45
+   "tires": 54
   },
   "Simulation / Vehicle Sim": {
    "exemples_1000": [],
@@ -577,7 +593,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 7
+   "tires": 8
   },
   "Sports & Racing": {
    "exemples_1000": [],
@@ -589,7 +605,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Sports & Racing / Sports": {
    "exemples_1000": [],
@@ -607,7 +623,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Strategy / Tower Defense": {
    "exemples_1000": [],
@@ -619,7 +635,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 8
+   "tires": 9
   },
   "Survival / 1 vs All": {
    "exemples_1000": [],
