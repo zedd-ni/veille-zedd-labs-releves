@@ -1,5 +1,5 @@
 {
- "dernier_suivi_utc": "2026-12-25T06:57:30Z",
+ "dernier_suivi_utc": "2026-12-25T18:59:49Z",
  "dernier_tirage_utc": "2026-12-25T06:57:30Z",
  "erreur": null,
  "erreurs": [
@@ -14,10 +14,7 @@
   "HTTP Error 429: Too Many Requests",
   "HTTP Error 429: Too Many Requests"
  ],
- "erreurs_suivi": [
-  "HTTP Error 429: Too Many Requests",
-  "HTTP Error 429: Too Many Requests"
- ],
+ "erreurs_suivi": [],
  "historique": [
   {
    "crees_30j": 2396,
