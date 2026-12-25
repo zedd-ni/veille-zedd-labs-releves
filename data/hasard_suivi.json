@@ -1,12 +1,4 @@
 {
- "0": {
-  "2026-12-24": {
-   "favoris": 0,
-   "max": 0,
-   "releves": 1,
-   "visites": 0
-  }
- },
  "10776851212": {
   "2026-12-16": {
    "favoris": 105,
@@ -3817,6 +3809,12 @@
    "max": 0,
    "releves": 2,
    "visites": 203
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 203
   }
  },
  "10779157172": {
@@ -3873,6 +3871,20 @@
    "max": 0,
    "releves": 2,
    "visites": 224
+  },
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 0,
+   "releves": 1,
+   "visites": 224
+  }
+ },
+ "10779168120": {
+  "2026-12-25": {
+   "favoris": 19,
+   "max": 0,
+   "releves": 1,
+   "visites": 1171
   }
  },
  "10779179216": {
@@ -3892,6 +3904,12 @@
    "favoris": 1,
    "max": 0,
    "releves": 2,
+   "visites": 123
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
    "visites": 123
   }
  },
@@ -3913,6 +3931,12 @@
    "max": 0,
    "releves": 2,
    "visites": 100
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 100
   }
  },
  "10779216090": {
@@ -3933,6 +3957,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1405
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 1407
   }
  },
  "10779218661": {
@@ -3983,6 +4013,12 @@
    "max": 7,
    "releves": 2,
    "visites": 27211
+  },
+  "2026-12-25": {
+   "favoris": 206,
+   "max": 14,
+   "releves": 1,
+   "visites": 27754
   }
  },
  "10779222688": {
@@ -4033,6 +4069,12 @@
    "max": 0,
    "releves": 2,
    "visites": 109
+  },
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
+   "visites": 109
   }
  },
  "10779255032": {
@@ -4059,6 +4101,12 @@
    "max": 0,
    "releves": 2,
    "visites": 307
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 314
   }
  },
  "10779265682": {
@@ -4079,6 +4127,12 @@
    "max": 0,
    "releves": 2,
    "visites": 149
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 150
   }
  },
  "10779268309": {
@@ -4135,6 +4189,12 @@
    "max": 1,
    "releves": 2,
    "visites": 11829
+  },
+  "2026-12-25": {
+   "favoris": 118,
+   "max": 0,
+   "releves": 1,
+   "visites": 11849
   }
  },
  "10779278453": {
@@ -4148,6 +4208,12 @@
    "favoris": 1,
    "max": 0,
    "releves": 2,
+   "visites": 142
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
    "visites": 142
   }
  },
@@ -4199,6 +4265,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1812
+  },
+  "2026-12-25": {
+   "favoris": 10,
+   "max": 0,
+   "releves": 1,
+   "visites": 1812
   }
  },
  "10779289466": {
@@ -4206,6 +4278,12 @@
    "favoris": 12,
    "max": 0,
    "releves": 2,
+   "visites": 528
+  },
+  "2026-12-25": {
+   "favoris": 12,
+   "max": 0,
+   "releves": 1,
    "visites": 528
   }
  },
@@ -4233,6 +4311,12 @@
    "max": 0,
    "releves": 2,
    "visites": 216
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 217
   }
  },
  "10779307166": {
@@ -4289,6 +4373,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1100
+  },
+  "2026-12-25": {
+   "favoris": 16,
+   "max": 0,
+   "releves": 1,
+   "visites": 1100
   }
  },
  "10779315720": {
@@ -4321,6 +4411,12 @@
    "max": 0,
    "releves": 2,
    "visites": 3067
+  },
+  "2026-12-25": {
+   "favoris": 53,
+   "max": 0,
+   "releves": 1,
+   "visites": 3164
   }
  },
  "10779328493": {
@@ -4365,6 +4461,12 @@
    "max": 0,
    "releves": 2,
    "visites": 2772
+  },
+  "2026-12-25": {
+   "favoris": 56,
+   "max": 0,
+   "releves": 1,
+   "visites": 2775
   }
  },
  "10779333771": {
@@ -4384,6 +4486,12 @@
    "favoris": 10,
    "max": 0,
    "releves": 2,
+   "visites": 352
+  },
+  "2026-12-25": {
+   "favoris": 10,
+   "max": 0,
+   "releves": 1,
    "visites": 352
   }
  },
@@ -4423,6 +4531,12 @@
    "max": 0,
    "releves": 2,
    "visites": 658
+  },
+  "2026-12-25": {
+   "favoris": 13,
+   "max": 0,
+   "releves": 1,
+   "visites": 658
   }
  },
  "10779368216": {
@@ -4461,6 +4575,12 @@
    "max": 13,
    "releves": 2,
    "visites": 5626
+  },
+  "2026-12-25": {
+   "favoris": 106,
+   "max": 0,
+   "releves": 1,
+   "visites": 5950
   }
  },
  "10779385605": {
@@ -4499,6 +4619,12 @@
    "max": 0,
    "releves": 2,
    "visites": 204
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 209
   }
  },
  "10779392313": {
@@ -4513,6 +4639,12 @@
    "max": 0,
    "releves": 2,
    "visites": 684
+  },
+  "2026-12-25": {
+   "favoris": 9,
+   "max": 0,
+   "releves": 1,
+   "visites": 688
   }
  },
  "10779396050": {
@@ -4563,6 +4695,12 @@
    "max": 0,
    "releves": 2,
    "visites": 301
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 301
   }
  },
  "10779409251": {
@@ -4583,6 +4721,12 @@
    "max": 2,
    "releves": 2,
    "visites": 405
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 455
   }
  },
  "10779414736": {
@@ -4591,6 +4735,12 @@
    "max": 1,
    "releves": 2,
    "visites": 1758
+  },
+  "2026-12-25": {
+   "favoris": 39,
+   "max": 0,
+   "releves": 1,
+   "visites": 1796
   }
  },
  "10779416823": {
@@ -4635,6 +4785,20 @@
    "max": 0,
    "releves": 2,
    "visites": 58831
+  },
+  "2026-12-25": {
+   "favoris": 412,
+   "max": 0,
+   "releves": 1,
+   "visites": 58873
+  }
+ },
+ "10779441434": {
+  "2026-12-25": {
+   "favoris": 108,
+   "max": 0,
+   "releves": 1,
+   "visites": 26790
   }
  },
  "10779447933": {
@@ -4667,6 +4831,20 @@
    "max": 0,
    "releves": 2,
    "visites": 1818
+  },
+  "2026-12-25": {
+   "favoris": 37,
+   "max": 0,
+   "releves": 1,
+   "visites": 1818
+  }
+ },
+ "10779452712": {
+  "2026-12-25": {
+   "favoris": 10,
+   "max": 0,
+   "releves": 1,
+   "visites": 1553
   }
  },
  "10779476517": {
@@ -4675,6 +4853,12 @@
    "max": 0,
    "releves": 2,
    "visites": 388
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 669
   }
  },
  "10779484371": {
@@ -4701,6 +4885,12 @@
    "max": 0,
    "releves": 2,
    "visites": 2198
+  },
+  "2026-12-25": {
+   "favoris": 17,
+   "max": 0,
+   "releves": 1,
+   "visites": 2199
   }
  },
  "10779495673": {
@@ -4709,6 +4899,12 @@
    "max": 8214,
    "releves": 2,
    "visites": 5762739
+  },
+  "2026-12-25": {
+   "favoris": 102390,
+   "max": 5380,
+   "releves": 1,
+   "visites": 6166286
   }
  },
  "10779497537": {
@@ -4716,6 +4912,12 @@
    "favoris": 0,
    "max": 0,
    "releves": 2,
+   "visites": 695
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
    "visites": 695
   }
  },
@@ -4761,6 +4963,12 @@
    "max": 0,
    "releves": 2,
    "visites": 2034
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 2034
   }
  },
  "10779569821": {
@@ -4799,6 +5007,12 @@
    "max": 0,
    "releves": 2,
    "visites": 269
+  },
+  "2026-12-25": {
+   "favoris": 18,
+   "max": 0,
+   "releves": 1,
+   "visites": 269
   }
  },
  "10779627799": {
@@ -4824,6 +5038,12 @@
    "favoris": 1,
    "max": 0,
    "releves": 2,
+   "visites": 112
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
    "visites": 112
   }
  },
@@ -4857,6 +5077,12 @@
    "max": 0,
    "releves": 2,
    "visites": 483
+  },
+  "2026-12-25": {
+   "favoris": 17,
+   "max": 0,
+   "releves": 1,
+   "visites": 483
   }
  },
  "10779736205": {
@@ -4870,6 +5096,12 @@
    "favoris": 6,
    "max": 0,
    "releves": 2,
+   "visites": 454
+  },
+  "2026-12-25": {
+   "favoris": 6,
+   "max": 0,
+   "releves": 1,
    "visites": 454
   }
  },
@@ -4890,6 +5122,12 @@
    "favoris": 4,
    "max": 0,
    "releves": 2,
+   "visites": 1024
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
    "visites": 1024
   }
  },
@@ -4935,6 +5173,12 @@
    "max": 1,
    "releves": 2,
    "visites": 1757
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 1767
   }
  },
  "10779831357": {
@@ -4961,6 +5205,12 @@
    "max": 0,
    "releves": 2,
    "visites": 386
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 386
   }
  },
  "10779835887": {
@@ -4981,6 +5231,12 @@
    "max": 8,
    "releves": 2,
    "visites": 31402
+  },
+  "2026-12-25": {
+   "favoris": 137,
+   "max": 1,
+   "releves": 1,
+   "visites": 31809
   }
  },
  "10779850239": {
@@ -5037,6 +5293,12 @@
    "max": 0,
    "releves": 2,
    "visites": 232
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 232
   }
  },
  "10779855764": {
@@ -5068,6 +5330,12 @@
    "favoris": 0,
    "max": 0,
    "releves": 2,
+   "visites": 113
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
    "visites": 113
   }
  },
@@ -5119,6 +5387,12 @@
    "max": 0,
    "releves": 2,
    "visites": 124
+  },
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
+   "visites": 124
   }
  },
  "10779876525": {
@@ -5132,6 +5406,12 @@
    "favoris": 15,
    "max": 0,
    "releves": 2,
+   "visites": 1767
+  },
+  "2026-12-25": {
+   "favoris": 15,
+   "max": 0,
+   "releves": 1,
    "visites": 1767
   }
  },
@@ -5183,6 +5463,28 @@
    "max": 0,
    "releves": 2,
    "visites": 450
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 450
+  }
+ },
+ "10779884287": {
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 173
+  }
+ },
+ "10779890603": {
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 284
   }
  },
  "10779895573": {
@@ -5221,6 +5523,20 @@
    "max": 0,
    "releves": 2,
    "visites": 714
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 714
+  }
+ },
+ "10779898869": {
+  "2026-12-25": {
+   "favoris": 63,
+   "max": 0,
+   "releves": 1,
+   "visites": 1252
   }
  },
  "10779909485": {
@@ -5234,6 +5550,12 @@
    "favoris": 21,
    "max": 0,
    "releves": 2,
+   "visites": 749
+  },
+  "2026-12-25": {
+   "favoris": 21,
+   "max": 0,
+   "releves": 1,
    "visites": 749
   }
  },
@@ -5285,6 +5607,12 @@
    "max": 0,
    "releves": 2,
    "visites": 432
+  },
+  "2026-12-25": {
+   "favoris": 8,
+   "max": 0,
+   "releves": 1,
+   "visites": 432
   }
  },
  "10779930435": {
@@ -5323,6 +5651,12 @@
    "max": 21,
    "releves": 2,
    "visites": 16650
+  },
+  "2026-12-25": {
+   "favoris": 193,
+   "max": 9,
+   "releves": 1,
+   "visites": 18111
   }
  },
  "10779931052": {
@@ -5337,6 +5671,28 @@
    "max": 0,
    "releves": 2,
    "visites": 1046
+  },
+  "2026-12-25": {
+   "favoris": 6,
+   "max": 0,
+   "releves": 1,
+   "visites": 1046
+  }
+ },
+ "10779938814": {
+  "2026-12-25": {
+   "favoris": 19,
+   "max": 0,
+   "releves": 1,
+   "visites": 1059
+  }
+ },
+ "10779942668": {
+  "2026-12-25": {
+   "favoris": 11,
+   "max": 1,
+   "releves": 1,
+   "visites": 1018
   }
  },
  "10779952664": {
@@ -5381,6 +5737,12 @@
    "max": 0,
    "releves": 2,
    "visites": 118
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 118
   }
  },
  "10779956282": {
@@ -5419,6 +5781,20 @@
    "max": 5,
    "releves": 2,
    "visites": 6623
+  },
+  "2026-12-25": {
+   "favoris": 255,
+   "max": 0,
+   "releves": 1,
+   "visites": 6678
+  }
+ },
+ "10779973870": {
+  "2026-12-25": {
+   "favoris": 696,
+   "max": 0,
+   "releves": 1,
+   "visites": 31740
   }
  },
  "10780102234": {
@@ -5463,6 +5839,12 @@
    "max": 0,
    "releves": 2,
    "visites": 5031
+  },
+  "2026-12-25": {
+   "favoris": 15,
+   "max": 0,
+   "releves": 1,
+   "visites": 5034
   }
  },
  "10780110421": {
@@ -5519,6 +5901,12 @@
    "max": 0,
    "releves": 2,
    "visites": 850
+  },
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 0,
+   "releves": 1,
+   "visites": 850
   }
  },
  "10780128341": {
@@ -5557,6 +5945,12 @@
    "max": 1,
    "releves": 2,
    "visites": 2259
+  },
+  "2026-12-25": {
+   "favoris": 108,
+   "max": 0,
+   "releves": 1,
+   "visites": 2272
   }
  },
  "10780131473": {
@@ -5571,6 +5965,12 @@
    "max": 0,
    "releves": 2,
    "visites": 361
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 372
   }
  },
  "10780133893": {
@@ -5590,6 +5990,12 @@
    "favoris": 4,
    "max": 0,
    "releves": 2,
+   "visites": 258
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
    "visites": 258
   }
  },
@@ -5641,6 +6047,12 @@
    "max": 0,
    "releves": 2,
    "visites": 692
+  },
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
+   "visites": 692
   }
  },
  "10780172200": {
@@ -5679,6 +6091,12 @@
    "max": 2,
    "releves": 2,
    "visites": 556
+  },
+  "2026-12-25": {
+   "favoris": 26,
+   "max": 0,
+   "releves": 1,
+   "visites": 576
   }
  },
  "10780187634": {
@@ -5735,6 +6153,20 @@
    "max": 0,
    "releves": 2,
    "visites": 435
+  },
+  "2026-12-25": {
+   "favoris": 8,
+   "max": 0,
+   "releves": 1,
+   "visites": 435
+  }
+ },
+ "10780200185": {
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 158
   }
  },
  "10780228224": {
@@ -5785,6 +6217,12 @@
    "max": 0,
    "releves": 2,
    "visites": 219
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 219
   }
  },
  "10780258369": {
@@ -5823,6 +6261,20 @@
    "max": 0,
    "releves": 2,
    "visites": 240
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 240
+  }
+ },
+ "10780267096": {
+  "2026-12-25": {
+   "favoris": 58,
+   "max": 0,
+   "releves": 1,
+   "visites": 1151
   }
  },
  "10780281172": {
@@ -5860,6 +6312,12 @@
    "favoris": 23,
    "max": 0,
    "releves": 2,
+   "visites": 345
+  },
+  "2026-12-25": {
+   "favoris": 23,
+   "max": 0,
+   "releves": 1,
    "visites": 345
   }
  },
@@ -5899,6 +6357,12 @@
    "max": 201,
    "releves": 2,
    "visites": 104893
+  },
+  "2026-12-25": {
+   "favoris": 406,
+   "max": 268,
+   "releves": 1,
+   "visites": 116721
   }
  },
  "10780289453": {
@@ -5924,6 +6388,12 @@
    "favoris": 7,
    "max": 0,
    "releves": 2,
+   "visites": 529
+  },
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 0,
+   "releves": 1,
    "visites": 529
   }
  },
@@ -5969,6 +6439,12 @@
    "max": 0,
    "releves": 2,
    "visites": 326
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 326
   }
  },
  "10780351577": {
@@ -5995,6 +6471,12 @@
    "max": 0,
    "releves": 2,
    "visites": 122
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 122
   }
  },
  "10780428967": {
@@ -6003,6 +6485,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1867
+  },
+  "2026-12-25": {
+   "favoris": 30,
+   "max": 1,
+   "releves": 1,
+   "visites": 1995
   }
  },
  "10780458384": {
@@ -6017,6 +6505,12 @@
    "max": 25,
    "releves": 2,
    "visites": 13346
+  },
+  "2026-12-25": {
+   "favoris": 132,
+   "max": 7,
+   "releves": 1,
+   "visites": 17347
   }
  },
  "10780465950": {
@@ -6037,6 +6531,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1104
+  },
+  "2026-12-25": {
+   "favoris": 34,
+   "max": 0,
+   "releves": 1,
+   "visites": 1104
   }
  },
  "10780471114": {
@@ -6050,6 +6550,12 @@
    "favoris": 2,
    "max": 0,
    "releves": 2,
+   "visites": 245
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
    "visites": 245
   }
  },
@@ -6094,6 +6600,12 @@
    "favoris": 13,
    "max": 0,
    "releves": 2,
+   "visites": 847
+  },
+  "2026-12-25": {
+   "favoris": 13,
+   "max": 0,
+   "releves": 1,
    "visites": 847
   }
  },
@@ -6145,6 +6657,12 @@
    "max": 44,
    "releves": 2,
    "visites": 45542
+  },
+  "2026-12-25": {
+   "favoris": 785,
+   "max": 25,
+   "releves": 1,
+   "visites": 48312
   }
  },
  "10780543622": {
@@ -6189,6 +6707,12 @@
    "max": 21,
    "releves": 2,
    "visites": 8927
+  },
+  "2026-12-25": {
+   "favoris": 1167,
+   "max": 13,
+   "releves": 1,
+   "visites": 10085
   }
  },
  "10780551586": {
@@ -6209,6 +6733,12 @@
    "max": 0,
    "releves": 2,
    "visites": 325
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 333
   }
  },
  "10780572725": {
@@ -6253,6 +6783,20 @@
    "max": 1,
    "releves": 2,
    "visites": 83352
+  },
+  "2026-12-25": {
+   "favoris": 2802,
+   "max": 0,
+   "releves": 1,
+   "visites": 83582
+  }
+ },
+ "10780574023": {
+  "2026-12-25": {
+   "favoris": 6,
+   "max": 0,
+   "releves": 1,
+   "visites": 553
   }
  },
  "10780607661": {
@@ -6290,6 +6834,12 @@
    "favoris": 27,
    "max": 0,
    "releves": 2,
+   "visites": 5545
+  },
+  "2026-12-25": {
+   "favoris": 27,
+   "max": 0,
+   "releves": 1,
    "visites": 5545
   }
  },
@@ -6335,6 +6885,12 @@
    "max": 0,
    "releves": 2,
    "visites": 407
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 411
   }
  },
  "10780649409": {
@@ -6342,6 +6898,12 @@
    "favoris": 0,
    "max": 0,
    "releves": 2,
+   "visites": 184
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
    "visites": 184
   }
  },
@@ -6405,6 +6967,12 @@
    "max": 0,
    "releves": 2,
    "visites": 13418
+  },
+  "2026-12-25": {
+   "favoris": 101,
+   "max": 0,
+   "releves": 1,
+   "visites": 13424
   }
  },
  "10780656420": {
@@ -6461,6 +7029,20 @@
    "max": 0,
    "releves": 2,
    "visites": 3410
+  },
+  "2026-12-25": {
+   "favoris": 14,
+   "max": 0,
+   "releves": 1,
+   "visites": 3410
+  }
+ },
+ "10780694942": {
+  "2026-12-25": {
+   "favoris": 41,
+   "max": 7,
+   "releves": 1,
+   "visites": 20826
   }
  },
  "10780713336": {
@@ -6469,6 +7051,20 @@
    "max": 5,
    "releves": 2,
    "visites": 120360
+  },
+  "2026-12-25": {
+   "favoris": 5937,
+   "max": 2,
+   "releves": 1,
+   "visites": 120504
+  }
+ },
+ "10780753175": {
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 121
   }
  },
  "10780766003": {
@@ -6525,6 +7121,12 @@
    "max": 10,
    "releves": 2,
    "visites": 33034
+  },
+  "2026-12-25": {
+   "favoris": 123,
+   "max": 1,
+   "releves": 1,
+   "visites": 33477
   }
  },
  "10780803213": {
@@ -6569,6 +7171,12 @@
    "max": 0,
    "releves": 2,
    "visites": 2630
+  },
+  "2026-12-25": {
+   "favoris": 145,
+   "max": 0,
+   "releves": 1,
+   "visites": 2630
   }
  },
  "10780826852": {
@@ -6595,6 +7203,20 @@
    "max": 0,
    "releves": 2,
    "visites": 1547
+  },
+  "2026-12-25": {
+   "favoris": 20,
+   "max": 0,
+   "releves": 1,
+   "visites": 1550
+  }
+ },
+ "10780921359": {
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 208
   }
  },
  "10781001145": {
@@ -6651,6 +7273,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1386
+  },
+  "2026-12-25": {
+   "favoris": 22,
+   "max": 0,
+   "releves": 1,
+   "visites": 1387
   }
  },
  "10781018037": {
@@ -6707,6 +7335,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1229
+  },
+  "2026-12-25": {
+   "favoris": 11,
+   "max": 0,
+   "releves": 1,
+   "visites": 1229
   }
  },
  "10781026089": {
@@ -6751,6 +7385,12 @@
    "max": 1,
    "releves": 2,
    "visites": 12272
+  },
+  "2026-12-25": {
+   "favoris": 268,
+   "max": 1,
+   "releves": 1,
+   "visites": 12313
   }
  },
  "10781028175": {
@@ -6758,6 +7398,12 @@
    "favoris": 2,
    "max": 0,
    "releves": 2,
+   "visites": 219
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
    "visites": 219
   }
  },
@@ -6815,6 +7461,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1590
+  },
+  "2026-12-25": {
+   "favoris": 16,
+   "max": 0,
+   "releves": 1,
+   "visites": 1593
   }
  },
  "10781054346": {
@@ -6841,6 +7493,12 @@
    "max": 0,
    "releves": 2,
    "visites": 131
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 131
   }
  },
  "10781075724": {
@@ -6848,6 +7506,12 @@
    "favoris": 1,
    "max": 0,
    "releves": 2,
+   "visites": 359
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
    "visites": 359
   }
  },
@@ -6887,6 +7551,12 @@
    "max": 0,
    "releves": 2,
    "visites": 3195
+  },
+  "2026-12-25": {
+   "favoris": 18,
+   "max": 0,
+   "releves": 1,
+   "visites": 3198
   }
  },
  "10781153492": {
@@ -6913,6 +7583,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1165
+  },
+  "2026-12-25": {
+   "favoris": 11,
+   "max": 0,
+   "releves": 1,
+   "visites": 1169
   }
  },
  "10781158005": {
@@ -6969,6 +7645,12 @@
    "max": 29,
    "releves": 2,
    "visites": 16572
+  },
+  "2026-12-25": {
+   "favoris": 40,
+   "max": 45,
+   "releves": 1,
+   "visites": 17645
   }
  },
  "10781168165": {
@@ -6976,6 +7658,12 @@
    "favoris": 17,
    "max": 0,
    "releves": 2,
+   "visites": 858
+  },
+  "2026-12-25": {
+   "favoris": 17,
+   "max": 0,
+   "releves": 1,
    "visites": 858
   }
  },
@@ -7003,6 +7691,12 @@
    "max": 0,
    "releves": 2,
    "visites": 7834
+  },
+  "2026-12-25": {
+   "favoris": 280,
+   "max": 0,
+   "releves": 1,
+   "visites": 7840
   }
  },
  "10781186466": {
@@ -7046,6 +7740,12 @@
    "favoris": 5,
    "max": 0,
    "releves": 2,
+   "visites": 148
+  },
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
    "visites": 148
   }
  },
@@ -7091,6 +7791,12 @@
    "max": 0,
    "releves": 2,
    "visites": 121
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 121
   }
  },
  "10781200429": {
@@ -7098,6 +7804,12 @@
    "favoris": 2,
    "max": 0,
    "releves": 2,
+   "visites": 372
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
    "visites": 372
   }
  },
@@ -7118,6 +7830,12 @@
    "favoris": 2,
    "max": 0,
    "releves": 2,
+   "visites": 718
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
    "visites": 718
   }
  },
@@ -7151,6 +7869,12 @@
    "max": 0,
    "releves": 2,
    "visites": 231
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 231
   }
  },
  "10781290539": {
@@ -7171,6 +7895,20 @@
    "max": 0,
    "releves": 2,
    "visites": 474
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 475
+  }
+ },
+ "10781290619": {
+  "2026-12-25": {
+   "favoris": 27,
+   "max": 0,
+   "releves": 1,
+   "visites": 3998
   }
  },
  "10781291961": {
@@ -7185,6 +7923,12 @@
    "max": 0,
    "releves": 2,
    "visites": 191
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 199
   }
  },
  "10781317721": {
@@ -7199,6 +7943,12 @@
    "max": 5,
    "releves": 2,
    "visites": 17952
+  },
+  "2026-12-25": {
+   "favoris": 112,
+   "max": 6,
+   "releves": 1,
+   "visites": 19712
   }
  },
  "10781352124": {
@@ -7249,6 +7999,12 @@
    "max": 0,
    "releves": 2,
    "visites": 592
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 593
   }
  },
  "10781401217": {
@@ -7256,6 +8012,12 @@
    "favoris": 6,
    "max": 0,
    "releves": 2,
+   "visites": 293
+  },
+  "2026-12-25": {
+   "favoris": 6,
+   "max": 0,
+   "releves": 1,
    "visites": 293
   }
  },
@@ -7301,6 +8063,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1731
+  },
+  "2026-12-25": {
+   "favoris": 98,
+   "max": 0,
+   "releves": 1,
+   "visites": 1732
   }
  },
  "10781436139": {
@@ -7321,6 +8089,20 @@
    "max": 8,
    "releves": 2,
    "visites": 11510
+  },
+  "2026-12-25": {
+   "favoris": 37,
+   "max": 0,
+   "releves": 1,
+   "visites": 11581
+  }
+ },
+ "10781442766": {
+  "2026-12-25": {
+   "favoris": 7657,
+   "max": 348,
+   "releves": 1,
+   "visites": 267123
   }
  },
  "10781447370": {
@@ -7371,6 +8153,12 @@
    "max": 0,
    "releves": 2,
    "visites": 338
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 338
   }
  },
  "10781448085": {
@@ -7403,6 +8191,12 @@
    "max": 2,
    "releves": 2,
    "visites": 3795
+  },
+  "2026-12-25": {
+   "favoris": 133,
+   "max": 0,
+   "releves": 1,
+   "visites": 3977
   }
  },
  "10781475761": {
@@ -7411,6 +8205,12 @@
    "max": 0,
    "releves": 2,
    "visites": 791
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 793
   }
  },
  "10781486681": {
@@ -7461,6 +8261,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1862
+  },
+  "2026-12-25": {
+   "favoris": 8,
+   "max": 0,
+   "releves": 1,
+   "visites": 1862
   }
  },
  "10781544530": {
@@ -7493,6 +8299,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1585
+  },
+  "2026-12-25": {
+   "favoris": 9,
+   "max": 0,
+   "releves": 1,
+   "visites": 1589
   }
  },
  "10781618564": {
@@ -7524,6 +8336,12 @@
    "favoris": 4,
    "max": 0,
    "releves": 2,
+   "visites": 179
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
    "visites": 179
   }
  },
@@ -7587,6 +8405,12 @@
    "max": 0,
    "releves": 2,
    "visites": 111
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 111
   }
  },
  "10781684080": {
@@ -7613,6 +8437,12 @@
    "max": 0,
    "releves": 2,
    "visites": 779
+  },
+  "2026-12-25": {
+   "favoris": 58,
+   "max": 0,
+   "releves": 1,
+   "visites": 780
   }
  },
  "10781732037": {
@@ -7621,6 +8451,12 @@
    "max": 0,
    "releves": 2,
    "visites": 269
+  },
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 0,
+   "releves": 1,
+   "visites": 271
   }
  },
  "10781840544": {
@@ -7652,6 +8488,12 @@
    "favoris": 4,
    "max": 0,
    "releves": 2,
+   "visites": 223
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
    "visites": 223
   }
  },
@@ -7691,6 +8533,12 @@
    "max": 0,
    "releves": 2,
    "visites": 166
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 167
   }
  },
  "10781886967": {
@@ -7722,6 +8570,12 @@
    "favoris": 2,
    "max": 0,
    "releves": 2,
+   "visites": 121
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
    "visites": 121
   }
  },
@@ -7773,6 +8627,12 @@
    "max": 3,
    "releves": 2,
    "visites": 9465
+  },
+  "2026-12-25": {
+   "favoris": 573,
+   "max": 3,
+   "releves": 1,
+   "visites": 9593
   }
  },
  "10781922760": {
@@ -7823,6 +8683,20 @@
    "max": 0,
    "releves": 2,
    "visites": 224
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 226
+  }
+ },
+ "10781931305": {
+  "2026-12-25": {
+   "favoris": 19,
+   "max": 0,
+   "releves": 1,
+   "visites": 628
   }
  },
  "10781940255": {
@@ -7873,6 +8747,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1526
+  },
+  "2026-12-25": {
+   "favoris": 11,
+   "max": 0,
+   "releves": 1,
+   "visites": 1527
   }
  },
  "10781986732": {
@@ -7929,6 +8809,12 @@
    "max": 0,
    "releves": 2,
    "visites": 137
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 137
   }
  },
  "10781998010": {
@@ -7961,6 +8847,12 @@
    "max": 0,
    "releves": 2,
    "visites": 118
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 118
   }
  },
  "10782004249": {
@@ -7992,6 +8884,12 @@
    "favoris": 3,
    "max": 0,
    "releves": 2,
+   "visites": 557
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
    "visites": 557
   }
  },
@@ -8037,6 +8935,12 @@
    "max": 0,
    "releves": 2,
    "visites": 268
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 268
   }
  },
  "10782087595": {
@@ -8063,6 +8967,12 @@
    "max": 1,
    "releves": 2,
    "visites": 7545
+  },
+  "2026-12-25": {
+   "favoris": 414,
+   "max": 2,
+   "releves": 1,
+   "visites": 7961
   }
  },
  "10782115259": {
@@ -8101,6 +9011,12 @@
    "max": 0,
    "releves": 2,
    "visites": 609
+  },
+  "2026-12-25": {
+   "favoris": 13,
+   "max": 1,
+   "releves": 1,
+   "visites": 622
   }
  },
  "10782118718": {
@@ -8133,6 +9049,12 @@
    "max": 0,
    "releves": 2,
    "visites": 10840
+  },
+  "2026-12-25": {
+   "favoris": 136,
+   "max": 8,
+   "releves": 1,
+   "visites": 11083
   }
  },
  "10782176631": {
@@ -8147,6 +9069,12 @@
    "max": 0,
    "releves": 2,
    "visites": 406
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 410
   }
  },
  "10782359485": {
@@ -8203,6 +9131,20 @@
    "max": 0,
    "releves": 2,
    "visites": 2570
+  },
+  "2026-12-25": {
+   "favoris": 12,
+   "max": 0,
+   "releves": 1,
+   "visites": 2571
+  }
+ },
+ "10782431165": {
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
+   "visites": 445
   }
  },
  "10782481073": {
@@ -8247,6 +9189,20 @@
    "max": 0,
    "releves": 2,
    "visites": 2927
+  },
+  "2026-12-25": {
+   "favoris": 17,
+   "max": 0,
+   "releves": 1,
+   "visites": 2947
+  }
+ },
+ "10782544734": {
+  "2026-12-25": {
+   "favoris": 53,
+   "max": 0,
+   "releves": 1,
+   "visites": 592
   }
  },
  "10782682728": {
@@ -8303,6 +9259,12 @@
    "max": 0,
    "releves": 2,
    "visites": 778
+  },
+  "2026-12-25": {
+   "favoris": 25,
+   "max": 0,
+   "releves": 1,
+   "visites": 779
   }
  },
  "10782886743": {
@@ -8311,6 +9273,12 @@
    "max": 0,
    "releves": 2,
    "visites": 503
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 505
   }
  },
  "10782913104": {
@@ -8349,6 +9317,12 @@
    "max": 21,
    "releves": 2,
    "visites": 68393
+  },
+  "2026-12-25": {
+   "favoris": 5931,
+   "max": 8,
+   "releves": 1,
+   "visites": 69386
   }
  },
  "10782969364": {
@@ -8405,6 +9379,12 @@
    "max": 0,
    "releves": 2,
    "visites": 2298
+  },
+  "2026-12-25": {
+   "favoris": 176,
+   "max": 0,
+   "releves": 1,
+   "visites": 2298
   }
  },
  "10783020100": {
@@ -8443,6 +9423,12 @@
    "max": 2,
    "releves": 2,
    "visites": 823
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 837
   }
  },
  "10783081265": {
@@ -8456,6 +9442,12 @@
    "favoris": 10,
    "max": 0,
    "releves": 2,
+   "visites": 571
+  },
+  "2026-12-25": {
+   "favoris": 10,
+   "max": 0,
+   "releves": 1,
    "visites": 571
   }
  },
@@ -8471,6 +9463,12 @@
    "max": 0,
    "releves": 2,
    "visites": 828
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 830
   }
  },
  "10783136329": {
@@ -8521,6 +9519,12 @@
    "max": 0,
    "releves": 2,
    "visites": 115
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 115
   }
  },
  "10783325964": {
@@ -8541,6 +9545,12 @@
    "max": 0,
    "releves": 2,
    "visites": 898
+  },
+  "2026-12-25": {
+   "favoris": 8,
+   "max": 0,
+   "releves": 1,
+   "visites": 900
   }
  },
  "10783369201": {
@@ -8597,6 +9607,20 @@
    "max": 0,
    "releves": 2,
    "visites": 849
+  },
+  "2026-12-25": {
+   "favoris": 8,
+   "max": 0,
+   "releves": 1,
+   "visites": 857
+  }
+ },
+ "10783389999": {
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 15,
+   "releves": 1,
+   "visites": 255
   }
  },
  "10783424025": {
@@ -8653,6 +9677,28 @@
    "max": 0,
    "releves": 2,
    "visites": 207
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 207
+  }
+ },
+ "10783447022": {
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 187
+  }
+ },
+ "10783493602": {
+  "2026-12-25": {
+   "favoris": 159,
+   "max": 17,
+   "releves": 1,
+   "visites": 42334
   }
  },
  "10783517188": {
@@ -8703,6 +9749,20 @@
    "max": 0,
    "releves": 2,
    "visites": 195
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 195
+  }
+ },
+ "10783817747": {
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 415
   }
  },
  "10783900971": {
@@ -8747,6 +9807,12 @@
    "max": 0,
    "releves": 2,
    "visites": 161
+  },
+  "2026-12-25": {
+   "favoris": 8,
+   "max": 0,
+   "releves": 1,
+   "visites": 161
   }
  },
  "10783932840": {
@@ -8755,6 +9821,12 @@
    "max": 0,
    "releves": 2,
    "visites": 483
+  },
+  "2026-12-25": {
+   "favoris": 12,
+   "max": 0,
+   "releves": 1,
+   "visites": 484
   }
  },
  "10783941059": {
@@ -8762,6 +9834,12 @@
    "favoris": 3,
    "max": 0,
    "releves": 2,
+   "visites": 808
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
    "visites": 808
   }
  },
@@ -8825,6 +9903,12 @@
    "max": 5,
    "releves": 2,
    "visites": 831
+  },
+  "2026-12-25": {
+   "favoris": 12,
+   "max": 0,
+   "releves": 1,
+   "visites": 962
   }
  },
  "10783976300": {
@@ -8844,6 +9928,12 @@
    "favoris": 5,
    "max": 0,
    "releves": 2,
+   "visites": 179
+  },
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
    "visites": 179
   }
  },
@@ -8907,6 +9997,12 @@
    "max": 0,
    "releves": 2,
    "visites": 489
+  },
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
+   "visites": 489
   }
  },
  "10784205070": {
@@ -8921,6 +10017,12 @@
    "max": 0,
    "releves": 2,
    "visites": 141
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 143
   }
  },
  "10784318630": {
@@ -8935,6 +10037,12 @@
    "max": 0,
    "releves": 2,
    "visites": 138
+  },
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
+   "visites": 199
   }
  },
  "10784451956": {
@@ -8984,6 +10092,12 @@
    "favoris": 136,
    "max": 0,
    "releves": 2,
+   "visites": 65862
+  },
+  "2026-12-25": {
+   "favoris": 136,
+   "max": 0,
+   "releves": 1,
    "visites": 65862
   }
  },
@@ -9035,6 +10149,12 @@
    "max": 13,
    "releves": 2,
    "visites": 5377
+  },
+  "2026-12-25": {
+   "favoris": 89,
+   "max": 1,
+   "releves": 1,
+   "visites": 6459
   }
  },
  "10784534865": {
@@ -9097,6 +10217,12 @@
    "max": 0,
    "releves": 2,
    "visites": 267
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 267
   }
  },
  "10784561987": {
@@ -9111,6 +10237,12 @@
    "max": 1,
    "releves": 2,
    "visites": 1761
+  },
+  "2026-12-25": {
+   "favoris": 161,
+   "max": 0,
+   "releves": 1,
+   "visites": 1780
   }
  },
  "10784631324": {
@@ -9130,6 +10262,12 @@
    "favoris": 3,
    "max": 0,
    "releves": 2,
+   "visites": 159
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
    "visites": 159
   }
  },
@@ -9187,6 +10325,12 @@
    "max": 0,
    "releves": 2,
    "visites": 189
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 189
   }
  },
  "10784932806": {
@@ -9200,6 +10344,12 @@
    "favoris": 4,
    "max": 0,
    "releves": 2,
+   "visites": 443
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
    "visites": 443
   }
  },
@@ -9233,6 +10383,12 @@
    "max": 8,
    "releves": 2,
    "visites": 3082
+  },
+  "2026-12-25": {
+   "favoris": 10,
+   "max": 0,
+   "releves": 1,
+   "visites": 3438
   }
  },
  "10785435186": {
@@ -9246,6 +10402,12 @@
    "favoris": 17,
    "max": 0,
    "releves": 2,
+   "visites": 2559
+  },
+  "2026-12-25": {
+   "favoris": 17,
+   "max": 0,
+   "releves": 1,
    "visites": 2559
   }
  },
@@ -9279,6 +10441,12 @@
    "max": 0,
    "releves": 2,
    "visites": 116
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 116
   }
  },
  "10785514551": {
@@ -9293,6 +10461,20 @@
    "max": 1,
    "releves": 2,
    "visites": 252
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 1,
+   "releves": 1,
+   "visites": 323
+  }
+ },
+ "10785573382": {
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 503
   }
  },
  "10785661129": {
@@ -9307,6 +10489,12 @@
    "max": 10,
    "releves": 2,
    "visites": 20604
+  },
+  "2026-12-25": {
+   "favoris": 73,
+   "max": 7,
+   "releves": 1,
+   "visites": 21161
   }
  },
  "10785705239": {
@@ -9321,6 +10509,12 @@
    "max": 0,
    "releves": 2,
    "visites": 447
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 447
   }
  },
  "10785715919": {
@@ -9334,6 +10528,12 @@
    "favoris": 32,
    "max": 0,
    "releves": 2,
+   "visites": 922
+  },
+  "2026-12-25": {
+   "favoris": 32,
+   "max": 0,
+   "releves": 1,
    "visites": 922
   }
  },
@@ -9385,6 +10585,12 @@
    "max": 0,
    "releves": 2,
    "visites": 200
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
+   "visites": 204
   }
  },
  "10785824179": {
@@ -9416,6 +10622,12 @@
    "favoris": 2,
    "max": 0,
    "releves": 2,
+   "visites": 250
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
    "visites": 250
   }
  },
@@ -9467,6 +10679,12 @@
    "max": 0,
    "releves": 2,
    "visites": 443
+  },
+  "2026-12-25": {
+   "favoris": 11,
+   "max": 0,
+   "releves": 1,
+   "visites": 445
   }
  },
  "10786010727": {
@@ -9474,6 +10692,12 @@
    "favoris": 2,
    "max": 0,
    "releves": 2,
+   "visites": 123
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
    "visites": 123
   }
  },
@@ -9507,6 +10731,12 @@
    "max": 0,
    "releves": 2,
    "visites": 753
+  },
+  "2026-12-25": {
+   "favoris": 17,
+   "max": 0,
+   "releves": 1,
+   "visites": 756
   }
  },
  "10786200991": {
@@ -9569,6 +10799,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1949
+  },
+  "2026-12-25": {
+   "favoris": 13,
+   "max": 0,
+   "releves": 1,
+   "visites": 1949
   }
  },
  "10786230398": {
@@ -9607,6 +10843,12 @@
    "max": 0,
    "releves": 2,
    "visites": 155
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 155
   }
  },
  "10786479525": {
@@ -9638,6 +10880,12 @@
    "favoris": 2,
    "max": 0,
    "releves": 2,
+   "visites": 122
+  },
+  "2026-12-25": {
+   "favoris": 2,
+   "max": 0,
+   "releves": 1,
    "visites": 122
   }
  },
@@ -9695,6 +10943,12 @@
    "max": 1,
    "releves": 2,
    "visites": 1632
+  },
+  "2026-12-25": {
+   "favoris": 8,
+   "max": 1,
+   "releves": 1,
+   "visites": 1751
   }
  },
  "10786550981": {
@@ -9721,6 +10975,20 @@
    "max": 0,
    "releves": 2,
    "visites": 607
+  },
+  "2026-12-25": {
+   "favoris": 5,
+   "max": 0,
+   "releves": 1,
+   "visites": 609
+  }
+ },
+ "10786563833": {
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 132
   }
  },
  "10786602977": {
@@ -9735,6 +11003,12 @@
    "max": 0,
    "releves": 2,
    "visites": 202
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 383
   }
  },
  "10786639190": {
@@ -9743,6 +11017,20 @@
    "max": 0,
    "releves": 2,
    "visites": 239
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 239
+  }
+ },
+ "10786732972": {
+  "2026-12-25": {
+   "favoris": 6,
+   "max": 0,
+   "releves": 1,
+   "visites": 360
   }
  },
  "10786737381": {
@@ -9769,6 +11057,12 @@
    "max": 0,
    "releves": 2,
    "visites": 195
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 196
   }
  },
  "10786744494": {
@@ -9807,6 +11101,12 @@
    "max": 19,
    "releves": 2,
    "visites": 40946
+  },
+  "2026-12-25": {
+   "favoris": 46,
+   "max": 45,
+   "releves": 1,
+   "visites": 43381
   }
  },
  "10786783625": {
@@ -9833,6 +11133,12 @@
    "max": 0,
    "releves": 2,
    "visites": 162
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 167
   }
  },
  "10786821563": {
@@ -9852,6 +11158,12 @@
    "favoris": 3,
    "max": 0,
    "releves": 2,
+   "visites": 120
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
    "visites": 120
   }
  },
@@ -9909,6 +11221,12 @@
    "max": 0,
    "releves": 2,
    "visites": 1239
+  },
+  "2026-12-25": {
+   "favoris": 9,
+   "max": 0,
+   "releves": 1,
+   "visites": 1239
   }
  },
  "10787166139": {
@@ -9935,6 +11253,12 @@
    "max": 3,
    "releves": 2,
    "visites": 1146
+  },
+  "2026-12-25": {
+   "favoris": 10,
+   "max": 1,
+   "releves": 1,
+   "visites": 1201
   }
  },
  "10787227622": {
@@ -9997,6 +11321,12 @@
    "max": 0,
    "releves": 2,
    "visites": 408
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 408
   }
  },
  "10787420271": {
@@ -10017,6 +11347,12 @@
    "max": 313,
    "releves": 2,
    "visites": 572271
+  },
+  "2026-12-25": {
+   "favoris": 40936,
+   "max": 253,
+   "releves": 1,
+   "visites": 589283
   }
  },
  "10787465112": {
@@ -10031,6 +11367,12 @@
    "max": 1,
    "releves": 2,
    "visites": 13495
+  },
+  "2026-12-25": {
+   "favoris": 167,
+   "max": 0,
+   "releves": 1,
+   "visites": 13507
   }
  },
  "10787483466": {
@@ -10038,6 +11380,12 @@
    "favoris": 7,
    "max": 0,
    "releves": 2,
+   "visites": 1391
+  },
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 0,
+   "releves": 1,
    "visites": 1391
   }
  },
@@ -10077,6 +11425,12 @@
    "max": 0,
    "releves": 2,
    "visites": 273
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 273
   }
  },
  "10787554063": {
@@ -10090,6 +11444,12 @@
    "favoris": 3,
    "max": 0,
    "releves": 2,
+   "visites": 178
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
    "visites": 178
   }
  },
@@ -10129,6 +11489,12 @@
    "max": 0,
    "releves": 2,
    "visites": 24973
+  },
+  "2026-12-25": {
+   "favoris": 263,
+   "max": 0,
+   "releves": 1,
+   "visites": 24984
   }
  },
  "10787771163": {
@@ -10167,6 +11533,12 @@
    "max": 0,
    "releves": 2,
    "visites": 2550
+  },
+  "2026-12-25": {
+   "favoris": 31,
+   "max": 0,
+   "releves": 1,
+   "visites": 2554
   }
  },
  "10787796928": {
@@ -10187,6 +11559,12 @@
    "max": 2,
    "releves": 2,
    "visites": 2676
+  },
+  "2026-12-25": {
+   "favoris": 280,
+   "max": 0,
+   "releves": 1,
+   "visites": 2686
   }
  },
  "10787802429": {
@@ -10200,6 +11578,12 @@
    "favoris": 6,
    "max": 0,
    "releves": 2,
+   "visites": 579
+  },
+  "2026-12-25": {
+   "favoris": 6,
+   "max": 0,
+   "releves": 1,
    "visites": 579
   }
  },
@@ -10215,6 +11599,12 @@
    "max": 0,
    "releves": 2,
    "visites": 4044
+  },
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 0,
+   "releves": 1,
+   "visites": 4266
   }
  },
  "10787929857": {
@@ -10228,6 +11618,12 @@
    "favoris": 3,
    "max": 0,
    "releves": 2,
+   "visites": 157
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
    "visites": 157
   }
  },
@@ -10249,6 +11645,12 @@
    "max": 0,
    "releves": 2,
    "visites": 139
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 139
   }
  },
  "10788153122": {
@@ -10257,6 +11659,12 @@
    "max": 0,
    "releves": 2,
    "visites": 235
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 247
   }
  },
  "10788198862": {
@@ -10276,6 +11684,12 @@
    "favoris": 7,
    "max": 0,
    "releves": 2,
+   "visites": 1232
+  },
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 0,
+   "releves": 1,
    "visites": 1232
   }
  },
@@ -10315,6 +11729,20 @@
    "max": 0,
    "releves": 2,
    "visites": 716
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 716
+  }
+ },
+ "10788244559": {
+  "2026-12-25": {
+   "favoris": 85,
+   "max": 5,
+   "releves": 1,
+   "visites": 11094
   }
  },
  "10788338096": {
@@ -10329,6 +11757,12 @@
    "max": 0,
    "releves": 2,
    "visites": 102
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 102
   }
  },
  "10788670987": {
@@ -10337,6 +11771,12 @@
    "max": 0,
    "releves": 2,
    "visites": 2011
+  },
+  "2026-12-25": {
+   "favoris": 12,
+   "max": 0,
+   "releves": 1,
+   "visites": 2044
   }
  },
  "10788765464": {
@@ -10351,6 +11791,12 @@
    "max": 1280,
    "releves": 2,
    "visites": 622604
+  },
+  "2026-12-25": {
+   "favoris": 9835,
+   "max": 1158,
+   "releves": 1,
+   "visites": 652451
   }
  },
  "10788765807": {
@@ -10382,6 +11828,12 @@
    "favoris": 3,
    "max": 0,
    "releves": 2,
+   "visites": 223
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
    "visites": 223
   }
  },
@@ -10426,6 +11878,12 @@
    "favoris": 12,
    "max": 0,
    "releves": 2,
+   "visites": 228
+  },
+  "2026-12-25": {
+   "favoris": 12,
+   "max": 0,
+   "releves": 1,
    "visites": 228
   }
  },
@@ -10477,6 +11935,12 @@
    "max": 0,
    "releves": 2,
    "visites": 269
+  },
+  "2026-12-25": {
+   "favoris": 1,
+   "max": 0,
+   "releves": 1,
+   "visites": 271
   }
  },
  "10788807570": {
@@ -10515,6 +11979,20 @@
    "max": 0,
    "releves": 2,
    "visites": 243
+  },
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 243
+  }
+ },
+ "10788966181": {
+  "2026-12-25": {
+   "favoris": 93,
+   "max": 2,
+   "releves": 1,
+   "visites": 1510
   }
  },
  "10789145619": {
@@ -10535,6 +12013,12 @@
    "max": 0,
    "releves": 2,
    "visites": 176
+  },
+  "2026-12-25": {
+   "favoris": 3,
+   "max": 0,
+   "releves": 1,
+   "visites": 185
   }
  },
  "10789193889": {
@@ -10555,6 +12039,12 @@
    "max": 0,
    "releves": 2,
    "visites": 664
+  },
+  "2026-12-25": {
+   "favoris": 6,
+   "max": 0,
+   "releves": 1,
+   "visites": 665
   }
  },
  "10789248445": {
@@ -10593,6 +12083,28 @@
    "max": 0,
    "releves": 2,
    "visites": 64479
+  },
+  "2026-12-25": {
+   "favoris": 5487,
+   "max": 0,
+   "releves": 1,
+   "visites": 64479
+  }
+ },
+ "10789256376": {
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 0,
+   "releves": 1,
+   "visites": 113
+  }
+ },
+ "10789581571": {
+  "2026-12-25": {
+   "favoris": 85,
+   "max": 0,
+   "releves": 1,
+   "visites": 918
   }
  },
  "10789600429": {
@@ -10613,6 +12125,12 @@
    "max": 185,
    "releves": 2,
    "visites": 285587
+  },
+  "2026-12-25": {
+   "favoris": 352,
+   "max": 122,
+   "releves": 1,
+   "visites": 304324
   }
  },
  "10789629555": {
@@ -10645,6 +12163,12 @@
    "max": 10,
    "releves": 2,
    "visites": 17983
+  },
+  "2026-12-25": {
+   "favoris": 559,
+   "max": 1,
+   "releves": 1,
+   "visites": 18704
   }
  },
  "10789700675": {
@@ -10665,6 +12189,20 @@
    "max": 15,
    "releves": 2,
    "visites": 15199
+  },
+  "2026-12-25": {
+   "favoris": 135,
+   "max": 2,
+   "releves": 1,
+   "visites": 16177
+  }
+ },
+ "10790036835": {
+  "2026-12-25": {
+   "favoris": 104,
+   "max": 1,
+   "releves": 1,
+   "visites": 145
   }
  },
  "10790791034": {
@@ -10690,6 +12228,12 @@
    "favoris": 4,
    "max": 0,
    "releves": 2,
+   "visites": 129
+  },
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
    "visites": 129
   }
  },
@@ -10717,6 +12261,12 @@
    "max": 70,
    "releves": 2,
    "visites": 55216
+  },
+  "2026-12-25": {
+   "favoris": 254,
+   "max": 47,
+   "releves": 1,
+   "visites": 58788
   }
  },
  "10791362313": {
@@ -10724,6 +12274,12 @@
    "favoris": 267,
    "max": 0,
    "releves": 2,
+   "visites": 6259
+  },
+  "2026-12-25": {
+   "favoris": 267,
+   "max": 0,
+   "releves": 1,
    "visites": 6259
   }
  },
@@ -10733,6 +12289,12 @@
    "max": 0,
    "releves": 2,
    "visites": 462
+  },
+  "2026-12-25": {
+   "favoris": 18,
+   "max": 0,
+   "releves": 1,
+   "visites": 563
   }
  },
  "10792266653": {
@@ -10747,6 +12309,12 @@
    "max": 3,
    "releves": 2,
    "visites": 2151
+  },
+  "2026-12-25": {
+   "favoris": 18,
+   "max": 0,
+   "releves": 1,
+   "visites": 2915
   }
  },
  "10792398078": {
@@ -10755,6 +12323,36 @@
    "max": 6,
    "releves": 2,
    "visites": 1648
+  },
+  "2026-12-25": {
+   "favoris": 25,
+   "max": 2,
+   "releves": 1,
+   "visites": 2139
+  }
+ },
+ "10792658726": {
+  "2026-12-25": {
+   "favoris": 4,
+   "max": 0,
+   "releves": 1,
+   "visites": 634
+  }
+ },
+ "10792701810": {
+  "2026-12-25": {
+   "favoris": 30025,
+   "max": 3408,
+   "releves": 1,
+   "visites": 384335
+  }
+ },
+ "10793123556": {
+  "2026-12-25": {
+   "favoris": 0,
+   "max": 1,
+   "releves": 1,
+   "visites": 105
   }
  },
  "10793145793": {
@@ -10763,6 +12361,28 @@
    "max": 14,
    "releves": 2,
    "visites": 983
+  },
+  "2026-12-25": {
+   "favoris": 19,
+   "max": 11,
+   "releves": 1,
+   "visites": 1357
+  }
+ },
+ "10793214015": {
+  "2026-12-25": {
+   "favoris": 7,
+   "max": 0,
+   "releves": 1,
+   "visites": 371
+  }
+ },
+ "10793963924": {
+  "2026-12-25": {
+   "favoris": 8,
+   "max": 6,
+   "releves": 1,
+   "visites": 768
   }
  }
 }

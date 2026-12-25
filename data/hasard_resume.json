@@ -153,7 +153,7 @@
   "2026-S49": [
    [
     "steal a",
-    2
+    3
    ],
    [
     "unearthed smp",
@@ -168,11 +168,23 @@
     1
    ],
    [
+    "formula racing",
+    1
+   ],
+   [
+    "upd 1",
+    1
+   ],
+   [
     "battle urban",
     1
    ],
    [
     "nightmare gamemode",
+    1
+   ],
+   [
+    "escape the",
     1
    ],
    [
@@ -197,18 +209,6 @@
    ],
    [
     "new steal",
-    1
-   ],
-   [
-    "mine bones",
-    1
-   ],
-   [
-    "up obstacle",
-    1
-   ],
-   [
-    "steal and",
     1
    ]
   ],
@@ -254,7 +254,15 @@
     1
    ],
    [
+    "open portals",
+    1
+   ],
+   [
     "ranked subway",
+    1
+   ],
+   [
+    "grab a",
     1
    ],
    [
@@ -263,14 +271,6 @@
    ],
    [
     "k4os",
-    1
-   ],
-   [
-    "third option",
-    1
-   ],
-   [
-    "fly a",
     1
    ]
   ],
@@ -346,13 +346,33 @@
     1
    ],
    [
+    "monkey valley",
+    1
+   ],
+   [
+    "wilko modded",
+    1
+   ],
+   [
+    "build a",
+    1
+   ],
+   [
     "jolly crownfall",
+    1
+   ],
+   [
+    "pack the",
+    1
+   ],
+   [
+    "build and",
     1
    ]
   ]
  },
- "jeux_tires": 315,
- "mis_a_jour_utc": "2026-12-24T19:14:31Z",
+ "jeux_tires": 359,
+ "mis_a_jour_utc": "2026-12-25T06:57:30Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
   "Action": {
@@ -365,7 +385,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 16
+   "tires": 17
   },
   "Action / Music & Rhythm": {
    "exemples_1000": [
@@ -373,13 +393,13 @@
    ],
    "plus_de_100": 1,
    "plus_de_1000": 1,
-   "tires": 1
+   "tires": 2
   },
   "Adventure": {
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 6
+   "tires": 8
   },
   "Adventure / Exploration": {
    "exemples_1000": [],
@@ -397,19 +417,19 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 16
+   "tires": 19
   },
   "Entertainment": {
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 8
+   "tires": 9
   },
   "Entertainment / Music & Audio": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "Entertainment / Showcase & Hub": {
    "exemples_1000": [],
@@ -427,7 +447,7 @@
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 4
   },
   "Obby & Platformer / Classic Obby": {
    "exemples_1000": [],
@@ -461,9 +481,9 @@
   },
   "Party & Casual / Minigame": {
    "exemples_1000": [],
-   "plus_de_100": 0,
+   "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 4
+   "tires": 5
   },
   "Party & Casual / Quiz": {
    "exemples_1000": [
@@ -471,13 +491,13 @@
    ],
    "plus_de_100": 1,
    "plus_de_1000": 1,
-   "tires": 2
+   "tires": 3
   },
   "Puzzle": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   },
   "Puzzle / Match & Merge": {
    "exemples_1000": [],
@@ -519,13 +539,15 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 3
   },
   "Shooter / Deathmatch Shooter": {
-   "exemples_1000": [],
-   "plus_de_100": 0,
-   "plus_de_1000": 0,
-   "tires": 1
+   "exemples_1000": [
+    "Wilko Modded Rivals"
+   ],
+   "plus_de_100": 1,
+   "plus_de_1000": 1,
+   "tires": 2
   },
   "Shooter / PvE Shooter": {
    "exemples_1000": [],
@@ -549,7 +571,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 29
+   "tires": 31
   },
   "Simulation / Idle": {
    "exemples_1000": [],
@@ -561,7 +583,7 @@
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 44
+   "tires": 50
   },
   "Simulation / Physics Sim": {
    "exemples_1000": [
@@ -569,7 +591,7 @@
    ],
    "plus_de_100": 1,
    "plus_de_1000": 1,
-   "tires": 5
+   "tires": 6
   },
   "Simulation / Sandbox": {
    "exemples_1000": [],
@@ -581,19 +603,19 @@
    "exemples_1000": [],
    "plus_de_100": 1,
    "plus_de_1000": 0,
-   "tires": 54
+   "tires": 63
   },
   "Simulation / Vehicle Sim": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 4
   },
   "Social": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 8
+   "tires": 10
   },
   "Sports & Racing": {
    "exemples_1000": [],
@@ -605,7 +627,7 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 3
+   "tires": 5
   },
   "Sports & Racing / Sports": {
    "exemples_1000": [],
@@ -629,13 +651,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 2
+   "tires": 4
   },
   "Survival": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 9
+   "tires": 10
   },
   "Survival / 1 vs All": {
    "exemples_1000": [],
@@ -647,13 +669,13 @@
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 5
+   "tires": 6
   },
   "Utility & Other": {
    "exemples_1000": [],
    "plus_de_100": 0,
    "plus_de_1000": 0,
-   "tires": 1
+   "tires": 2
   }
  }
 }
