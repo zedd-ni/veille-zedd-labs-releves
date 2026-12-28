@@ -400,7 +400,7 @@
   ]
  },
  "jeux_tires": 470,
- "mis_a_jour_utc": "2026-12-28T07:23:46Z",
+ "mis_a_jour_utc": "2026-12-28T22:58:46Z",
  "note": "pic de joueurs APPROCHÉ (4 relevés par jour) ; un jeu tiré récemment n'a pas encore eu le temps de monter",
  "par_genre": {
   "Action": {
@@ -437,7 +437,7 @@
   },
   "Adventure / Exploration": {
    "exemples_1000": [],
-   "plus_de_100": 0,
+   "plus_de_100": 1,
    "plus_de_1000": 0,
    "tires": 4
   },
