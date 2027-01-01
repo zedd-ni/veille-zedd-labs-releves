@@ -1,5 +1,5 @@
 {
- "dernier_suivi_utc": "2027-01-01T07:38:35Z",
+ "dernier_suivi_utc": "2027-01-01T20:29:26Z",
  "dernier_tirage_utc": "2027-01-01T07:38:35Z",
  "erreur": null,
  "erreurs": [
@@ -15,7 +15,6 @@
   "HTTP Error 429: Too Many Requests"
  ],
  "erreurs_suivi": [
-  "HTTP Error 429: Too Many Requests",
   "HTTP Error 429: Too Many Requests"
  ],
  "historique": [
