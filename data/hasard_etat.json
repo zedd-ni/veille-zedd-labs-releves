@@ -1,5 +1,5 @@
 {
- "dernier_suivi_utc": "2027-01-01T20:29:26Z",
+ "dernier_suivi_utc": "2027-01-02T18:44:01Z",
  "dernier_tirage_utc": "2027-01-02T07:07:41Z",
  "erreur": null,
  "erreurs": [
@@ -230,7 +230,7 @@
  ],
  "id_bas": 10781457652,
  "id_haut": 10799037928,
- "jeux_suivis": 661,
+ "jeux_suivis": 719,
  "jeux_tires": 719,
  "points_ids": [
   10798855945,
